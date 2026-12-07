@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T15:30:38.814903+00:00",
-  "total": 297,
+  "generated_at": "2026-12-07T18:56:48.155278+00:00",
+  "total": 295,
   "discovery_limit": 300,
-  "total_before_limit": 297,
+  "total_before_limit": 295,
   "feed_count": 10,
   "geographic_scope": "global",
   "regional_restriction": null,
   "url_resolution": {
     "resolved_articles": 0,
-    "fallback_google_news": 297,
-    "publisher_homepage_sources": 297,
+    "fallback_google_news": 295,
+    "publisher_homepage_sources": 295,
     "resolution_successes": 0,
-    "resolution_failures": 805
+    "resolution_failures": 802
   },
   "items": [
     {
@@ -37,7 +37,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:50.270146+00:00",
+      "discovered_at": "2026-12-07T18:53:54.341791+00:00",
       "status": "needs_verification"
     },
     {
@@ -63,7 +63,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:50.010422+00:00",
+      "discovered_at": "2026-12-07T18:53:54.088445+00:00",
       "status": "needs_verification"
     },
     {
@@ -88,7 +88,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:20.233703+00:00",
+      "discovered_at": "2026-12-07T18:53:23.962132+00:00",
       "status": "needs_verification"
     },
     {
@@ -113,7 +113,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:12.424934+00:00",
+      "discovered_at": "2026-12-07T18:54:13.454484+00:00",
       "status": "needs_verification"
     },
     {
@@ -138,32 +138,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:26.097516+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "International students linked with potential jobs, internships - Xi'an Jiaotong-Liverpool University - 西交利物浦大学",
-      "source": "Google News - International Student Opportunities",
-      "publisher_name": "西交利物浦大学",
-      "publisher_url": "https://www.xjtlu.edu.cn/",
-      "news_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOEJERGpmdGlRSDNrdkpqZXlkV2Z6RE5CQzI0djRqam81czVfdlRVdTRGU2dZZktzTFdZZTFFd1VjNXkycXYzLVhHSWlHWE9iWG5rbERjdTg5UEM2dUVLel83UTVpY29La1NKU3IzLTdTdF9SNkZOMHM5dWRnSWVBWGNZRE9oeEU0aVd2dkMtX19FUkRhR0FTVUZ0QVlpa2ZaMndnQg?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.xjtlu.edu.cn/",
-      "published": "2025-11-20T08:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "job",
-        "jobs",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:30.079889+00:00",
+      "discovered_at": "2026-12-07T18:54:28.964944+00:00",
       "status": "needs_verification"
     },
     {
@@ -188,7 +163,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:26.876029+00:00",
+      "discovered_at": "2026-12-07T18:55:31.191424+00:00",
       "status": "needs_verification"
     },
     {
@@ -213,7 +188,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:52.300945+00:00",
+      "discovered_at": "2026-12-07T18:55:59.497919+00:00",
       "status": "needs_verification"
     },
     {
@@ -237,7 +212,31 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:39.644302+00:00",
+      "discovered_at": "2026-12-07T18:55:45.373744+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Career platform helps international students find jobs amid immigration restrictions - www.dailyuw.com",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "www.dailyuw.com",
+      "publisher_url": "https://www.dailyuw.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVlFVklKU1RTRkt4NTNJbWRKZ1JMMXVud0FQOU13ZTM2WTkyTXV2NUQtejk5dzJLWkNKTk5WaC01Z2VtTkpTallCRDZWblhFVnRQZVFlTkcwSWNxOXpaLUxza2taWXZVTHdhQWlZcl90dnJsUkg3d1Y0blRXZTJLazkxU1hscHdPV1ZYM0doRGV5UWN2TlJYNTlVOHhId3VaVEJ0ZjlCbmFaRkZaY2U5SFFDVHAxcGNlakZkdU05Rnh3N0E?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.dailyuw.com/",
+      "published": "2026-10-02T07:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "career",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:56:17.673466+00:00",
       "status": "needs_verification"
     },
     {
@@ -261,7 +260,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:04.118422+00:00",
+      "discovered_at": "2026-12-07T18:54:08.290734+00:00",
       "status": "needs_verification"
     },
     {
@@ -285,7 +284,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:31.655838+00:00",
+      "discovered_at": "2026-12-07T18:53:35.012194+00:00",
       "status": "needs_verification"
     },
     {
@@ -309,7 +308,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:36.603872+00:00",
+      "discovered_at": "2026-12-07T18:53:40.128787+00:00",
       "status": "needs_verification"
     },
     {
@@ -333,31 +332,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:53.892968+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Harvard University Opens Access To Free Online Courses Worldwide - Geeky Nigeria",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "Geeky Nigeria",
-      "publisher_url": "https://geeky.com.ng/",
-      "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMktKMmItUEZJdUhNQXNxSjdmSnZUdnJFc2hkNnNraTRGTVFqS21tZXI0QmdTQTZxWlFkeXBYVmpJQl85NmVHR1UxRXZSRGpYQzMxUG10dVlRSDlGZFQwNTh3LUxmcThUdUk1QmFpbmhWTG1LV3BKVVlDSEpzd0NvVUhkUnFzaWliN3VOdC03YW5xcGpxbktKS3dvMDVDUQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://geeky.com.ng/",
-      "published": "2025-04-22T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses",
-        "worldwide"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:36.044061+00:00",
+      "discovered_at": "2026-12-07T18:53:56.831025+00:00",
       "status": "needs_verification"
     },
     {
@@ -381,7 +356,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:29.277354+00:00",
+      "discovered_at": "2026-12-07T18:55:33.847543+00:00",
       "status": "needs_verification"
     },
     {
@@ -405,7 +380,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:34.376312+00:00",
+      "discovered_at": "2026-12-07T18:55:38.290298+00:00",
       "status": "needs_verification"
     },
     {
@@ -429,7 +404,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:30.210220+00:00",
+      "discovered_at": "2026-12-07T18:55:34.568234+00:00",
       "status": "needs_verification"
     },
     {
@@ -453,7 +428,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:25.028031+00:00",
+      "discovered_at": "2026-12-07T18:55:29.254831+00:00",
       "status": "needs_verification"
     },
     {
@@ -477,7 +452,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:34.148913+00:00",
+      "discovered_at": "2026-12-07T18:55:37.979512+00:00",
       "status": "needs_verification"
     },
     {
@@ -501,7 +476,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:22.706840+00:00",
+      "discovered_at": "2026-12-07T18:55:26.865124+00:00",
       "status": "needs_verification"
     },
     {
@@ -525,7 +500,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:22.488718+00:00",
+      "discovered_at": "2026-12-07T18:55:26.657003+00:00",
       "status": "needs_verification"
     },
     {
@@ -549,7 +524,30 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:50.831767+00:00",
+      "discovered_at": "2026-12-07T18:55:57.629426+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "U of T Offers Free Online Courses Through Coursera, edX - Wisevoter",
+      "source": "Google News - Free Online Courses",
+      "publisher_name": "Wisevoter",
+      "publisher_url": "https://wisevoter.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRkdITTJWT2J5Z3FWVU9tZzYyM2JwRFRaNlVUZEZIMTc5RV9ralBrSTJJX3hxWkFBSWdIbTRoMVFDZHM2a3I5UlBJblJDYzdScFBETF9wQmVITFd1aml1TWFGRVU2MFBrTlBwRVAybzlSZUlmTmoxbm1vMmNYbks0clBkajBZUHZwVUh4X0g5MjRoeGQ0ZW9ZYTZJRGU?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://wisevoter.com/",
+      "published": "2026-12-03T12:16:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "online course",
+        "online courses",
+        "free online course",
+        "free online courses"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:55:40.392892+00:00",
       "status": "needs_verification"
     },
     {
@@ -572,7 +570,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:48.376643+00:00",
+      "discovered_at": "2026-12-07T18:53:52.428231+00:00",
       "status": "needs_verification"
     },
     {
@@ -595,7 +593,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:23.206346+00:00",
+      "discovered_at": "2026-12-07T18:54:27.452233+00:00",
       "status": "needs_verification"
     },
     {
@@ -618,7 +616,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:21.138553+00:00",
+      "discovered_at": "2026-12-07T18:56:31.556363+00:00",
       "status": "needs_verification"
     },
     {
@@ -641,7 +639,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:21.904430+00:00",
+      "discovered_at": "2026-12-07T18:53:25.877760+00:00",
       "status": "needs_verification"
     },
     {
@@ -664,7 +662,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:51.717601+00:00",
+      "discovered_at": "2026-12-07T18:53:55.732278+00:00",
       "status": "needs_verification"
     },
     {
@@ -687,7 +685,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:20.748686+00:00",
+      "discovered_at": "2026-12-07T18:53:24.658346+00:00",
       "status": "needs_verification"
     },
     {
@@ -710,7 +708,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:03.654306+00:00",
+      "discovered_at": "2026-12-07T18:54:07.773323+00:00",
       "status": "needs_verification"
     },
     {
@@ -733,7 +731,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:20.980591+00:00",
+      "discovered_at": "2026-12-07T18:53:24.930491+00:00",
       "status": "needs_verification"
     },
     {
@@ -756,7 +754,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:28.373039+00:00",
+      "discovered_at": "2026-12-07T18:53:31.616444+00:00",
       "status": "needs_verification"
     },
     {
@@ -779,7 +777,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:50.336032+00:00",
+      "discovered_at": "2026-12-07T18:55:51.296476+00:00",
       "status": "needs_verification"
     },
     {
@@ -802,7 +800,30 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:43.566115+00:00",
+      "discovered_at": "2026-12-07T18:53:47.874010+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Canada announces $100M in scholarships for some international students - Daily Hive",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Daily Hive",
+      "publisher_url": "https://dailyhive.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4wdWh1TWNhanhZUC1UOHdESnlIRmh0YWFwUVFnUF93Rk9UTlNKSmRKZGF3WldXcHBLRnlyN1NwUDMzQ3lNak8zd2E2bkwwaEo0YUkxMjVFc1NiMDAxVmFhTkxYb1FDNXA1QkFCNXNOZXItRWRvdlBSTTg4SQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://dailyhive.com/",
+      "published": "2026-03-03T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:53:46.682013+00:00",
       "status": "needs_verification"
     },
     {
@@ -825,7 +846,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:02.781528+00:00",
+      "discovered_at": "2026-12-07T18:54:07.314052+00:00",
       "status": "needs_verification"
     },
     {
@@ -848,7 +869,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:23.304698+00:00",
+      "discovered_at": "2026-12-07T18:56:33.648740+00:00",
       "status": "needs_verification"
     },
     {
@@ -871,7 +892,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:48.470252+00:00",
+      "discovered_at": "2026-12-07T18:55:54.026991+00:00",
       "status": "needs_verification"
     },
     {
@@ -894,7 +915,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:28.816721+00:00",
+      "discovered_at": "2026-12-07T18:55:33.118361+00:00",
       "status": "needs_verification"
     },
     {
@@ -917,7 +938,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:26.169184+00:00",
+      "discovered_at": "2026-12-07T18:55:30.497509+00:00",
       "status": "needs_verification"
     },
     {
@@ -940,7 +961,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:56.574365+00:00",
+      "discovered_at": "2026-12-07T18:53:59.688593+00:00",
       "status": "needs_verification"
     },
     {
@@ -963,7 +984,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:11.249899+00:00",
+      "discovered_at": "2026-12-07T18:54:11.068948+00:00",
       "status": "needs_verification"
     },
     {
@@ -986,7 +1007,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:46.762894+00:00",
+      "discovered_at": "2026-12-07T18:55:51.820514+00:00",
       "status": "needs_verification"
     },
     {
@@ -1009,7 +1030,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:40.568609+00:00",
+      "discovered_at": "2026-12-07T18:55:44.926072+00:00",
       "status": "needs_verification"
     },
     {
@@ -1032,30 +1053,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:21.530899+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Free online courses focus on sustainable urban planning - UNEP - UN Environment Programme",
-      "source": "Google News - Online Training",
-      "publisher_name": "UNEP - UN Environment Programme",
-      "publisher_url": "https://www.unep.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGxYaUw0WUtncEJUTWQwTEpNcmRxODltU1JPLXdBSm0wX3hiazNPdUl1bkpmVERIczIydWhsTHpNYjdYXzhiV2lzZWhwczRfSHE3WUJGMktsaHM4WWg4UHg5ZWZoUHJ3cUI1Q01SMjZxbEdXcVhYXzNVU0R1ZHlpckVQVHU0TkR6YmlPaXF0RmNzSDVmaHNfek43SkZtUlRyU2VlS25hZUY3MGlTTUhYeWVhdw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.unep.org/",
-      "published": "2023-09-25T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:46.315815+00:00",
+      "discovered_at": "2026-12-07T18:55:25.649551+00:00",
       "status": "needs_verification"
     },
     {
@@ -1078,7 +1076,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:32.344889+00:00",
+      "discovered_at": "2026-12-07T18:56:42.276472+00:00",
       "status": "needs_verification"
     },
     {
@@ -1101,7 +1099,30 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:25.835983+00:00",
+      "discovered_at": "2026-12-07T18:54:30.221554+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "‘Very few companies are open for international students’: South Asian graduates say they need specific support to find jobs - The Conversation",
+      "source": "Google News - International Student Opportunities",
+      "publisher_name": "The Conversation",
+      "publisher_url": "https://theconversation.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNVRLQ2ZFSUFtZ3NBSWl1c3Y4b0kwWjJJa3ZRODRWUXVXc1FqNm5udFZNVXFkcnZmRG9ra1FMT0FMRWdzb2U2UGNvVlpoX3l0c0czdzR3djJ4b1RZS2k4Vy04eGoxV1pNLUhSOW1NM2R4RU8zdGR3dVFYWE9ITG1iNUMtMlhYelVDQmhUaVkyT0NEeEJjaXlEZjFYcWJvOUU2bGtDZkhqT01Uc1dkUjhhTncxWDhVaFZJZlFqNF85MlRJXzFjQnc1SFg0N1RkaTUwWk9sc2RnWkFrNHM2cFFEaldOX3hDeGtHcVRz?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://theconversation.com/",
+      "published": "2023-03-13T07:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:56:44.272507+00:00",
       "status": "needs_verification"
     },
     {
@@ -1124,7 +1145,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:55.616654+00:00",
+      "discovered_at": "2026-12-07T18:56:01.374617+00:00",
       "status": "needs_verification"
     },
     {
@@ -1147,7 +1168,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:28.112240+00:00",
+      "discovered_at": "2026-12-07T18:55:32.453947+00:00",
       "status": "needs_verification"
     },
     {
@@ -1170,7 +1191,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:30.477490+00:00",
+      "discovered_at": "2026-12-07T18:55:34.802054+00:00",
       "status": "needs_verification"
     },
     {
@@ -1193,7 +1214,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:24.563966+00:00",
+      "discovered_at": "2026-12-07T18:55:28.736490+00:00",
       "status": "needs_verification"
     },
     {
@@ -1216,7 +1237,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:23.162706+00:00",
+      "discovered_at": "2026-12-07T18:55:27.144575+00:00",
       "status": "needs_verification"
     },
     {
@@ -1238,7 +1259,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:57.705723+00:00",
+      "discovered_at": "2026-12-07T18:56:03.606562+00:00",
       "status": "needs_verification"
     },
     {
@@ -1260,7 +1281,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:53.118258+00:00",
+      "discovered_at": "2026-12-07T18:55:01.889252+00:00",
       "status": "needs_verification"
     },
     {
@@ -1282,7 +1303,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:25.252457+00:00",
+      "discovered_at": "2026-12-07T18:53:29.130020+00:00",
       "status": "needs_verification"
     },
     {
@@ -1304,7 +1325,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:35.172983+00:00",
+      "discovered_at": "2026-12-07T18:53:38.903878+00:00",
       "status": "needs_verification"
     },
     {
@@ -1326,7 +1347,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:20.493449+00:00",
+      "discovered_at": "2026-12-07T18:53:24.202012+00:00",
       "status": "needs_verification"
     },
     {
@@ -1348,7 +1369,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:43.802607+00:00",
+      "discovered_at": "2026-12-07T18:53:47.622696+00:00",
       "status": "needs_verification"
     },
     {
@@ -1370,7 +1391,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:02.547960+00:00",
+      "discovered_at": "2026-12-07T18:54:07.034502+00:00",
       "status": "needs_verification"
     },
     {
@@ -1392,7 +1413,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:23.950300+00:00",
+      "discovered_at": "2026-12-07T18:54:29.202879+00:00",
       "status": "needs_verification"
     },
     {
@@ -1414,7 +1435,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:53.714454+00:00",
+      "discovered_at": "2026-12-07T18:56:00.679759+00:00",
       "status": "needs_verification"
     },
     {
@@ -1436,7 +1457,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:07.192762+00:00",
+      "discovered_at": "2026-12-07T18:55:13.963911+00:00",
       "status": "needs_verification"
     },
     {
@@ -1458,7 +1479,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:24.413837+00:00",
+      "discovered_at": "2026-12-07T18:54:27.678847+00:00",
       "status": "needs_verification"
     },
     {
@@ -1480,7 +1501,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:33.321028+00:00",
+      "discovered_at": "2026-12-07T18:53:36.491784+00:00",
       "status": "needs_verification"
     },
     {
@@ -1502,7 +1523,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:34.242561+00:00",
+      "discovered_at": "2026-12-07T18:53:37.395184+00:00",
       "status": "needs_verification"
     },
     {
@@ -1524,7 +1545,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:31.200566+00:00",
+      "discovered_at": "2026-12-07T18:53:34.057056+00:00",
       "status": "needs_verification"
     },
     {
@@ -1546,7 +1567,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:42.252047+00:00",
+      "discovered_at": "2026-12-07T18:55:43.705230+00:00",
       "status": "needs_verification"
     },
     {
@@ -1568,7 +1589,29 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:32.199137+00:00",
+      "discovered_at": "2026-12-07T18:54:35.920763+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "15 Companies Hiring for International Remote Jobs - Money Talks News",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Money Talks News",
+      "publisher_url": "https://www.moneytalksnews.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUWdPN2J1dnpqdXBpMVJSTkRza21RTDc3R29ROUJBMkkwMnNEWVNLRmw0SEpQQ2VCUVE1STlVaUpQcnl5V1A5VFRaR0NfSU9WVXRxZmRaZmVKRjhKQjQ0TkltVTBFc1k5TTlnUnBKSDhNWTFCMkRSZXh0N2NnVmZRYmR5eV8?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.moneytalksnews.com/",
+      "published": "2025-02-13T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "remote job",
+        "remote jobs",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:54:47.535676+00:00",
       "status": "needs_verification"
     },
     {
@@ -1590,7 +1633,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:37.244208+00:00",
+      "discovered_at": "2026-12-07T18:56:46.694695+00:00",
       "status": "needs_verification"
     },
     {
@@ -1612,7 +1655,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:28.389273+00:00",
+      "discovered_at": "2026-12-07T18:54:32.897357+00:00",
       "status": "needs_verification"
     },
     {
@@ -1634,7 +1677,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:10.266994+00:00",
+      "discovered_at": "2026-12-07T18:54:10.588902+00:00",
       "status": "needs_verification"
     },
     {
@@ -1656,7 +1699,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:11.170687+00:00",
+      "discovered_at": "2026-12-07T18:55:17.858143+00:00",
       "status": "needs_verification"
     },
     {
@@ -1678,7 +1721,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:24.121187+00:00",
+      "discovered_at": "2026-12-07T18:55:28.206733+00:00",
       "status": "needs_verification"
     },
     {
@@ -1699,7 +1742,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:20.003159+00:00",
+      "discovered_at": "2026-12-07T18:53:24.446460+00:00",
       "status": "needs_verification"
     },
     {
@@ -1720,7 +1763,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:54.364251+00:00",
+      "discovered_at": "2026-12-07T18:56:01.117958+00:00",
       "status": "needs_verification"
     },
     {
@@ -1741,7 +1784,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:19.971640+00:00",
+      "discovered_at": "2026-12-07T18:56:30.146607+00:00",
       "status": "needs_verification"
     },
     {
@@ -1762,7 +1805,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:39.900351+00:00",
+      "discovered_at": "2026-12-07T18:55:45.644723+00:00",
       "status": "needs_verification"
     },
     {
@@ -1783,7 +1826,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:50.749680+00:00",
+      "discovered_at": "2026-12-07T18:53:54.822690+00:00",
       "status": "needs_verification"
     },
     {
@@ -1804,7 +1847,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:01.267349+00:00",
+      "discovered_at": "2026-12-07T18:56:07.497221+00:00",
       "status": "needs_verification"
     },
     {
@@ -1825,7 +1868,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:02.066046+00:00",
+      "discovered_at": "2026-12-07T18:56:09.694202+00:00",
       "status": "needs_verification"
     },
     {
@@ -1846,7 +1889,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:05.744242+00:00",
+      "discovered_at": "2026-12-07T18:56:14.787543+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Bobcats abroad: SISAL's International Internship Program sends students to six countries in its first summer - Ohio University",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "Ohio University",
+      "publisher_url": "https://www.ohio.edu/",
+      "news_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaFQ2b2Q0aW9DM2hTT3VkMTRKMnZUZld4Z3B6b0twVXM3amtEeFFOT0ZlTDA2N0ZCSERoOWtnZ2E5VnR1cXBpV3hoeGItck9rckJjTm4yYlcteTJ1V1JiZktfNXhBdnk5UEJKcTloMFZoWUY4clFrbWQ0QksxX2ZNUnBLZDFVQjh0ZTNEcjZ1Nk83WUlMSFZaOF9fbHVZelpLZnk1UDlfeV80SVUzMFl3RlRHVnVRaFdf?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.ohio.edu/",
+      "published": "2026-09-09T07:00:00+00:00",
+      "matched_keywords": [
+        "internship",
+        "international internship",
+        "students",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:56:17.959564+00:00",
       "status": "needs_verification"
     },
     {
@@ -1867,7 +1931,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:10.490804+00:00",
+      "discovered_at": "2026-12-07T18:56:21.149369+00:00",
       "status": "needs_verification"
     },
     {
@@ -1888,7 +1952,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:05.063096+00:00",
+      "discovered_at": "2026-12-07T18:56:14.347598+00:00",
       "status": "needs_verification"
     },
     {
@@ -1909,7 +1973,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:24.174015+00:00",
+      "discovered_at": "2026-12-07T18:54:29.692375+00:00",
       "status": "needs_verification"
     },
     {
@@ -1930,7 +1994,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:21.657910+00:00",
+      "discovered_at": "2026-12-07T18:53:25.389522+00:00",
       "status": "needs_verification"
     },
     {
@@ -1951,7 +2015,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:10.780987+00:00",
+      "discovered_at": "2026-12-07T18:56:21.432352+00:00",
       "status": "needs_verification"
     },
     {
@@ -1972,7 +2036,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:54.990854+00:00",
+      "discovered_at": "2026-12-07T18:54:58.196056+00:00",
       "status": "needs_verification"
     },
     {
@@ -1993,7 +2057,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:22.126306+00:00",
+      "discovered_at": "2026-12-07T18:56:32.771226+00:00",
       "status": "needs_verification"
     },
     {
@@ -2014,7 +2078,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:26.380013+00:00",
+      "discovered_at": "2026-12-07T18:55:30.736541+00:00",
       "status": "needs_verification"
     },
     {
@@ -2035,7 +2099,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:23.523282+00:00",
+      "discovered_at": "2026-12-07T18:56:33.914464+00:00",
       "status": "needs_verification"
     },
     {
@@ -2056,7 +2120,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:25.935102+00:00",
+      "discovered_at": "2026-12-07T18:56:37.270738+00:00",
       "status": "needs_verification"
     },
     {
@@ -2077,7 +2141,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:24.466481+00:00",
+      "discovered_at": "2026-12-07T18:56:35.139762+00:00",
       "status": "needs_verification"
     },
     {
@@ -2098,7 +2162,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:31.884838+00:00",
+      "discovered_at": "2026-12-07T18:53:35.257611+00:00",
       "status": "needs_verification"
     },
     {
@@ -2119,7 +2183,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:16.844244+00:00",
+      "discovered_at": "2026-12-07T18:56:27.061370+00:00",
       "status": "needs_verification"
     },
     {
@@ -2140,7 +2204,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:22.589906+00:00",
+      "discovered_at": "2026-12-07T18:56:33.194299+00:00",
       "status": "needs_verification"
     },
     {
@@ -2161,7 +2225,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:15.544931+00:00",
+      "discovered_at": "2026-12-07T18:56:25.955986+00:00",
       "status": "needs_verification"
     },
     {
@@ -2182,7 +2246,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:05.047849+00:00",
+      "discovered_at": "2026-12-07T18:55:12.808943+00:00",
       "status": "needs_verification"
     },
     {
@@ -2203,7 +2267,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:24.702837+00:00",
+      "discovered_at": "2026-12-07T18:56:35.425798+00:00",
       "status": "needs_verification"
     },
     {
@@ -2224,7 +2288,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:43.666569+00:00",
+      "discovered_at": "2026-12-07T18:55:44.150643+00:00",
       "status": "needs_verification"
     },
     {
@@ -2245,7 +2309,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:12.360944+00:00",
+      "discovered_at": "2026-12-07T18:55:19.228432+00:00",
       "status": "needs_verification"
     },
     {
@@ -2266,7 +2330,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:45.290842+00:00",
+      "discovered_at": "2026-12-07T18:54:49.301344+00:00",
       "status": "needs_verification"
     },
     {
@@ -2287,7 +2351,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:27.665658+00:00",
+      "discovered_at": "2026-12-07T18:54:32.156090+00:00",
       "status": "needs_verification"
     },
     {
@@ -2308,7 +2372,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:26.326981+00:00",
+      "discovered_at": "2026-12-07T18:54:30.456835+00:00",
       "status": "needs_verification"
     },
     {
@@ -2329,7 +2393,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:27.922622+00:00",
+      "discovered_at": "2026-12-07T18:54:32.396311+00:00",
       "status": "needs_verification"
     },
     {
@@ -2350,7 +2414,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:41.280124+00:00",
+      "discovered_at": "2026-12-07T18:55:45.866413+00:00",
       "status": "needs_verification"
     },
     {
@@ -2371,28 +2435,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:41.758725+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "International students infuse tens of millions of dollars into local economies across the US. What happens if they stay home? - The Conversation",
-      "source": "Google News - International Student Opportunities",
-      "publisher_name": "The Conversation",
-      "publisher_url": "https://theconversation.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOS05mNUpBVnFnMVRHMkw0cWVHZFdIYkpDRmpMUXZ1cEtGZWNiaFBNOWxrLXNkTWhmd0ZDWlp3WXNDSkJQelJJeXVNcGt2QkVyajIyVTJSUHdYc3p5OXZxeGxpZl9PdlpLOE85V092M280S1oxa2RQTXk5N0g1c2t2eUhNdHp6UGlYSnlvZjNESzMyaU1xMjFWZzlfTk9ab1NvNlJFRE5aNURrQlh3TGlMVDVYeXZCTGRQUWx0QXFuaU5vWE1PaEZYOWx0b2JjUktmOGZ6LWpUOXFyUUl0V1hyWF8xNzRYRmJHSVU2dUdTbw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://theconversation.com/",
-      "published": "2025-04-17T07:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:29.839146+00:00",
+      "discovered_at": "2026-12-07T18:55:46.358724+00:00",
       "status": "needs_verification"
     },
     {
@@ -2413,7 +2456,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:08.002655+00:00",
+      "discovered_at": "2026-12-07T18:54:09.603062+00:00",
       "status": "needs_verification"
     },
     {
@@ -2434,7 +2477,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:16.212604+00:00",
+      "discovered_at": "2026-12-07T18:55:24.021057+00:00",
       "status": "needs_verification"
     },
     {
@@ -2455,7 +2498,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:47.729943+00:00",
+      "discovered_at": "2026-12-07T18:55:52.795373+00:00",
       "status": "needs_verification"
     },
     {
@@ -2476,7 +2519,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:12.135196+00:00",
+      "discovered_at": "2026-12-07T18:55:18.780683+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Annandale High School Students Headed Worldwide on Summer Scholarships - Northern Virginia Magazine",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "Northern Virginia Magazine",
+      "publisher_url": "https://northernvirginiamag.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNGZ2NFdfYU1CNEdOWlZvQXRFdE53TVRJand6blVFLXhvTjUyVENkaW1YdmE1LUJuaDhRSEZvR1NGaEdNUGp2Yk8zV01pdDZIUGVwSDRaVklDMFdaQTBGaXp4WW45eTN6MWhySHoxQmczTmNnWmFzM3Z0YzJpNmREcEdnVWxPQV9sSXpJZlJkMVUwdWVnRThOMWRYVndfUHFXTVp2ZFZpLUpjTUhOLVVQSzNleElKTDF5dDN2RFl6WC1MaHJwUFk3UnNFdw?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://northernvirginiamag.com/",
+      "published": "2023-05-26T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "worldwide"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:53:49.079452+00:00",
       "status": "needs_verification"
     },
     {
@@ -2497,7 +2561,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:43.823794+00:00",
+      "discovered_at": "2026-12-07T18:54:48.298864+00:00",
       "status": "needs_verification"
     },
     {
@@ -2518,7 +2582,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:43.445952+00:00",
+      "discovered_at": "2026-12-07T18:55:48.367068+00:00",
       "status": "needs_verification"
     },
     {
@@ -2539,7 +2603,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:52.523193+00:00",
+      "discovered_at": "2026-12-07T18:55:59.221250+00:00",
       "status": "needs_verification"
     },
     {
@@ -2560,7 +2624,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:14.805919+00:00",
+      "discovered_at": "2026-12-07T18:55:21.912354+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Renewable Energy Jobs Reach 12 Million Globally - IRENA – International Renewable Energy Agency",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "IRENA – International Renewable Energy Agency",
+      "publisher_url": "https://www.irena.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVkVuUDAxdmNpaGRaNldoZ1drMDdjaFp4SEFVNFp2TlRXMXVFMHh6azE3elRJVkJqOXNqQS1vTlNBVlJpSTBkSGo1UlFoV0pfUFZuX1c2dzlULXhqSEJUcmtOcjQ1X1RRR0R6X0kzQkRuQk5DUnhnYlBhaFg1Rm5pWFZmT3k4bm1aWF9JcXVYby1zbHV4Yi1Ic0RRYm5OM2FvYWpr?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.irena.org/",
+      "published": "2021-10-21T07:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "international",
+        "global"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:55:17.433820+00:00",
       "status": "needs_verification"
     },
     {
@@ -2581,7 +2666,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:27.855430+00:00",
+      "discovered_at": "2026-12-07T18:55:32.166426+00:00",
       "status": "needs_verification"
     },
     {
@@ -2602,28 +2687,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:49.433289+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "How to Take Free Courses from Top Universities - Techlicious",
-      "source": "Google News - Online Training",
-      "publisher_name": "Techlicious",
-      "publisher_url": "https://www.techlicious.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDJJMkxQX2V6UkNwWEtuVmg2V2I3VlQzT2JMcUpob0k4elI5dE45RFZ1dW03VHY4aGxPdDY3STU2ZmZtQjZJVWFOWVNiVWhYZUFPa3ZHSFp3NHJOM0FpeHBJb25XS2wyWXg3V0tGdWhoM2F5YUF1eFV3MEpGUGpIcFlEUDhPRFBHTXUxLUF5ODlzNTg?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.techlicious.com/",
-      "published": "2017-08-30T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "free course",
-        "free courses"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:49.881083+00:00",
+      "discovered_at": "2026-12-07T18:55:56.724283+00:00",
       "status": "needs_verification"
     },
     {
@@ -2644,7 +2708,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:27.113960+00:00",
+      "discovered_at": "2026-12-07T18:55:31.457389+00:00",
       "status": "needs_verification"
     },
     {
@@ -2665,27 +2729,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:27.595830+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "US Embassy opens Global UGRAD scholarship applications for Cambodian students - Khmer Times",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Khmer Times",
-      "publisher_url": "https://www.khmertimeskh.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcjhPU2xpaTgyS1lVNHYzN3dpNDRqa0Z4ZW1rV05GZ3Z5clRFSlVwaEtjelRGWVBadUZVSHVma2J0LS13dWxKc1BsalBicG5MekxZVG9jQk9qRnAxRFJJZjJnQUQzbXlZN2hya1F0WVhVejVnQzV5ZnRMZHA5LVJWVXpKakQzdndWbVRSaTVzb2Y0b0l6cFFuNmwtLXdvanM2S0E3cC1LR1pVQ3YyZlNXaEM3clNHQnV2?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.khmertimeskh.com/",
-      "published": "2026-12-01T17:00:39+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "students",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:25.024511+00:00",
+      "discovered_at": "2026-12-07T18:55:31.938004+00:00",
       "status": "needs_verification"
     },
     {
@@ -2705,7 +2749,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:56.970287+00:00",
+      "discovered_at": "2026-12-07T18:56:02.636135+00:00",
       "status": "needs_verification"
     },
     {
@@ -2725,7 +2769,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:00.099579+00:00",
+      "discovered_at": "2026-12-07T18:56:05.807546+00:00",
       "status": "needs_verification"
     },
     {
@@ -2745,7 +2789,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:19.765975+00:00",
+      "discovered_at": "2026-12-07T18:53:23.690351+00:00",
       "status": "needs_verification"
     },
     {
@@ -2765,7 +2809,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:59.370777+00:00",
+      "discovered_at": "2026-12-07T18:56:05.152082+00:00",
       "status": "needs_verification"
     },
     {
@@ -2785,7 +2829,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:59.867237+00:00",
+      "discovered_at": "2026-12-07T18:56:05.609700+00:00",
       "status": "needs_verification"
     },
     {
@@ -2805,7 +2849,47 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:58.631528+00:00",
+      "discovered_at": "2026-12-07T18:56:04.372241+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UAFS marks International Education Week, encourages study abroad - KUAF Public Radio",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "KUAF Public Radio",
+      "publisher_url": "https://www.kuaf.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMThCeGNCOGVZRXgyXzFabk5lYlVkUlljNEd6aG9LSHNCeFFoaGNEYWVpbThDV1cxSjRxcTZObFIzazR4RzBWdVRvbW5HLS1jMWlTYThmVlhrY0dqUTlqQnhDYTZocUlScFpFa040cU5fRDZ5MmYtbDRIajdlZzdlazRHbW1fOExZcWU4bERHNlM0RXRZY2g5YWJrSnJlVlNpaDVHN1I3TnVlZElQUkthUll4Qnd0dkE?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.kuaf.com/",
+      "published": "2026-11-13T08:00:00+00:00",
+      "matched_keywords": [
+        "international education",
+        "study abroad",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:56:07.016107+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "IIT-Madras Pravartak to start free online training programmes for teachers, educators, and school students - The Hindu",
+      "source": "Google News - Online Training",
+      "publisher_name": "The Hindu",
+      "publisher_url": "https://www.thehindu.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPazMybzE3M1RLWUtkR2ZGeGdVdFFGOTFSZTdlNTM0YnNESThoVEc2OGhfVFF2TWlILTdERU91T3lIbG9WVHNQbFRWYzBRWElBQmNlMXdWeFJtRzkwRWFySlJhdmc3Y09wSGRIc1IxbHF2VV9nLVdsMHFIT0ZzX1drTV9uckNCd25NVElwUkNtUlJJNktVWVEtX0F5YTZjekNGMHpuc010dlBMQ2NXb0dnSUdXaHRSTFJyT0VDdkVhLUE2aWpGd3RaR0lWWXQxVVg0ZXpWNFRqYlQ4X1RFaF9YTENPenlaX0lUb1ZEeFcwWC13OGNyUGdudUdmT0JuOEVfNzliT9IBiwJBVV95cUxNY205NjhEd2hoaU5rSUd4LWtsdGttM3VmcUJzMjlQU3dJbUt1a3kyTzRvMERjeDBUYVV2MjgxQTNKUi13WVNlRUszdUc2ZTBZNDBTTXpqc0RvRWJoeGE4VGFmaDBMY1pCZzBZdWdWMXdQME0yQ3kxV1NiTDk1NU1pVTN0VUpDUHRwUEVqVnFla1lMSUNqMk5lZ0ZTcDhXRVhZT2pycERHVTc4QVdhNTVsYmpsTHhFeE4tM0NvZEozMVJFVGJza3RoOGgydEpXcXRjZmJ2WE1QeUMtSE9sZ0xtd0V6YmgxdzFQN3VNdFgxZ01GUF9JSEpwMWtaLVd1b3FIODIzeng2amh3UWM?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.thehindu.com/",
+      "published": "2026-11-12T08:00:00+00:00",
+      "matched_keywords": [
+        "training",
+        "online training",
+        "students"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:55:57.405465+00:00",
       "status": "needs_verification"
     },
     {
@@ -2825,7 +2909,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:30.520070+00:00",
+      "discovered_at": "2026-12-07T18:53:34.511465+00:00",
       "status": "needs_verification"
     },
     {
@@ -2845,7 +2929,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:38.775376+00:00",
+      "discovered_at": "2026-12-07T18:56:48.129601+00:00",
       "status": "needs_verification"
     },
     {
@@ -2865,7 +2949,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:31.441149+00:00",
+      "discovered_at": "2026-12-07T18:53:34.777497+00:00",
       "status": "needs_verification"
     },
     {
@@ -2885,7 +2969,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:03.790258+00:00",
+      "discovered_at": "2026-12-07T18:55:08.913506+00:00",
       "status": "needs_verification"
     },
     {
@@ -2905,7 +2989,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:03.020060+00:00",
+      "discovered_at": "2026-12-07T18:55:08.225011+00:00",
       "status": "needs_verification"
     },
     {
@@ -2925,7 +3009,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:32.887229+00:00",
+      "discovered_at": "2026-12-07T18:53:36.269438+00:00",
       "status": "needs_verification"
     },
     {
@@ -2945,7 +3029,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:51.972479+00:00",
+      "discovered_at": "2026-12-07T18:53:55.945314+00:00",
       "status": "needs_verification"
     },
     {
@@ -2965,7 +3049,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:21.079335+00:00",
+      "discovered_at": "2026-12-07T18:55:25.212055+00:00",
       "status": "needs_verification"
     },
     {
@@ -2985,7 +3069,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:06.193126+00:00",
+      "discovered_at": "2026-12-07T18:56:15.235759+00:00",
       "status": "needs_verification"
     },
     {
@@ -3005,7 +3089,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:07.594449+00:00",
+      "discovered_at": "2026-12-07T18:56:18.226573+00:00",
       "status": "needs_verification"
     },
     {
@@ -3025,7 +3109,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:08.061540+00:00",
+      "discovered_at": "2026-12-07T18:56:18.697109+00:00",
       "status": "needs_verification"
     },
     {
@@ -3045,7 +3129,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:10.245401+00:00",
+      "discovered_at": "2026-12-07T18:56:20.914698+00:00",
       "status": "needs_verification"
     },
     {
@@ -3065,7 +3149,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:36.156438+00:00",
+      "discovered_at": "2026-12-07T18:53:39.338200+00:00",
       "status": "needs_verification"
     },
     {
@@ -3085,7 +3169,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:30.562968+00:00",
+      "discovered_at": "2026-12-07T18:54:34.487053+00:00",
       "status": "needs_verification"
     },
     {
@@ -3105,27 +3189,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:39.685104+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Chula Opens Applications for 2026 “Chula LINK Scholarship” for International Graduate Students | Newswise - Newswise",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Newswise",
-      "publisher_url": "https://www.newswise.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdEp0Q0JFZDBZVWZhaTZjdDlTM2RzanA1SXl2bTlXR1dyNUNlT0I3Nk9aVER5ZUhNR043dDlZME85cEo5S2dnSzF5SmMtdnRwaFMzUHlValJoZjU3M2VwTV9fQl9mcUFJcTFsd29kYWVYR25RdG9SSmFGZHNoVTRRX2Fpenc1RHRUS3M2SXBMN3BFeFBNTjdyR3VBUnZReDBHeEtJWWZleS1EVjdTMHdROVdGa0hDa2FBNENxcVFtMTZvY1dI0gHEAUFVX3lxTE50SnRDQkVkMFlVZmFpNmN0OVMzZHNqcDVJeXZtOVdHV3I1Q2VPQjc2T1pURHllSE1HTjd0OVkwTzlwSjlLZ2dLMXlKYy12dHBoUzNQeVVqUmhmNTczZXBNX19CX2ZxQUlxMWx3b2RhZVhHblF0b1JKYUZkc2hVNFFfYWl6dzVEdFRLczZJcEw3cEV4UE1ON3JHdUFSdlF4MEd4S0lZZmV5LURWN1Mwd1E5V0ZrSENrYUE0Q3FxUW0xNm9jV0g?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.newswise.com/",
-      "published": "2026-04-17T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "students",
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:26.707502+00:00",
+      "discovered_at": "2026-12-07T18:53:43.550397+00:00",
       "status": "needs_verification"
     },
     {
@@ -3145,7 +3209,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:43.603859+00:00",
+      "discovered_at": "2026-12-07T18:54:50.077559+00:00",
       "status": "needs_verification"
     },
     {
@@ -3165,7 +3229,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:05.392226+00:00",
+      "discovered_at": "2026-12-07T18:54:09.303106+00:00",
       "status": "needs_verification"
     },
     {
@@ -3185,7 +3249,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:16.271624+00:00",
+      "discovered_at": "2026-12-07T18:56:26.640542+00:00",
       "status": "needs_verification"
     },
     {
@@ -3205,7 +3269,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:35.784565+00:00",
+      "discovered_at": "2026-12-07T18:56:45.484554+00:00",
       "status": "needs_verification"
     },
     {
@@ -3225,7 +3289,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:41.882445+00:00",
+      "discovered_at": "2026-12-07T18:53:44.923461+00:00",
       "status": "needs_verification"
     },
     {
@@ -3245,7 +3309,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:25.159170+00:00",
+      "discovered_at": "2026-12-07T18:56:36.092206+00:00",
       "status": "needs_verification"
     },
     {
@@ -3265,7 +3329,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:44.016912+00:00",
+      "discovered_at": "2026-12-07T18:53:49.633612+00:00",
       "status": "needs_verification"
     },
     {
@@ -3285,7 +3349,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:44.809171+00:00",
+      "discovered_at": "2026-12-07T18:54:47.808804+00:00",
       "status": "needs_verification"
     },
     {
@@ -3305,27 +3369,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:37.991014+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Renewable energy and jobs: Annual review 2025 - IRENA – International Renewable Energy Agency",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "IRENA – International Renewable Energy Agency",
-      "publisher_url": "https://www.irena.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0ZBQXRfMWxGZGhwbktvN2hSLWJTUlVsekliMjJrNWlOZmY2dzB1OXdUeWZ1UGtpMWRENEhLT0VWbFNQM0ZBZkxxRUNoRjc3NV9RYXNBRVd5TkZMNHEyZGJ2QnMwZzdJQnBrcjJzSTZ0dXZsdkFocXI2TUYyV0JieXdhZ21DUjJ1N0NPYzA4WVNpdw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.irena.org/",
-      "published": "2026-01-11T08:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:05.301199+00:00",
+      "discovered_at": "2026-12-07T18:56:47.608964+00:00",
       "status": "needs_verification"
     },
     {
@@ -3345,7 +3389,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:10.036948+00:00",
+      "discovered_at": "2026-12-07T18:54:12.420180+00:00",
       "status": "needs_verification"
     },
     {
@@ -3365,7 +3409,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:06.448052+00:00",
+      "discovered_at": "2026-12-07T18:55:13.263458+00:00",
       "status": "needs_verification"
     },
     {
@@ -3385,7 +3429,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:45.746302+00:00",
+      "discovered_at": "2026-12-07T18:54:50.361349+00:00",
       "status": "needs_verification"
     },
     {
@@ -3405,7 +3449,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:12.677997+00:00",
+      "discovered_at": "2026-12-07T18:54:13.722789+00:00",
       "status": "needs_verification"
     },
     {
@@ -3425,7 +3469,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:46.895053+00:00",
+      "discovered_at": "2026-12-07T18:54:50.880217+00:00",
       "status": "needs_verification"
     },
     {
@@ -3445,7 +3489,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:26.669290+00:00",
+      "discovered_at": "2026-12-07T18:56:37.479498+00:00",
       "status": "needs_verification"
     },
     {
@@ -3465,27 +3509,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:25.595876+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "International Education Week 2025 to focus on Global Workforce Readiness - Ohio University",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Ohio University",
-      "publisher_url": "https://www.ohio.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObDc5cHpIdHZ4T2hnYVlxdl9TT25qMmJfUnZ5eVRxclVzUzYtcEFhbFdXa1FMaDZ1SVB3dUFkRmhXcEFpLTdvTjJUTktPT2twRUtOdWZiSUJoWHVJZjN6anhsZlFVcFQ3MUVZalpvVVJoMnduTnc3eGhyS0p0UHBGaWJibG9NU1BWRDVJT3lYTC1hbmI0UERTYlBReUdTMEF6b2c?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.ohio.edu/",
-      "published": "2025-10-24T07:00:00+00:00",
-      "matched_keywords": [
-        "international education",
-        "international",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:29.139260+00:00",
+      "discovered_at": "2026-12-07T18:54:29.976554+00:00",
       "status": "needs_verification"
     },
     {
@@ -3505,7 +3529,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:25.345965+00:00",
+      "discovered_at": "2026-12-07T18:54:29.428279+00:00",
       "status": "needs_verification"
     },
     {
@@ -3525,7 +3549,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:38.274410+00:00",
+      "discovered_at": "2026-12-07T18:56:47.908181+00:00",
       "status": "needs_verification"
     },
     {
@@ -3545,7 +3569,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:30.540002+00:00",
+      "discovered_at": "2026-12-07T18:56:40.812505+00:00",
       "status": "needs_verification"
     },
     {
@@ -3565,7 +3589,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:29.642725+00:00",
+      "discovered_at": "2026-12-07T18:54:33.775051+00:00",
       "status": "needs_verification"
     },
     {
@@ -3585,7 +3609,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:42.501366+00:00",
+      "discovered_at": "2026-12-07T18:55:47.370248+00:00",
       "status": "needs_verification"
     },
     {
@@ -3605,7 +3629,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:31.948831+00:00",
+      "discovered_at": "2026-12-07T18:54:35.714973+00:00",
       "status": "needs_verification"
     },
     {
@@ -3625,7 +3649,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:07.674487+00:00",
+      "discovered_at": "2026-12-07T18:55:14.449339+00:00",
       "status": "needs_verification"
     },
     {
@@ -3645,7 +3669,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:07.442904+00:00",
+      "discovered_at": "2026-12-07T18:55:14.204242+00:00",
       "status": "needs_verification"
     },
     {
@@ -3665,7 +3689,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:26.813441+00:00",
+      "discovered_at": "2026-12-07T18:54:31.136458+00:00",
       "status": "needs_verification"
     },
     {
@@ -3685,7 +3709,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:49.514406+00:00",
+      "discovered_at": "2026-12-07T18:53:53.608832+00:00",
       "status": "needs_verification"
     },
     {
@@ -3705,7 +3729,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:51.782984+00:00",
+      "discovered_at": "2026-12-07T18:55:58.796919+00:00",
       "status": "needs_verification"
     },
     {
@@ -3725,7 +3749,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:49.170134+00:00",
+      "discovered_at": "2026-12-07T18:55:56.456269+00:00",
       "status": "needs_verification"
     },
     {
@@ -3745,7 +3769,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:23.664440+00:00",
+      "discovered_at": "2026-12-07T18:55:27.800731+00:00",
       "status": "needs_verification"
     },
     {
@@ -3765,7 +3789,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:23.899590+00:00",
+      "discovered_at": "2026-12-07T18:55:28.015074+00:00",
       "status": "needs_verification"
     },
     {
@@ -3785,7 +3809,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:32.688796+00:00",
+      "discovered_at": "2026-12-07T18:54:36.380011+00:00",
       "status": "needs_verification"
     },
     {
@@ -3805,7 +3829,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:32.443321+00:00",
+      "discovered_at": "2026-12-07T18:54:36.148195+00:00",
       "status": "needs_verification"
     },
     {
@@ -3824,7 +3848,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:21.420901+00:00",
+      "discovered_at": "2026-12-07T18:53:25.604234+00:00",
       "status": "needs_verification"
     },
     {
@@ -3843,7 +3867,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:21.197899+00:00",
+      "discovered_at": "2026-12-07T18:53:25.168923+00:00",
       "status": "needs_verification"
     },
     {
@@ -3862,7 +3886,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:57.951786+00:00",
+      "discovered_at": "2026-12-07T18:56:03.355750+00:00",
       "status": "needs_verification"
     },
     {
@@ -3881,7 +3905,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:00.337907+00:00",
+      "discovered_at": "2026-12-07T18:56:06.537780+00:00",
       "status": "needs_verification"
     },
     {
@@ -3900,7 +3924,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:01.027956+00:00",
+      "discovered_at": "2026-12-07T18:56:06.279049+00:00",
       "status": "needs_verification"
     },
     {
@@ -3919,7 +3943,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:09.985982+00:00",
+      "discovered_at": "2026-12-07T18:56:20.678857+00:00",
       "status": "needs_verification"
     },
     {
@@ -3938,7 +3962,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:04.808388+00:00",
+      "discovered_at": "2026-12-07T18:56:13.895133+00:00",
       "status": "needs_verification"
     },
     {
@@ -3957,7 +3981,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:02.823231+00:00",
+      "discovered_at": "2026-12-07T18:56:11.961594+00:00",
       "status": "needs_verification"
     },
     {
@@ -3976,7 +4000,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:08.766668+00:00",
+      "discovered_at": "2026-12-07T18:56:19.467264+00:00",
       "status": "needs_verification"
     },
     {
@@ -3995,7 +4019,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:05.970498+00:00",
+      "discovered_at": "2026-12-07T18:56:15.009953+00:00",
       "status": "needs_verification"
     },
     {
@@ -4014,7 +4038,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:42.342457+00:00",
+      "discovered_at": "2026-12-07T18:53:46.213027+00:00",
       "status": "needs_verification"
     },
     {
@@ -4033,7 +4057,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:03.526263+00:00",
+      "discovered_at": "2026-12-07T18:56:12.418368+00:00",
       "status": "needs_verification"
     },
     {
@@ -4052,7 +4076,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:28.876597+00:00",
+      "discovered_at": "2026-12-07T18:53:32.330607+00:00",
       "status": "needs_verification"
     },
     {
@@ -4071,7 +4095,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:02.758819+00:00",
+      "discovered_at": "2026-12-07T18:55:07.742572+00:00",
       "status": "needs_verification"
     },
     {
@@ -4090,7 +4114,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:38.031065+00:00",
+      "discovered_at": "2026-12-07T18:53:41.879954+00:00",
       "status": "needs_verification"
     },
     {
@@ -4109,7 +4133,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:06.878970+00:00",
+      "discovered_at": "2026-12-07T18:56:15.909185+00:00",
       "status": "needs_verification"
     },
     {
@@ -4128,7 +4152,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:42.632134+00:00",
+      "discovered_at": "2026-12-07T18:54:47.291919+00:00",
       "status": "needs_verification"
     },
     {
@@ -4147,7 +4171,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:45.664562+00:00",
+      "discovered_at": "2026-12-07T18:53:49.885831+00:00",
       "status": "needs_verification"
     },
     {
@@ -4166,7 +4190,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:42.414513+00:00",
+      "discovered_at": "2026-12-07T18:54:46.611415+00:00",
       "status": "needs_verification"
     },
     {
@@ -4185,7 +4209,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:14.341239+00:00",
+      "discovered_at": "2026-12-07T18:56:24.750419+00:00",
       "status": "needs_verification"
     },
     {
@@ -4204,26 +4228,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:29.549129+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Number of students in higher education more than doubled in 20 years, but inequalities remain - UNESCO",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "UNESCO",
-      "publisher_url": "https://www.unesco.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUkzd2x1SVVRUHlMUUF6UkxVUTgteGRIazZmeEhUMWc0dFdQN2dYR2pKNVN2LXZ1RUFvM0h2VTUwc0ZRQVpJSkpRRXJOb01ZNWFjMWxhQWhRUXBoMlRqcWVpVzlRUUM5TjlmczlaZXFNaWtTVmtxUzVjaU03c2pxNHZ1UnJLM1lOeUw2NTJ3VUwxZDMxTGxpVnNVbnBMZ2otZXJuX2ZIRUVsRFdMeGc?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.unesco.org/",
-      "published": "2026-05-12T07:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "higher education"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:18.833600+00:00",
+      "discovered_at": "2026-12-07T18:53:32.859945+00:00",
       "status": "needs_verification"
     },
     {
@@ -4242,7 +4247,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:30.766906+00:00",
+      "discovered_at": "2026-12-07T18:54:30.903793+00:00",
       "status": "needs_verification"
     },
     {
@@ -4261,7 +4266,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:35.404844+00:00",
+      "discovered_at": "2026-12-07T18:53:38.656666+00:00",
       "status": "needs_verification"
     },
     {
@@ -4280,13 +4285,13 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:24.866530+00:00",
+      "discovered_at": "2026-12-07T18:54:27.983752+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "How Study Abroad Program Shaped Poole Student’s Global Perspective - NC State Poole College of Management",
+      "title": "How Study Abroad Program Shaped Poole Student’s Global Perspective - Poole College of Management",
       "source": "Google News - Study Abroad",
-      "publisher_name": "NC State Poole College of Management",
+      "publisher_name": "Poole College of Management",
       "publisher_url": "https://poole.ncsu.edu/",
       "news_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXJ5V3N1VVZsUHUwTV9wTmY5bFMzaWoxeDBnQkx4eWZhbTNWZWNLZ1k0dE1QS2dkZ2JDaUJCRmpOMUktV2hYRUVXTXgteGZFUll4N2dCV19fcmtrVTNkRGZZM01MWEo0MlhtYXlpTDE3SVhCaTNTdGpIVmVfTFB4MHlfY2R3V3MzTU5IbFUtYXVZbU1ZR3JtVGg2U0wxTDZoZUNjMU4td28?oc=5",
       "resolved_url": "",
@@ -4299,7 +4304,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:16.018127+00:00",
+      "discovered_at": "2026-12-07T18:56:26.378286+00:00",
       "status": "needs_verification"
     },
     {
@@ -4318,7 +4323,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:04.257975+00:00",
+      "discovered_at": "2026-12-07T18:55:11.853276+00:00",
       "status": "needs_verification"
     },
     {
@@ -4337,7 +4342,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:09.306721+00:00",
+      "discovered_at": "2026-12-07T18:55:16.101391+00:00",
       "status": "needs_verification"
     },
     {
@@ -4356,7 +4361,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:25.091099+00:00",
+      "discovered_at": "2026-12-07T18:54:28.199024+00:00",
       "status": "needs_verification"
     },
     {
@@ -4375,7 +4380,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:15.788333+00:00",
+      "discovered_at": "2026-12-07T18:56:26.175311+00:00",
       "status": "needs_verification"
     },
     {
@@ -4394,7 +4399,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:35.566025+00:00",
+      "discovered_at": "2026-12-07T18:55:39.468072+00:00",
       "status": "needs_verification"
     },
     {
@@ -4413,7 +4418,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:17.845231+00:00",
+      "discovered_at": "2026-12-07T18:56:28.029606+00:00",
       "status": "needs_verification"
     },
     {
@@ -4432,7 +4437,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:12.875690+00:00",
+      "discovered_at": "2026-12-07T18:56:23.246478+00:00",
       "status": "needs_verification"
     },
     {
@@ -4451,7 +4456,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:17.350549+00:00",
+      "discovered_at": "2026-12-07T18:56:27.796799+00:00",
       "status": "needs_verification"
     },
     {
@@ -4470,7 +4475,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:16.572323+00:00",
+      "discovered_at": "2026-12-07T18:56:26.839563+00:00",
       "status": "needs_verification"
     },
     {
@@ -4489,7 +4494,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:40.814766+00:00",
+      "discovered_at": "2026-12-07T18:55:42.981326+00:00",
       "status": "needs_verification"
     },
     {
@@ -4508,7 +4513,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:50.113252+00:00",
+      "discovered_at": "2026-12-07T18:55:57.199777+00:00",
       "status": "needs_verification"
     },
     {
@@ -4527,26 +4532,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:14.606795+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Stay at home, have a global career - The Hindu",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "The Hindu",
-      "publisher_url": "https://www.thehindu.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbkdwbVFDelR2SWN1OTBYQ1pxcm5WX1NIanF2eUFxaF8tMkhXa19uUHJnbGFxbThKSTlXRmVTTHNZSmhfQlBQdVo1WHBwVlFOVVpxRnA5clZQdUtfT3RHQ2dmUlVkZGpNM3FhZUpyVHZTd0ZSM3E4R25wUFJTVy1BLU1fSzhoVktUbmNzamh0eU9La0lUSnBZVmVkNnHSAaMBQVVfeXFMTlNkVmlNQzFaY1Fsd1dhTkd0d1FJUmJkXzFOMG9PeFVTUlVHZG5QdW05QjhmTlBfdDhtVjlHNm1zZzNiN2hSajRydkhRN3NzSlhaRm1EcWhQRnU4UnFqdVJwNHRrbmp3RDVOVVdha0RiMkdOVXNRS21rbmRqdHQ0dEFORDByYm45Yi1LNml0V3R3ajE0aW5jUzFHb281eTJ6SVdrZw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.thehindu.com/",
-      "published": "2026-02-18T08:00:00+00:00",
-      "matched_keywords": [
-        "career",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:46.214652+00:00",
+      "discovered_at": "2026-12-07T18:56:24.975640+00:00",
       "status": "needs_verification"
     },
     {
@@ -4565,7 +4551,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:42.868255+00:00",
+      "discovered_at": "2026-12-07T18:54:46.814423+00:00",
       "status": "needs_verification"
     },
     {
@@ -4584,7 +4570,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:15.325287+00:00",
+      "discovered_at": "2026-12-07T18:56:25.740290+00:00",
       "status": "needs_verification"
     },
     {
@@ -4603,7 +4589,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:20.860928+00:00",
+      "discovered_at": "2026-12-07T18:55:24.990287+00:00",
       "status": "needs_verification"
     },
     {
@@ -4622,7 +4608,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:41.670002+00:00",
+      "discovered_at": "2026-12-07T18:53:45.682469+00:00",
       "status": "needs_verification"
     },
     {
@@ -4641,7 +4627,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:06.976996+00:00",
+      "discovered_at": "2026-12-07T18:55:13.726212+00:00",
       "status": "needs_verification"
     },
     {
@@ -4660,7 +4646,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:44.735204+00:00",
+      "discovered_at": "2026-12-07T18:53:48.408269+00:00",
       "status": "needs_verification"
     },
     {
@@ -4679,7 +4665,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:28.871125+00:00",
+      "discovered_at": "2026-12-07T18:54:33.328721+00:00",
       "status": "needs_verification"
     },
     {
@@ -4698,7 +4684,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:22.237333+00:00",
+      "discovered_at": "2026-12-07T18:55:26.361702+00:00",
       "status": "needs_verification"
     },
     {
@@ -4717,7 +4703,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:35.295361+00:00",
+      "discovered_at": "2026-12-07T18:56:45.250436+00:00",
       "status": "needs_verification"
     },
     {
@@ -4736,7 +4722,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:00.716133+00:00",
+      "discovered_at": "2026-12-07T18:55:05.501305+00:00",
       "status": "needs_verification"
     },
     {
@@ -4755,7 +4741,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:27.401201+00:00",
+      "discovered_at": "2026-12-07T18:54:31.943768+00:00",
       "status": "needs_verification"
     },
     {
@@ -4774,7 +4760,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:11.405462+00:00",
+      "discovered_at": "2026-12-07T18:55:18.090768+00:00",
       "status": "needs_verification"
     },
     {
@@ -4793,7 +4779,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:37.505159+00:00",
+      "discovered_at": "2026-12-07T18:56:47.194330+00:00",
       "status": "needs_verification"
     },
     {
@@ -4812,7 +4798,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:33.036563+00:00",
+      "discovered_at": "2026-12-07T18:56:42.785321+00:00",
       "status": "needs_verification"
     },
     {
@@ -4831,7 +4817,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:08.405612+00:00",
+      "discovered_at": "2026-12-07T18:55:15.130136+00:00",
       "status": "needs_verification"
     },
     {
@@ -4850,26 +4836,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:43.384102+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "16 Best Overseas Jobs for Americans and 10 Companies Hiring Now - Money Talks News",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Money Talks News",
-      "publisher_url": "https://www.moneytalksnews.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3h2ODdITGVvUHE3ODJuREdJY09DaUs3Z09Yd0xvWDQ3a19Tb3JaRDEtR3BtejhkR1ZyakdtSlhkYkFQLVY0RWJyZXp4SnlrakdTR1N4RGxVTU51enZ0UkVhRzNCbTZRbUV3cFB1YXQ1YkJwR001ek1lMUs0WFptS0Zha2lJZGwzUm4wVkE1dmp5aXM?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.moneytalksnews.com/",
-      "published": "2025-02-13T08:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:44.084760+00:00",
+      "discovered_at": "2026-12-07T18:54:48.024571+00:00",
       "status": "needs_verification"
     },
     {
@@ -4888,7 +4855,26 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:42.954313+00:00",
+      "discovered_at": "2026-12-07T18:55:47.894673+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Top 12 online cybersecurity courses for 2025 - TechTarget",
+      "source": "Google News - Online Training",
+      "publisher_name": "TechTarget",
+      "publisher_url": "https://www.techtarget.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaXp0Z18yVVEtU3VtLXQ4NFlybXN6bGhCQkU4S1VObjVlQTRhdHhWVkpBekFOaUE1Z2xOT1ZndjhQUXJDYVZtLTlEMnRoT1RiSGJCRTZfRWEzclpIVWl0SWdLNktLVDI3RWZGWVctRllFNDFOcjc4b09xY2lEX2dkaXNQUDBldW9LUDViTw?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.techtarget.com/",
+      "published": "2025-01-14T08:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-07T18:55:53.492585+00:00",
       "status": "needs_verification"
     },
     {
@@ -4907,7 +4893,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:04.032214+00:00",
+      "discovered_at": "2026-12-07T18:55:11.592667+00:00",
       "status": "needs_verification"
     },
     {
@@ -4926,7 +4912,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:41.031338+00:00",
+      "discovered_at": "2026-12-07T18:55:45.165030+00:00",
       "status": "needs_verification"
     },
     {
@@ -4945,7 +4931,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:53.237618+00:00",
+      "discovered_at": "2026-12-07T18:55:59.958620+00:00",
       "status": "needs_verification"
     },
     {
@@ -4964,7 +4950,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:49.762120+00:00",
+      "discovered_at": "2026-12-07T18:53:53.852850+00:00",
       "status": "needs_verification"
     },
     {
@@ -4983,7 +4969,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:36.761842+00:00",
+      "discovered_at": "2026-12-07T18:56:46.187956+00:00",
       "status": "needs_verification"
     },
     {
@@ -5002,7 +4988,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:33.305973+00:00",
+      "discovered_at": "2026-12-07T18:56:43.022179+00:00",
       "status": "needs_verification"
     },
     {
@@ -5021,7 +5007,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:28.614800+00:00",
+      "discovered_at": "2026-12-07T18:54:33.120594+00:00",
       "status": "needs_verification"
     },
     {
@@ -5040,7 +5026,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:46.137984+00:00",
+      "discovered_at": "2026-12-07T18:53:50.318925+00:00",
       "status": "needs_verification"
     },
     {
@@ -5059,7 +5045,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:21.999674+00:00",
+      "discovered_at": "2026-12-07T18:55:26.109525+00:00",
       "status": "needs_verification"
     },
     {
@@ -5078,7 +5064,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:42.004874+00:00",
+      "discovered_at": "2026-12-07T18:55:46.586716+00:00",
       "status": "needs_verification"
     },
     {
@@ -5097,7 +5083,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:52.042595+00:00",
+      "discovered_at": "2026-12-07T18:55:59.009335+00:00",
       "status": "needs_verification"
     },
     {
@@ -5116,7 +5102,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:22.919810+00:00",
+      "discovered_at": "2026-12-07T18:55:27.358746+00:00",
       "status": "needs_verification"
     },
     {
@@ -5135,7 +5121,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:15.512080+00:00",
+      "discovered_at": "2026-12-07T18:55:23.358611+00:00",
       "status": "needs_verification"
     },
     {
@@ -5154,7 +5140,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:51.044985+00:00",
+      "discovered_at": "2026-12-07T18:55:58.112858+00:00",
       "status": "needs_verification"
     },
     {
@@ -5173,7 +5159,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:25.957055+00:00",
+      "discovered_at": "2026-12-07T18:55:30.272776+00:00",
       "status": "needs_verification"
     },
     {
@@ -5192,7 +5178,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:30.683380+00:00",
+      "discovered_at": "2026-12-07T18:55:35.034348+00:00",
       "status": "needs_verification"
     },
     {
@@ -5211,7 +5197,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:28.340117+00:00",
+      "discovered_at": "2026-12-07T18:55:32.670728+00:00",
       "status": "needs_verification"
     },
     {
@@ -5230,7 +5216,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:21.782804+00:00",
+      "discovered_at": "2026-12-07T18:55:25.879771+00:00",
       "status": "needs_verification"
     },
     {
@@ -5249,7 +5235,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:29.951898+00:00",
+      "discovered_at": "2026-12-07T18:55:34.297231+00:00",
       "status": "needs_verification"
     },
     {
@@ -5268,7 +5254,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:15.758471+00:00",
+      "discovered_at": "2026-12-07T18:55:23.602827+00:00",
       "status": "needs_verification"
     },
     {
@@ -5287,25 +5273,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:27.358015+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Nepal’s Education Future: From Sending Students Abroad to Attracting the World - Singhadurbar News",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "Singhadurbar News",
-      "publisher_url": "https://singhadurbarnews.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1faGRiZ1BwYjZST3AzVGNKTnRlWVVSTGRKQk9COEpQZ1k4dUhLZ0JpU2RBdExkazhxbktHTnhqa1lydUxIUUdFeFY2YTBJUlM0RGZZVG13?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://singhadurbarnews.com/",
-      "published": "2026-12-06T03:59:24+00:00",
-      "matched_keywords": [
-        "students"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:00.795558+00:00",
+      "discovered_at": "2026-12-07T18:55:31.700936+00:00",
       "status": "needs_verification"
     },
     {
@@ -5323,7 +5291,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:56.503723+00:00",
+      "discovered_at": "2026-12-07T18:56:02.185458+00:00",
       "status": "needs_verification"
     },
     {
@@ -5341,7 +5309,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:57.206807+00:00",
+      "discovered_at": "2026-12-07T18:56:02.859239+00:00",
       "status": "needs_verification"
     },
     {
@@ -5359,7 +5327,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:58.196287+00:00",
+      "discovered_at": "2026-12-07T18:56:03.853062+00:00",
       "status": "needs_verification"
     },
     {
@@ -5377,7 +5345,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:38.672824+00:00",
+      "discovered_at": "2026-12-07T18:55:43.473465+00:00",
       "status": "needs_verification"
     },
     {
@@ -5395,7 +5363,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:59.610604+00:00",
+      "discovered_at": "2026-12-07T18:56:05.390923+00:00",
       "status": "needs_verification"
     },
     {
@@ -5413,7 +5381,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:58.421751+00:00",
+      "discovered_at": "2026-12-07T18:56:04.090630+00:00",
       "status": "needs_verification"
     },
     {
@@ -5431,7 +5399,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:58.879949+00:00",
+      "discovered_at": "2026-12-07T18:56:04.677051+00:00",
       "status": "needs_verification"
     },
     {
@@ -5449,7 +5417,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:57.461592+00:00",
+      "discovered_at": "2026-12-07T18:56:03.107980+00:00",
       "status": "needs_verification"
     },
     {
@@ -5467,7 +5435,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:03.806671+00:00",
+      "discovered_at": "2026-12-07T18:56:12.671491+00:00",
       "status": "needs_verification"
     },
     {
@@ -5485,7 +5453,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:04.327728+00:00",
+      "discovered_at": "2026-12-07T18:56:12.912668+00:00",
       "status": "needs_verification"
     },
     {
@@ -5503,7 +5471,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:57.263404+00:00",
+      "discovered_at": "2026-12-07T18:54:00.191194+00:00",
       "status": "needs_verification"
     },
     {
@@ -5521,7 +5489,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:05.522090+00:00",
+      "discovered_at": "2026-12-07T18:56:14.564978+00:00",
       "status": "needs_verification"
     },
     {
@@ -5539,7 +5507,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:04.070669+00:00",
+      "discovered_at": "2026-12-07T18:56:13.131310+00:00",
       "status": "needs_verification"
     },
     {
@@ -5557,7 +5525,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:07.129676+00:00",
+      "discovered_at": "2026-12-07T18:56:16.157556+00:00",
       "status": "needs_verification"
     },
     {
@@ -5575,7 +5543,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:02.286881+00:00",
+      "discovered_at": "2026-12-07T18:55:07.513688+00:00",
       "status": "needs_verification"
     },
     {
@@ -5593,7 +5561,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:08.539823+00:00",
+      "discovered_at": "2026-12-07T18:56:19.232463+00:00",
       "status": "needs_verification"
     },
     {
@@ -5611,7 +5579,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:06.417443+00:00",
+      "discovered_at": "2026-12-07T18:56:15.454310+00:00",
       "status": "needs_verification"
     },
     {
@@ -5629,7 +5597,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:26.243711+00:00",
+      "discovered_at": "2026-12-07T18:53:29.757678+00:00",
       "status": "needs_verification"
     },
     {
@@ -5647,7 +5615,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:11.460054+00:00",
+      "discovered_at": "2026-12-07T18:56:22.076492+00:00",
       "status": "needs_verification"
     },
     {
@@ -5665,7 +5633,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:43.134871+00:00",
+      "discovered_at": "2026-12-07T18:54:47.074656+00:00",
       "status": "needs_verification"
     },
     {
@@ -5683,7 +5651,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:13.611863+00:00",
+      "discovered_at": "2026-12-07T18:56:24.007349+00:00",
       "status": "needs_verification"
     },
     {
@@ -5701,7 +5669,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:44.474503+00:00",
+      "discovered_at": "2026-12-07T18:53:50.767296+00:00",
       "status": "needs_verification"
     },
     {
@@ -5719,7 +5687,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:13.351181+00:00",
+      "discovered_at": "2026-12-07T18:56:23.721721+00:00",
       "status": "needs_verification"
     },
     {
@@ -5737,7 +5705,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:27:44.251199+00:00",
+      "discovered_at": "2026-12-07T18:53:48.159518+00:00",
       "status": "needs_verification"
     },
     {
@@ -5755,7 +5723,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:17.092929+00:00",
+      "discovered_at": "2026-12-07T18:56:27.276826+00:00",
       "status": "needs_verification"
     },
     {
@@ -5773,7 +5741,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:18.593087+00:00",
+      "discovered_at": "2026-12-07T18:56:29.234740+00:00",
       "status": "needs_verification"
     },
     {
@@ -5791,7 +5759,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:58.810626+00:00",
+      "discovered_at": "2026-12-07T18:55:03.592188+00:00",
       "status": "needs_verification"
     },
     {
@@ -5809,7 +5777,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:31.484580+00:00",
+      "discovered_at": "2026-12-07T18:54:35.197630+00:00",
       "status": "needs_verification"
     },
     {
@@ -5827,7 +5795,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:17.587095+00:00",
+      "discovered_at": "2026-12-07T18:56:27.516318+00:00",
       "status": "needs_verification"
     },
     {
@@ -5845,13 +5813,13 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:04.511084+00:00",
+      "discovered_at": "2026-12-07T18:55:12.568716+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Survey Finds Teens Worldwide Are Lost in the Transition After High School - The 74",
+      "title": "Survey Finds Teens Worldwide Are Lost in the Transition After High School - The 74 Million",
       "source": "Google News - Global Jobs",
-      "publisher_name": "The 74",
+      "publisher_name": "The 74 Million",
       "publisher_url": "https://www.the74million.org/",
       "news_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUhlVjFWQ3p5Z3hCMVhUelJhaTNmUTBjSXJJbkVMeXJNS0JDTTFieG56QW9XT2JaZHZVMjN4dnRDbGZzNFFVb3h6OVc5LW5VSVo1YTZPZ2s0MGRoY3RqUnBTcmhwUFZSVUFudTdxa3ZoM1VvTjlxbkFvWnpKNndSUjZKbXNieEVuUGtocENqSmJFTVZRZC1GRDJKUUxhRzBTZUs0bDQ4QkNzUHNsT0NTMg?oc=5",
       "resolved_url": "",
@@ -5863,7 +5831,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:07.905015+00:00",
+      "discovered_at": "2026-12-07T18:55:14.690834+00:00",
       "status": "needs_verification"
     },
     {
@@ -5881,7 +5849,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:27.620215+00:00",
+      "discovered_at": "2026-12-07T18:56:38.919790+00:00",
       "status": "needs_verification"
     },
     {
@@ -5899,7 +5867,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:44.562087+00:00",
+      "discovered_at": "2026-12-07T18:54:48.781054+00:00",
       "status": "needs_verification"
     },
     {
@@ -5917,7 +5885,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:29.875392+00:00",
+      "discovered_at": "2026-12-07T18:54:34.021009+00:00",
       "status": "needs_verification"
     },
     {
@@ -5935,7 +5903,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:11.883142+00:00",
+      "discovered_at": "2026-12-07T18:55:18.559691+00:00",
       "status": "needs_verification"
     },
     {
@@ -5953,7 +5921,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:27.385067+00:00",
+      "discovered_at": "2026-12-07T18:56:38.697224+00:00",
       "status": "needs_verification"
     },
     {
@@ -5971,7 +5939,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:08.168464+00:00",
+      "discovered_at": "2026-12-07T18:55:14.913626+00:00",
       "status": "needs_verification"
     },
     {
@@ -5989,7 +5957,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:27.917018+00:00",
+      "discovered_at": "2026-12-07T18:56:38.422806+00:00",
       "status": "needs_verification"
     },
     {
@@ -6007,7 +5975,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:46.556376+00:00",
+      "discovered_at": "2026-12-07T18:55:51.589813+00:00",
       "status": "needs_verification"
     },
     {
@@ -6025,7 +5993,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:30:28.440471+00:00",
+      "discovered_at": "2026-12-07T18:56:39.385549+00:00",
       "status": "needs_verification"
     },
     {
@@ -6043,7 +6011,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:28:47.592096+00:00",
+      "discovered_at": "2026-12-07T18:54:52.107350+00:00",
       "status": "needs_verification"
     },
     {
@@ -6061,7 +6029,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-06T15:29:45.882218+00:00",
+      "discovered_at": "2026-12-07T18:55:50.823472+00:00",
       "status": "needs_verification"
     }
   ]
