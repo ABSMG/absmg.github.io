@@ -858,6 +858,48 @@ def passed_verification_engine(item):
     sufficiently verified.
     """
 
+    # Reject records requiring manual review.
+    if item.get("needs_human_review") is True:
+        return False
+
+    # Independently reject unresolved Google News records.
+    resolution_required = item.get(
+        "google_news_resolution_required",
+        False
+    )
+
+    if resolution_required is True:
+        return False
+
+    resolution_status = clean(
+        item.get("google_news_resolution_status", "")
+    ).lower()
+
+    if resolution_status in {
+        "unresolved",
+        "failed",
+        "error",
+        "unavailable",
+    }:
+        return False
+
+    original_news_url = clean(
+        item.get("news_url", "")
+    )
+
+    if original_news_url:
+        hostname = (
+            urlparse(original_news_url).hostname or ""
+        ).lower()
+
+        is_google_news = (
+            hostname == "news.google.com"
+            or hostname.endswith(".news.google.com")
+        )
+
+        if is_google_news and resolution_status != "resolved":
+            return False
+
     verification_level = clean(
         item.get(
             "verification_level"

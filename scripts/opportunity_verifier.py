@@ -4339,7 +4339,34 @@ def determine_verification(item):
     })
 
     # ---------------------------------------------------------
-    # 3. Stop safely when no valid source URL exists
+    # 3. Stop safely when Google News resolution fails
+    # ---------------------------------------------------------
+
+    if unresolved_google_news:
+        result["verification_level"] = "failed"
+        result["source_verified"] = False
+        result["page_reachable"] = False
+        result["opportunity_relevant"] = False
+        result["needs_human_review"] = True
+        result["opportunity_classification"] = (
+            "google_news_resolution_failed"
+        )
+        result["verification_reason"] = (
+            "Google News URL could not be resolved to a "
+            "specific publisher article."
+        )
+        result["verification_error"] = (
+            google_news_resolution_error
+            or "Google News resolution failed."
+        )
+        result["verification_evidence"].append(
+            "Automatic verification stopped because the "
+            "Google News article URL remains unresolved."
+        )
+        return result
+
+    # ---------------------------------------------------------
+    # 4. Stop safely when no valid source URL exists
     # ---------------------------------------------------------
 
     if not selected_url or not is_valid_url(selected_url):
