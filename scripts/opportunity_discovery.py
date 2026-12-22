@@ -899,49 +899,90 @@ def _google_news_rpc_url(content, news_url):
             method="POST",
         )
 
-        with urllib.request.urlopen(
-            request,
-            timeout=ARTICLE_TIMEOUT
-        ) as response:
-            response_bytes = response.read(2 * 1024 * 1024 + 1)
-            if len(response_bytes) > 2 * 1024 * 1024:
-                return "", "Google News RPC response exceeded 2 MB"
-            response_text = response_bytes.decode(
-                "utf-8",
-                errors="replace"
-            )
+        response_text = ""
+        last_rpc_error = ""
+
+        # Retry temporary Google News rate limits and server errors.
+        for rpc_attempt in range(3):
+            try:
+                with urllib.request.urlopen(
+                    request,
+                    timeout=ARTICLE_TIMEOUT
+                ) as response:
+                    response_bytes = response.read(2 * 1024 * 1024 + 1)
+
+                    if len(response_bytes) > 2 * 1024 * 1024:
+                        return "", "Google News RPC response exceeded 2 MB"
+
+                    response_text = response_bytes.decode(
+                        "utf-8",
+                        errors="replace"
+                    )
+                    last_rpc_error = ""
+                    break
+
+            except urllib.error.HTTPError as error:
+                last_rpc_error = f"Google News RPC HTTP {error.code}"
+
+                if error.code not in (429, 500, 502, 503, 504):
+                    return "", f"{last_rpc_error}: {error.reason}"
+
+                if rpc_attempt < 2:
+                    retry_after = error.headers.get("Retry-After", "")
+                    try:
+                        wait_seconds = int(retry_after)
+                    except (TypeError, ValueError):
+                        wait_seconds = 2 ** (rpc_attempt + 1)
+
+                    time.sleep(max(1, min(wait_seconds, 10)))
+
+            except (
+                urllib.error.URLError,
+                TimeoutError,
+                ConnectionError,
+            ) as error:
+                last_rpc_error = f"Google News RPC network error: {error}"
+
+                if rpc_attempt < 2:
+                    time.sleep(2 ** (rpc_attempt + 1))
+
+        if not response_text:
+            return "", last_rpc_error or "Google News RPC request failed"
 
         response_text = response_text.lstrip(")]}'")
 
-        def find_result(value):
+        def find_result(value, depth=0):
+            if depth > 30:
+                return ""
+
+            if isinstance(value, str):
+                candidate = value.strip()
+
+                if candidate.startswith("[") or candidate.startswith("{"):
+                    try:
+                        decoded = json.loads(candidate)
+                    except (TypeError, ValueError):
+                        return ""
+                    return find_result(decoded, depth + 1)
+
+                return ""
+
             if isinstance(value, list):
                 if (
-                    len(value) >= 3
-                    and value[0] == "wrb.fr"
-                    and value[1] == "Fbv4je"
+                    len(value) >= 2
+                    and value[0] == "garturlres"
+                    and isinstance(value[1], str)
                 ):
-                    try:
-                        decoded = json.loads(value[2])
-                    except (TypeError, ValueError):
-                        decoded = None
-
-                    if isinstance(decoded, list) and len(decoded) > 1:
-                        if decoded[0] == "garturlres":
-                            return decoded[1]
-
-                    if decoded is not None:
-                        result = find_result(decoded)
-                        if result:
-                            return result
+                    return value[1]
 
                 for child in value:
-                    result = find_result(child)
+                    result = find_result(child, depth + 1)
                     if result:
                         return result
 
             elif isinstance(value, dict):
                 for child in value.values():
-                    result = find_result(child)
+                    result = find_result(child, depth + 1)
                     if result:
                         return result
 

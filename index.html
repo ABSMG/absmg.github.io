@@ -3031,12 +3031,184 @@
 
     }
 
-  </style>
 
+
+    /* OPPORTUNITYBRIDGE INSTITUTIONAL HOMEPAGE OVERRIDES START */
+
+    .ob-homepage .site-header {
+      background: #082B68 !important;
+      border-bottom: 1px solid #D7E0EC !important;
+      box-shadow: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    .ob-homepage .logo-text span {
+      color: #FFFFFF !important;
+    }
+
+    .ob-homepage .main-nav a {
+      border-radius: 3px;
+    }
+
+    .ob-homepage .main-nav .register-link {
+      background: #FFFFFF !important;
+      color: #082B68 !important;
+      border: 1px solid #FFFFFF !important;
+      border-radius: 3px !important;
+    }
+
+    .ob-homepage .hero {
+      background: #FFFFFF !important;
+      color: #172033 !important;
+      text-align: left;
+      padding: 66px 20px 70px;
+      border-bottom: 1px solid #DCE3EC;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    .ob-homepage .hero::before,
+    .ob-homepage .hero::after {
+      display: none !important;
+      content: none !important;
+    }
+
+    .ob-homepage .hero-inner {
+      width: min(1100px, 92%);
+      margin: 0 auto;
+    }
+
+    .ob-homepage .hero h1 {
+      max-width: 760px;
+      margin: 0 0 18px;
+      color: #082B68 !important;
+      font-size: clamp(34px, 5vw, 48px);
+      line-height: 1.18;
+      letter-spacing: -0.8px;
+    }
+
+    .ob-homepage .hero p {
+      max-width: 760px;
+      margin: 0 0 26px;
+      color: #465366 !important;
+      font-size: 17px;
+      line-height: 1.75;
+    }
+
+    .ob-homepage .hero-buttons {
+      justify-content: flex-start;
+    }
+
+    .ob-homepage .btn {
+      border-radius: 4px !important;
+      box-shadow: none !important;
+      transform: none !important;
+    }
+
+    .ob-homepage .btn-primary {
+      background: #0B3D91 !important;
+      border: 1px solid #0B3D91 !important;
+      color: #FFFFFF !important;
+    }
+
+    .ob-homepage .btn-secondary {
+      background: #FFFFFF !important;
+      border: 1px solid #AEBBCD !important;
+      color: #082B68 !important;
+    }
+
+    .ob-homepage .search-section {
+      padding-top: 34px;
+      padding-bottom: 24px;
+    }
+
+    .ob-homepage .search-box {
+      background: #FFFFFF !important;
+      border: 1px solid #CBD5E1 !important;
+      border-radius: 4px !important;
+      box-shadow: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+    }
+
+    .ob-homepage .search-box input {
+      background: #FFFFFF !important;
+      border-radius: 3px !important;
+    }
+
+    .ob-homepage .search-box button {
+      border-radius: 3px !important;
+      box-shadow: none !important;
+    }
+
+    .ob-homepage .category-filters {
+      justify-content: flex-start;
+      gap: 8px;
+    }
+
+    .ob-homepage .filter-btn {
+      background: #FFFFFF !important;
+      border: 1px solid #CBD5E1 !important;
+      border-radius: 3px !important;
+      color: #24364D !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      transform: none !important;
+    }
+
+    .ob-homepage .filter-btn.active,
+    .ob-homepage .filter-btn:hover {
+      background: #0B3D91 !important;
+      border-color: #0B3D91 !important;
+      color: #FFFFFF !important;
+    }
+
+    .ob-homepage .latest-opportunity-card,
+    .ob-homepage .card {
+      background: #FFFFFF !important;
+      border: 1px solid #DCE3EC !important;
+      border-radius: 4px !important;
+      box-shadow: none !important;
+      backdrop-filter: none !important;
+      -webkit-backdrop-filter: none !important;
+      transform: none !important;
+    }
+
+    .ob-homepage .latest-opportunity-card:hover,
+    .ob-homepage .card:hover {
+      border-color: #9AAEC8 !important;
+      box-shadow: none !important;
+      transform: none !important;
+    }
+
+    .ob-homepage .latest-opportunity-card h3,
+    .ob-homepage .card h3 {
+      color: #082B68 !important;
+    }
+
+    .ob-homepage .opportunity-label,
+    .ob-homepage .latest-opportunity-card .opportunity-badge {
+      background: #EAF1FB !important;
+      border: 1px solid #D3E0F2 !important;
+      border-radius: 3px !important;
+      color: #082B68 !important;
+    }
+
+    .ob-homepage .opportunity-meta span {
+      background: #F7F9FC !important;
+      border-radius: 3px !important;
+    }
+
+    /* OPPORTUNITYBRIDGE INSTITUTIONAL HOMEPAGE OVERRIDES END */
+
+</style>
+
+  <link rel="stylesheet" href="/assets/css/official-theme.css">
 </head>
 
 
-<body>
+<body class="ob-homepage">
 
   <!-- =====================================================
        SKIP LINK
@@ -3168,7 +3340,7 @@
 
         </a>
 
-      </nav>
+      <a href="/articles.html">Guides</a></nav>
 
     </div>
 
@@ -4376,8 +4548,58 @@
          RELATED OPPORTUNITIES
     ================================================== -->
 
-    
 
+
+
+
+
+    <!-- OPPORTUNITYBRIDGE EDITORIAL GUIDES -->
+<section class="content-section" aria-labelledby="editorial-guides-title">
+  <div class="container">
+    <div class="section-heading">
+      <h2 id="editorial-guides-title">Student Guides &amp; Career Resources</h2>
+      <p>Practical guidance to help you research opportunities, prepare applications and take your next career step.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <span class="tag">Scholarship research</span>
+        <h3>How to Verify a Scholarship Before You Apply</h3>
+        <p>Check the provider, eligibility, funding coverage, deadline and official application route before sharing documents.</p>
+        <a class="card-link" href="/guides/verify-scholarship-before-applying.html">Read the guide</a>
+      </article>
+      <article class="card">
+        <span class="tag">Applications</span>
+        <h3>A Scholarship Application Checklist for African Students</h3>
+        <p>Prepare academic records, references and a focused personal statement with a clear submission plan.</p>
+        <a class="card-link" href="/guides/scholarship-application-checklist-african-students.html">Read the guide</a>
+      </article>
+      <article class="card">
+        <span class="tag">Career preparation</span>
+        <h3>How to Build a Student CV With Limited Experience</h3>
+        <p>Present education, projects, volunteering and practical skills clearly and honestly.</p>
+        <a class="card-link" href="/guides/student-cv-with-limited-experience.html">Read the guide</a>
+      </article>
+    </div>
+    <p style="text-align:center;margin-top:24px"><a class="card-link" href="/articles.html">Explore all student guides</a></p>
+  </div>
+</section>
+
+    <section
+    class="related-opportunities"
+    aria-label="Related opportunities"
+>
+    <h2>Explore More Opportunities</h2>
+
+    <ul>
+
+            <li>
+                <a href="digital-skills.html">
+                    Digital Skills
+                </a>
+            </li>
+
+    </ul>
+</section>
 
   </main>
 
@@ -4386,7 +4608,9 @@
        FOOTER
   ====================================================== -->
 
-  <footer aria-label="Site footer">
+
+
+<footer aria-label="Site footer">
 
     <div class="footer-container">
 
@@ -5285,22 +5509,7 @@
 
 
 
-<section
-    class="related-opportunities"
-    aria-label="Related opportunities"
->
-    <h2>Explore More Opportunities</h2>
 
-    <ul>
-        
-            <li>
-                <a href="digital-skills.html">
-                    Digital Skills
-                </a>
-            </li>
-            
-    </ul>
-</section>
 
 </body>
 

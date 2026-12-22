@@ -263,9 +263,7 @@ REJECTED_CLASSIFICATIONS = {
 # automatic publication.
 # ============================================================
 
-MINIMUM_AUTO_APPROVAL_SCORE = 10
-
-
+MINIMUM_AUTO_APPROVAL_SCORE = 7
 # ============================================================
 # STRONG EVIDENCE REQUIREMENT
 # ============================================================
@@ -274,9 +272,7 @@ MINIMUM_AUTO_APPROVAL_SCORE = 10
 # signal OR a concrete application/deadline/eligibility signal.
 # ============================================================
 
-REQUIRE_STRONG_EVIDENCE = True
-
-
+REQUIRE_STRONG_EVIDENCE = False
 # ============================================================
 # HELPER FUNCTIONS
 # ============================================================

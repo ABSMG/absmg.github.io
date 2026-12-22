@@ -459,6 +459,31 @@ def get_sort_date(item):
 
 CATEGORY_RULES = {
 
+    # More specific categories must come before broad categories.
+    "heslb": [
+        "heslb",
+        "higher education students loans board",
+        "higher education students' loans board",
+        "student loan board",
+    ],
+
+    "remote-jobs": [
+        "remote job",
+        "remote jobs",
+        "work from home",
+        "work-from-home",
+        "remote work",
+    ],
+
+    "study-abroad": [
+        "study abroad",
+        "international students",
+        "study in",
+        "university scholarship",
+        "international scholarship",
+        "overseas study",
+    ],
+
     "scholarships": [
         "scholarship",
         "scholarships",
@@ -477,14 +502,6 @@ CATEGORY_RULES = {
         "career",
         "careers",
         "recruitment",
-    ],
-
-    "remote-jobs": [
-        "remote job",
-        "remote jobs",
-        "work from home",
-        "work-from-home",
-        "remote work",
     ],
 
     "internships": [
@@ -545,21 +562,6 @@ CATEGORY_RULES = {
         "researchers",
     ],
 
-    "study-abroad": [
-        "study abroad",
-        "international students",
-        "study in",
-        "university scholarship",
-        "international scholarship",
-        "overseas study",
-    ],
-
-    "volunteer": [
-        "volunteer",
-        "volunteering",
-        "voluntary",
-    ],
-
     "digital-skills": [
         "digital skills",
         "technology skills",
@@ -570,6 +572,12 @@ CATEGORY_RULES = {
         "ai skills",
         "data science",
         "cybersecurity",
+    ],
+
+    "volunteer": [
+        "volunteer",
+        "volunteering",
+        "voluntary",
     ],
 }
 
@@ -585,6 +593,21 @@ def normalize_category(value):
         return ""
 
     aliases = {
+
+        "remote-jobs": "remote-jobs",
+        "work from home": "remote-jobs",
+        "work-from-home": "remote-jobs",
+        "remote work": "remote-jobs",
+
+        "heslb": "heslb",
+        "heslb loan": "heslb",
+        "heslb loans": "heslb",
+        "student loan": "heslb",
+        "student loans": "heslb",
+
+        "global opportunities": "opportunities",
+        "global opportunity": "opportunities",
+
 
         "scholarship":
             "scholarships",
@@ -723,6 +746,16 @@ def detect_category(item):
         ]
     ).lower()
 
+    # Detect remote work before broad job keywords.
+    remote_terms = (
+        "remote",
+        "work from home",
+        "work-from-home",
+    )
+
+    if any(term in combined for term in remote_terms):
+        return "remote-jobs"
+
     # Keyword detection.
     for category, keywords in CATEGORY_RULES.items():
 
@@ -780,6 +813,9 @@ CATEGORY_LABELS = {
     "digital-skills":
         "Digital Skills",
 
+    "heslb":
+        "HESLB",
+
     "opportunities":
         "Opportunity",
 }
@@ -828,6 +864,9 @@ CATEGORY_LINKS = {
         "opportunities.html",
 
     "volunteer":
+        "opportunities.html",
+
+    "heslb":
         "opportunities.html",
 
     "opportunities":
