@@ -1,0 +1,25 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Redirecting to OpportunityBridge</title>
+
+  <link rel="canonical" href="https://absmg.github.io/">
+
+  <meta http-equiv="refresh"
+        content="0; url=https://absmg.github.io/">
+
+  <script>
+    window.location.replace("https://absmg.github.io/");
+  </script>
+</head>
+<body>
+  <p>OpportunityBridge has moved to its main homepage.</p>
+  <a href="https://absmg.github.io/">
+    Continue to OpportunityBridge
+  </a>
+</body>
+</html>
