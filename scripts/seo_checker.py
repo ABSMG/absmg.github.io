@@ -698,6 +698,12 @@ def check_page(
 
     indexable = not noindex
 
+    # Duplicate pages intentionally use the preferred page as canonical.
+    # Keep the per-page canonical and og:url validation aligned with that policy.
+    preferred_duplicate = DUPLICATE_PREFERRED.get(path.name)
+    if preferred_duplicate:
+        expected_url = BASE_URL + "/" + preferred_duplicate
+
 
     generated_article = (
         is_generated_article(
