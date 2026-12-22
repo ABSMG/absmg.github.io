@@ -319,12 +319,10 @@ KEYWORDS = [
 # DISCOVERY SETTINGS
 # ============================================================
 
-FEED_TIMEOUT = 20
-ARTICLE_TIMEOUT = 15
-
-FEED_RETRIES = 3
-ARTICLE_RETRIES = 2
-
+FEED_TIMEOUT = 15
+ARTICLE_TIMEOUT = 8
+FEED_RETRIES = 2
+ARTICLE_RETRIES = 1
 MAX_DISCOVERIES = 300
 
 USER_AGENT = (
@@ -753,7 +751,9 @@ def fetch_bytes(
                 timeout=timeout
             ) as response:
 
-                content = response.read()
+                content = response.read(5 * 1024 * 1024 + 1)
+                if len(content) > 5 * 1024 * 1024:
+                    return b"", "", "Response exceeded 5 MB limit"
 
                 final_url = (
                     response.geturl()
@@ -830,40 +830,176 @@ def fetch_feed(url):
     return content
 
 
-def resolve_article_url(
-    news_url
-):
-    """
-    Resolve a Google News RSS URL to the
-    actual publisher/article URL.
 
-    Google News RSS links normally redirect
-    to the publisher article. The final URL
-    is captured from the HTTP response.
+_GOOGLE_NEWS_CACHE = {}
+
+
+def _google_news_rpc_url(content, news_url):
+    """
+    Resolve current Google News opaque article IDs through Google's
+    internal batchexecute endpoint.
+
+    This endpoint is undocumented and may change.
+    """
+    try:
+        html = content.decode("utf-8", errors="replace")
+
+        signature_match = re.search(
+            r'data-n-a-sg=["\']([^"\']+)["\']',
+            html
+        )
+        timestamp_match = re.search(
+            r'data-n-a-ts=["\']([^"\']+)["\']',
+            html
+        )
+
+        if not signature_match or not timestamp_match:
+            return "", "Google News signature or timestamp missing"
+
+        article_id = urllib.parse.urlparse(news_url).path.rstrip("/").split("/")[-1]
+
+        if not article_id:
+            return "", "Google News article ID missing"
+
+        signature = signature_match.group(1)
+        timestamp = timestamp_match.group(1)
+
+        payload = [
+            "garturlreq",
+            [
+                [
+                    "X", "X", ["X", "X"], None, None, 1, 1,
+                    "US:en", None, 1, None, None, None, None,
+                    None, 0, 1
+                ],
+                "X", "X", 1, [1, 1, 1], 1, 1, None, 0, 0, None, 0
+            ],
+            article_id,
+            timestamp,
+            signature
+        ]
+
+        inner = json.dumps(payload, separators=(",", ":"))
+        outer = [[["Fbv4je", inner]]]
+
+        body = urllib.parse.urlencode({
+            "f.req": json.dumps(outer, separators=(",", ":"))
+        }).encode("utf-8")
+
+        request = urllib.request.Request(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            data=body,
+            headers={
+                "User-Agent": USER_AGENT,
+                "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8",
+                "Origin": "https://news.google.com",
+                "Referer": "https://news.google.com/",
+                "Accept-Language": "en-US,en;q=0.9",
+            },
+            method="POST",
+        )
+
+        with urllib.request.urlopen(
+            request,
+            timeout=ARTICLE_TIMEOUT
+        ) as response:
+            response_bytes = response.read(2 * 1024 * 1024 + 1)
+            if len(response_bytes) > 2 * 1024 * 1024:
+                return "", "Google News RPC response exceeded 2 MB"
+            response_text = response_bytes.decode(
+                "utf-8",
+                errors="replace"
+            )
+
+        response_text = response_text.lstrip(")]}'")
+
+        def find_result(value):
+            if isinstance(value, list):
+                if (
+                    len(value) >= 3
+                    and value[0] == "wrb.fr"
+                    and value[1] == "Fbv4je"
+                ):
+                    try:
+                        decoded = json.loads(value[2])
+                    except (TypeError, ValueError):
+                        decoded = None
+
+                    if isinstance(decoded, list) and len(decoded) > 1:
+                        if decoded[0] == "garturlres":
+                            return decoded[1]
+
+                    if decoded is not None:
+                        result = find_result(decoded)
+                        if result:
+                            return result
+
+                for child in value:
+                    result = find_result(child)
+                    if result:
+                        return result
+
+            elif isinstance(value, dict):
+                for child in value.values():
+                    result = find_result(child)
+                    if result:
+                        return result
+
+            return ""
+
+        for line in response_text.splitlines():
+            line = line.strip()
+
+            if not line or not line.startswith("["):
+                continue
+
+            try:
+                parsed = json.loads(line)
+            except ValueError:
+                continue
+
+            result_url = find_result(parsed)
+
+            if result_url:
+                parsed_url = urllib.parse.urlparse(result_url)
+
+                if (
+                    parsed_url.scheme in ("http", "https")
+                    and parsed_url.hostname
+                    and not is_google_news_url(result_url)
+                    and not parsed_url.username
+                    and not parsed_url.password
+                ):
+                    return normalize_url(result_url), ""
+
+                return "", "Google returned an invalid publisher URL"
+
+        return "", "Publisher URL not found in Google News response"
+
+    except Exception as error:
+        return "", f"Google News RPC failed: {error}"
+
+
+def resolve_article_url(news_url):
+    """
+    Resolve a Google News RSS URL to the publisher/article URL.
+
+    First tries the normal redirect. If that remains on Google News,
+    uses the current signature/timestamp RPC method.
 
     Returns:
         (resolved_url, error)
     """
+    if not is_http_url(news_url):
+        return "", "Invalid article URL"
 
-    if not is_http_url(
-        news_url
-    ):
+    normalized_input = normalize_url(news_url)
 
-        return (
-            "",
-            "Invalid article URL"
-        )
+    if not is_google_news_url(normalized_input):
+        return normalized_input, ""
 
-    if not is_google_news_url(
-        news_url
-    ):
-
-        return (
-            normalize_url(
-                news_url
-            ),
-            "",
-        )
+    if normalized_input in _GOOGLE_NEWS_CACHE:
+        return _GOOGLE_NEWS_CACHE[normalized_input]
 
     content, final_url, error = fetch_bytes(
         news_url,
@@ -871,34 +1007,33 @@ def resolve_article_url(
         retries=ARTICLE_RETRIES,
     )
 
-    # Content itself is not required here.
-    # We only need the final redirected URL.
-    del content
+    if final_url and is_http_url(final_url):
+        normalized = normalize_url(final_url)
 
-    if final_url and is_http_url(
-        final_url
-    ):
+        if normalized and not is_google_news_url(normalized):
+            result = (normalized, "")
+            _GOOGLE_NEWS_CACHE[normalized_input] = result
+            return result
 
-        normalized = normalize_url(
-            final_url
+    if content:
+        resolved, rpc_error = _google_news_rpc_url(
+            content,
+            news_url
         )
 
-        if (
-            normalized
-            and not is_google_news_url(
-                normalized
-            )
-        ):
+        if resolved:
+            result = (resolved, "")
+            _GOOGLE_NEWS_CACHE[normalized_input] = result
+            return result
 
-            return (
-                normalized,
-                "",
-            )
+        error = rpc_error
 
-    return (
+    result = (
         "",
         error or "Could not resolve Google News URL"
     )
+
+    return result
 
 
 # ============================================================
