@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T14:45:48.852454+00:00",
-  "total": 299,
+  "generated_at": "2026-12-22T13:47:58.578388+00:00",
+  "total": 300,
   "discovery_limit": 300,
-  "total_before_limit": 299,
+  "total_before_limit": 303,
   "feed_count": 10,
   "geographic_scope": "global",
   "regional_restriction": null,
   "url_resolution": {
     "resolved_articles": 0,
-    "fallback_google_news": 299,
-    "publisher_homepage_sources": 299,
+    "fallback_google_news": 300,
+    "publisher_homepage_sources": 300,
     "resolution_successes": 0,
-    "resolution_failures": 794
+    "resolution_failures": 815
   },
   "items": [
     {
@@ -42,7 +42,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:20.551490+00:00",
+      "discovered_at": "2026-12-22T13:45:17.523141+00:00",
       "status": "needs_verification"
     },
     {
@@ -70,7 +70,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:43.303301+00:00",
+      "discovered_at": "2026-12-22T13:45:39.761774+00:00",
       "status": "needs_verification"
     },
     {
@@ -96,7 +96,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:43.092420+00:00",
+      "discovered_at": "2026-12-22T13:45:39.587961+00:00",
       "status": "needs_verification"
     },
     {
@@ -121,7 +121,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:25.288358+00:00",
+      "discovered_at": "2026-12-22T13:45:21.797528+00:00",
       "status": "needs_verification"
     },
     {
@@ -146,7 +146,32 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:45.820756+00:00",
+      "discovered_at": "2026-12-22T13:47:05.201648+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Free Online Courses to Boost Your CV & Improve Your Employability - Employment 4 students",
+      "source": "Google News - Online Training",
+      "publisher_name": "Employment 4 students",
+      "publisher_url": "https://www.e4s.co.uk/",
+      "news_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWJ3TmJQSDRNWm10cHVWYzVubXphb1hMYVJLQ3E0RV9tR0oyTGdrdzlWZUo1N3VvVldqMGFDMy1oMU5kd043bVVLYUp0bTNscnhJQUN2TnE4T2FEN25VNVdibGNJYnBnNHJTSlpLTFBTVUVnM1VpTEowVHpmRlBVbFB4QUJpalVIU0syYm1vQlFRTWpEQ0hfNHVUZHg3eWdncHc?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.e4s.co.uk/",
+      "published": "2026-06-07T07:00:00+00:00",
+      "matched_keywords": [
+        "employment",
+        "course",
+        "courses",
+        "online course",
+        "online courses",
+        "free online course",
+        "free online courses",
+        "students"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:23.841847+00:00",
       "status": "needs_verification"
     },
     {
@@ -171,31 +196,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:55.900858+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Fully Funded Scholarships for Nigerian Students 2027: How to Spot Genuine Opportunities and Apply Successfully - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vTEs3UFh0UFo4SllMUFhTcWg1cXBGS2FoV2ZVY3E2U0pNTENQWWhJZ3RSNE80dHRjVFQ3aHAzd091MDhlMWJHdGstUU9OQXptdENGc3M3ZHB1empGckVkUTB6VHpuZHQ0aHRfOXN3?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.globalsouthopportunities.com/",
-      "published": "2026-12-21T14:01:24+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "funded scholarship",
-        "funded scholarships",
-        "students",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:19.744982+00:00",
+      "discovered_at": "2026-12-22T13:47:13.062746+00:00",
       "status": "needs_verification"
     },
     {
@@ -219,7 +220,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:14.486657+00:00",
+      "discovered_at": "2026-12-22T13:47:21.488027+00:00",
       "status": "needs_verification"
     },
     {
@@ -243,7 +244,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:33.056476+00:00",
+      "discovered_at": "2026-12-22T13:45:29.813211+00:00",
       "status": "needs_verification"
     },
     {
@@ -267,7 +268,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:30.858052+00:00",
+      "discovered_at": "2026-12-22T13:47:38.769643+00:00",
       "status": "needs_verification"
     },
     {
@@ -291,7 +292,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:48.913849+00:00",
+      "discovered_at": "2026-12-22T13:45:45.693825+00:00",
       "status": "needs_verification"
     },
     {
@@ -315,7 +316,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:40.875883+00:00",
+      "discovered_at": "2026-12-22T13:45:37.167275+00:00",
       "status": "needs_verification"
     },
     {
@@ -339,7 +340,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:04.278613+00:00",
+      "discovered_at": "2026-12-22T13:47:15.961755+00:00",
       "status": "needs_verification"
     },
     {
@@ -363,7 +364,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:19.142404+00:00",
+      "discovered_at": "2026-12-22T13:46:26.419339+00:00",
       "status": "needs_verification"
     },
     {
@@ -387,7 +388,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:08.341126+00:00",
+      "discovered_at": "2026-12-22T13:47:16.955826+00:00",
       "status": "needs_verification"
     },
     {
@@ -411,7 +412,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:54.391414+00:00",
+      "discovered_at": "2026-12-22T13:47:11.757765+00:00",
       "status": "needs_verification"
     },
     {
@@ -435,7 +436,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:54.957360+00:00",
+      "discovered_at": "2026-12-22T13:47:12.482920+00:00",
       "status": "needs_verification"
     },
     {
@@ -459,7 +460,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:20.602478+00:00",
+      "discovered_at": "2026-12-22T13:47:27.477030+00:00",
       "status": "needs_verification"
     },
     {
@@ -483,7 +484,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:50.668441+00:00",
+      "discovered_at": "2026-12-22T13:47:10.837009+00:00",
       "status": "needs_verification"
     },
     {
@@ -507,7 +508,30 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:50.082503+00:00",
+      "discovered_at": "2026-12-22T13:47:10.090129+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "World Bank Fully Funded Master's Scholarships 2027: Applications, Eligibility and Benefits for African Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LRS1oMnF2VHNlXzNIc3FETlBVSTNSZUl6aEQtWGpYUi1TZnNyekk5bFhDMVlLY19mRHBDNVlSazUzYV9lNW9Xd2E5UTZDRU5FbzhKWlVOeWVwNTYzNEZ1WnVKSF9XbnNrUHdhaU5UMFl2QXhY?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.globalsouthopportunities.com/",
+      "published": "2026-12-22T09:21:18+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "global",
+        "master's scholarship"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:45:16.489146+00:00",
       "status": "needs_verification"
     },
     {
@@ -530,7 +554,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:20.048917+00:00",
+      "discovered_at": "2026-12-22T13:45:16.819929+00:00",
       "status": "needs_verification"
     },
     {
@@ -553,7 +577,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:19.885634+00:00",
+      "discovered_at": "2026-12-22T13:45:16.645515+00:00",
       "status": "needs_verification"
     },
     {
@@ -576,7 +600,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:23.387211+00:00",
+      "discovered_at": "2026-12-22T13:45:20.031629+00:00",
       "status": "needs_verification"
     },
     {
@@ -599,7 +623,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:40.932420+00:00",
+      "discovered_at": "2026-12-22T13:47:45.927392+00:00",
       "status": "needs_verification"
     },
     {
@@ -622,7 +646,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:37.506270+00:00",
+      "discovered_at": "2026-12-22T13:47:44.756457+00:00",
       "status": "needs_verification"
     },
     {
@@ -645,7 +669,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:09.758670+00:00",
+      "discovered_at": "2026-12-22T13:46:10.780699+00:00",
       "status": "needs_verification"
     },
     {
@@ -668,7 +692,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:39.279180+00:00",
+      "discovered_at": "2026-12-22T13:47:45.335208+00:00",
       "status": "needs_verification"
     },
     {
@@ -691,7 +715,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:28.201265+00:00",
+      "discovered_at": "2026-12-22T13:45:24.980199+00:00",
       "status": "needs_verification"
     },
     {
@@ -714,7 +738,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:44.092921+00:00",
+      "discovered_at": "2026-12-22T13:45:40.425879+00:00",
       "status": "needs_verification"
     },
     {
@@ -737,7 +761,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:24.639204+00:00",
+      "discovered_at": "2026-12-22T13:45:21.519813+00:00",
       "status": "needs_verification"
     },
     {
@@ -760,7 +784,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:48.666717+00:00",
+      "discovered_at": "2026-12-22T13:45:45.237194+00:00",
       "status": "needs_verification"
     },
     {
@@ -783,7 +807,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:27.649062+00:00",
+      "discovered_at": "2026-12-22T13:45:24.394169+00:00",
       "status": "needs_verification"
     },
     {
@@ -806,7 +830,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:34.345341+00:00",
+      "discovered_at": "2026-12-22T13:45:31.204651+00:00",
       "status": "needs_verification"
     },
     {
@@ -829,36 +853,13 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:35.203403+00:00",
+      "discovered_at": "2026-12-22T13:45:33.046957+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Harvard Announces 6 Free Online Courses In AI, Web Development, Programming, Details Here - NDTV",
-      "source": "Google News - Online Training",
-      "publisher_name": "NDTV",
-      "publisher_url": "https://www.ndtv.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaVRVSkZUbEhIUnc3UXhKQjBMWnhRZnl4MFA5aTlkRnNYVE5pRk9tbFBMZ3JYVFk0bWNvcHhncVJnNFdXc0MwUzByUm45TjFvbWYzeDJYXy1fdE9ULWx4UmFGbXlCN19uaUo0eGFPbWVSNFc5bkY0d0tKZm9mMUx5U1YzV09ZOU15RjRRTFBuNjJyMHVnQnpDOFpJRzhQR2FwbkFqUDdwR3FxSHRGbGVjdkFTdFhTcHloSlg1cHZZRmZJSS1BbDdHd1RGR2hpN3l4eVozd2d3c9IB3wFBVV95cUxORFY5WTNqWER6LUp1SkROeE90YnpWeDBiUndXaTI5d2RtU1Vjc25tZlhwQ0dqWF90aEJvVTVnblNlZDIwZmt6bGJxcEt3TkVZSUFmbU9QZktRdVdGS25uQklIR0trczVDN1hsNDdRM2RmSFNSLVphYXlXUExUem9kU0NRWWlqU0w5cDVnMDhMaW9WbURja1FpRXZtWTY4R1BYb01NNzZ3YUx0YUZlU3d4WGlyTE1hUmkyNURySl96ZlVDaC1LY19kNEp4R09JTzBMX0hWdzdBNHNsU3VQQXRj?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.ndtv.com/",
-      "published": "2026-04-05T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:18.733210+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Student Notebook: Roadmap to Grants and Funding for International Students - Association for Psychological Science",
+      "title": "Student Notebook: Roadmap to Grants and Funding for International Students - Association for Psychological Science – APS",
       "source": "Google News - Global Fellowships and Grants",
-      "publisher_name": "Association for Psychological Science",
+      "publisher_name": "Association for Psychological Science – APS",
       "publisher_url": "https://www.psychologicalscience.org/",
       "news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTmFhN2M4a3VXX01DVHItRUMzTFl0clMzSWl0QkR4RlJHeGRvcEZ3OVZjcERXUUxGRWk1eF9pTGtrNFdoNmZWYW15S2lfd3V0dGJiQl95cUU5Y2JUeGFjOTNqZDBrRVF5bW9QN0lYa1ZBRzZIb0tyZG1fM1NxbTdhMXlXQnQwU01KX2Q4UDh2Q0hBZTFEVTJwRzlqNmJ4ZXc?oc=5",
       "resolved_url": "",
@@ -875,30 +876,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:49.021776+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Tokushima University 2026 Scholarships Now Available to International Students in Japan - After School Africa",
-      "source": "Google News - International Scholarships",
-      "publisher_name": "After School Africa",
-      "publisher_url": "https://www.afterschoolafrica.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX2t3MG50ZFZQeU1KUXB1c0UwOTlTeGx3MDR2Q1RjUFpuTGh1MUtrcGFPZDFpNHZLS0pjb0MyOGxsdDI5b2ZGamtTVTlnZDVyNFdyLUJpTW1LdXVBUFNQWTJKUGtvRHkzZVVVRkpLSWs0ZHZmN0xxVHdfN05iVmlvYw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.afterschoolafrica.com/",
-      "published": "2026-01-22T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:43.469254+00:00",
+      "discovered_at": "2026-12-22T13:45:45.855357+00:00",
       "status": "needs_verification"
     },
     {
@@ -921,7 +899,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:37.787536+00:00",
+      "discovered_at": "2026-12-22T13:47:47.901174+00:00",
       "status": "needs_verification"
     },
     {
@@ -944,7 +922,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:17.637143+00:00",
+      "discovered_at": "2026-12-22T13:47:25.012010+00:00",
       "status": "needs_verification"
     },
     {
@@ -967,7 +945,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:03.647144+00:00",
+      "discovered_at": "2026-12-22T13:47:16.243783+00:00",
       "status": "needs_verification"
     },
     {
@@ -990,7 +968,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:55.758340+00:00",
+      "discovered_at": "2026-12-22T13:47:12.780701+00:00",
       "status": "needs_verification"
     },
     {
@@ -1013,7 +991,30 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:17.792236+00:00",
+      "discovered_at": "2026-12-22T13:47:24.854157+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "EU continues attracting international students as latest Erasmus Mundus scholarships announced - EU Reporter",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "EU Reporter",
+      "publisher_url": "https://www.eureporter.co/",
+      "news_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1VxYkxLcWtHUG05QmJxMlF2ekJFbGx6Rm54M25CdXlxcmt0T21pd2p4X2lPT0tzUmtUdDh4WjNOMmMwdVRTbDN4VEo3N2N2bTByRS00clRPR3dIb0lRdUk5MFVyc0pwQVNfNWV6RzV1UlNvMXNBcFRtZXVvQjZfV3l1QVI5dWxuSVowTDFrb3NhTGN6NkladF9WamZMTnpxNnJuU3BldWh4YkRhZndFc21RSHE5YlV4bjdIa1pwOFRHVWJhdFgtc0VCUFJqTGk5YnB5Q0prZVlKdw?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.eureporter.co/",
+      "published": "2025-06-06T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:45:33.475611+00:00",
       "status": "needs_verification"
     },
     {
@@ -1036,7 +1037,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:44.744155+00:00",
+      "discovered_at": "2026-12-22T13:47:54.266802+00:00",
       "status": "needs_verification"
     },
     {
@@ -1059,7 +1060,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:51.304466+00:00",
+      "discovered_at": "2026-12-22T13:45:49.230423+00:00",
       "status": "needs_verification"
     },
     {
@@ -1082,7 +1083,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:40.725587+00:00",
+      "discovered_at": "2026-12-22T13:45:37.027620+00:00",
       "status": "needs_verification"
     },
     {
@@ -1105,7 +1106,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:17.366257+00:00",
+      "discovered_at": "2026-12-22T13:47:25.746316+00:00",
       "status": "needs_verification"
     },
     {
@@ -1128,7 +1129,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:12.063286+00:00",
+      "discovered_at": "2026-12-22T13:47:19.532908+00:00",
       "status": "needs_verification"
     },
     {
@@ -1151,7 +1152,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:45.705222+00:00",
+      "discovered_at": "2026-12-22T13:47:03.162678+00:00",
       "status": "needs_verification"
     },
     {
@@ -1174,7 +1175,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:45.407909+00:00",
+      "discovered_at": "2026-12-22T13:47:54.712224+00:00",
       "status": "needs_verification"
     },
     {
@@ -1197,7 +1198,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:46.185211+00:00",
+      "discovered_at": "2026-12-22T13:47:57.064084+00:00",
       "status": "needs_verification"
     },
     {
@@ -1220,7 +1221,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:02.438485+00:00",
+      "discovered_at": "2026-12-22T13:45:55.645048+00:00",
       "status": "needs_verification"
     },
     {
@@ -1243,7 +1244,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:21.900167+00:00",
+      "discovered_at": "2026-12-22T13:47:28.692963+00:00",
       "status": "needs_verification"
     },
     {
@@ -1266,7 +1267,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:05.827635+00:00",
+      "discovered_at": "2026-12-22T13:47:16.525691+00:00",
       "status": "needs_verification"
     },
     {
@@ -1289,7 +1290,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:50.774456+00:00",
+      "discovered_at": "2026-12-22T13:47:10.990129+00:00",
       "status": "needs_verification"
     },
     {
@@ -1312,7 +1313,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:40.426620+00:00",
+      "discovered_at": "2026-12-22T13:45:36.751822+00:00",
       "status": "needs_verification"
     },
     {
@@ -1335,7 +1336,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:52.540279+00:00",
+      "discovered_at": "2026-12-22T13:47:11.180894+00:00",
       "status": "needs_verification"
     },
     {
@@ -1357,7 +1358,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:22.886611+00:00",
+      "discovered_at": "2026-12-22T13:47:29.708072+00:00",
       "status": "needs_verification"
     },
     {
@@ -1379,29 +1380,29 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:24.007104+00:00",
+      "discovered_at": "2026-12-22T13:47:30.727218+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "International Organisations Hiring Nigerians for Paid Remote Jobs - within nigeria",
+      "title": "The new global remote jobs platform - Jamaica Observer",
       "source": "Google News - Remote Jobs",
-      "publisher_name": "within nigeria",
-      "publisher_url": "https://www.withinnigeria.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLXlBaXpNRGpwTUt5dDd6RVVTN0ZSdkJ2SE1Jb2NuZ2luREppSEZheDBqSkdpRG1iYWhkZVQtaVU5U2NkSDkwNXlwNjFyMlVPVWJoM25fQk15YV9tNThHdDBuWVFVYllsMkp5ZWI5LVpTY2JVZk1JdDI0d1BaLWc0ekRhWnpYSWhjSFNoR1VQUXNaRU9RVEs4UTJKU2VKVzjSAacBQVVfeXFMUFFGVzdzU0l4WmlaNllYdHZGWVFLZ2JTZlZDelJ2UENYSzlRQlNWOU9waW1MNFFDODM2M1JJSkRReDhpX1huTnRaVFpfeTMxUm8tYzB3RGtpVU5URzg5RTlnd2k5REQ1M016UzFhcmdPYm1aekNxQ2haX0traTJ5NDZtWHNzb1ZIUE1VUUR1WUdxQk5FcnNPYmEyYXd2TWtCV2dvazBIcDQ?oc=5",
+      "publisher_name": "Jamaica Observer",
+      "publisher_url": "https://www.jamaicaobserver.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVWl5N2xxMkxvV254Q2hBX0FSZGJkTVY1VHRmRWxTZ1dyZHVOalFGcTdEelBmRWJjUWhBUjJnR0tvX3hJczloWWZ6OXNBYVd3YjlfVjJudUdLZURKOFFNNVVrQXlzR3V2eHNBLVRzMno3aUJiTHZsQlV1RmtVaGVPdQ?oc=5",
       "resolved_url": "",
       "article_url": "",
-      "source_url": "https://www.withinnigeria.com/",
-      "published": "2026-11-03T08:00:00+00:00",
+      "source_url": "https://www.jamaicaobserver.com/",
+      "published": "2026-10-14T07:00:00+00:00",
       "matched_keywords": [
         "job",
         "jobs",
         "remote job",
         "remote jobs",
-        "international"
+        "global"
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:33.040639+00:00",
+      "discovered_at": "2026-12-22T13:46:32.427761+00:00",
       "status": "needs_verification"
     },
     {
@@ -1423,7 +1424,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:23.627927+00:00",
+      "discovered_at": "2026-12-22T13:45:20.166104+00:00",
       "status": "needs_verification"
     },
     {
@@ -1445,7 +1446,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:35.508555+00:00",
+      "discovered_at": "2026-12-22T13:45:32.403225+00:00",
       "status": "needs_verification"
     },
     {
@@ -1467,7 +1468,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:48.420497+00:00",
+      "discovered_at": "2026-12-22T13:45:44.921714+00:00",
       "status": "needs_verification"
     },
     {
@@ -1489,7 +1490,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:11.164681+00:00",
+      "discovered_at": "2026-12-22T13:46:16.720868+00:00",
       "status": "needs_verification"
     },
     {
@@ -1511,7 +1512,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:21.472182+00:00",
+      "discovered_at": "2026-12-22T13:47:28.392308+00:00",
       "status": "needs_verification"
     },
     {
@@ -1532,8 +1533,8 @@
         "ai course"
       ],
       "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:45.594512+00:00",
+      "url_resolution_error": "HTTP Error 429: Too Many Requests",
+      "discovered_at": "2026-12-22T13:47:01.498370+00:00",
       "status": "needs_verification"
     },
     {
@@ -1555,29 +1556,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:35.147396+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "5 Entry-Level Remote Jobs (and How to Apply) - Coursera",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Coursera",
-      "publisher_url": "https://www.coursera.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tS202SUlfa3o3NnAxUjN4Rk9mSnNNVzlVYTBOd25aZkpwQXJ5am0xMmZCSjZXcm5LZlhMMXdGaDdlMUY4VmwxRTJNak41T2RTNE5RVGphcnpUVUtNOGFXYkZTb1A4VWxDRThZZA?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.coursera.org/",
-      "published": "2026-05-21T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "remote job",
-        "remote jobs",
-        "course"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:29.030123+00:00",
+      "discovered_at": "2026-12-22T13:46:48.523744+00:00",
       "status": "needs_verification"
     },
     {
@@ -1599,7 +1578,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:09.998192+00:00",
+      "discovered_at": "2026-12-22T13:46:12.245343+00:00",
       "status": "needs_verification"
     },
     {
@@ -1621,7 +1600,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:09.901576+00:00",
+      "discovered_at": "2026-12-22T13:47:18.579080+00:00",
       "status": "needs_verification"
     },
     {
@@ -1643,7 +1622,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:19.609391+00:00",
+      "discovered_at": "2026-12-22T13:46:26.849262+00:00",
       "status": "needs_verification"
     },
     {
@@ -1665,7 +1644,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:48.358885+00:00",
+      "discovered_at": "2026-12-22T13:47:58.125789+00:00",
       "status": "needs_verification"
     },
     {
@@ -1687,7 +1666,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:51.181373+00:00",
+      "discovered_at": "2026-12-22T13:45:49.088729+00:00",
       "status": "needs_verification"
     },
     {
@@ -1709,7 +1688,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:40.760101+00:00",
+      "discovered_at": "2026-12-22T13:46:53.294841+00:00",
       "status": "needs_verification"
     },
     {
@@ -1731,28 +1710,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:50.493003+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Top fully funded 2027 scholarships abroad for Indian students: 4 great options - FlipItMoney",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "FlipItMoney",
-      "publisher_url": "https://flipit.money/",
-      "news_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQUhwSW9ia1psb2N3Smc0X0g1MkhOSU9MTXhaMGNxSGt3RXYyRnRBSUh2ZG9GSnU0VHlQT2tkNTFiNTFpY0VkZjZBY1RvMU5TZ0ZXRTVqSms3eUpweURBRmZwVWRRYVJMNUtLRDhxSk5xYjQwbjl6RmRiWW92ZHYxZUttSHQxZXRxb3VxS092UzdkUFptUlNHUDZJbGJYTjVPWXBjVjVuRQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://flipit.money/",
-      "published": "2026-12-21T06:57:23+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:20.173230+00:00",
+      "discovered_at": "2026-12-22T13:47:10.545905+00:00",
       "status": "needs_verification"
     },
     {
@@ -1773,7 +1731,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:09.264750+00:00",
+      "discovered_at": "2026-12-22T13:47:17.799082+00:00",
       "status": "needs_verification"
     },
     {
@@ -1794,7 +1752,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:21.766353+00:00",
+      "discovered_at": "2026-12-22T13:47:28.548271+00:00",
       "status": "needs_verification"
     },
     {
@@ -1815,7 +1773,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:36.144497+00:00",
+      "discovered_at": "2026-12-22T13:47:44.025781+00:00",
       "status": "needs_verification"
     },
     {
@@ -1836,7 +1794,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:29.892653+00:00",
+      "discovered_at": "2026-12-22T13:47:37.243432+00:00",
       "status": "needs_verification"
     },
     {
@@ -1857,7 +1815,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:35.809806+00:00",
+      "discovered_at": "2026-12-22T13:45:32.726387+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Highest Paying Jobs in Switzerland for Indians - Y-Axis Overseas Careers",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Y-Axis Overseas Careers",
+      "publisher_url": "https://www.y-axis.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PbWdtV2ZNV0VReEd3RTJyZTV2MVRPWkZoM0Mtb3FVV1BVOGJPNmlfLWV2Y3J0OGJkdU5NeDA4bnFNU1ExN1hnTjRKaWNYaGFzYktYSHJyVXpVMFh6MkhRa0hPc2NPWnY4YXpSekNtcVkwVWxyNjFENy1BQWc?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.y-axis.com/",
+      "published": "2026-11-04T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "career",
+        "careers"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:40.388630+00:00",
       "status": "needs_verification"
     },
     {
@@ -1878,7 +1857,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:12.344841+00:00",
+      "discovered_at": "2026-12-22T13:47:19.814250+00:00",
       "status": "needs_verification"
     },
     {
@@ -1899,7 +1878,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:28.047307+00:00",
+      "discovered_at": "2026-12-22T13:45:25.371813+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "International students weigh futures in US amid Trump’s visa, immigration crackdown - The GW Hatchet",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "The GW Hatchet",
+      "publisher_url": "https://gwhatchet.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX005MjlkajVPcWFOUmdsb08zT1p3T1A4OHRCX2dQQjFKVFB6c3BWVlFXYk9YT3FsN21sZDY4T29xa2pnQ18zcGZ5NWgzalh0MmJuYTR3ZHhtalYxaFJLZTVCcTAzeG5Eb2hDbGlObjFQT0JnZUNUZlVXZVRTZjB1WERDU0ZwNnJpNHoycEZPZGM3b0RoY2JkdEZjcUMtbDN0NFRGVkRPY2xDZ3dTRHRIMkk3VlRldw?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://gwhatchet.com/",
+      "published": "2026-10-26T07:00:00+00:00",
+      "matched_keywords": [
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:36.470464+00:00",
       "status": "needs_verification"
     },
     {
@@ -1920,7 +1920,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:24.888644+00:00",
+      "discovered_at": "2026-12-22T13:47:32.503181+00:00",
       "status": "needs_verification"
     },
     {
@@ -1941,7 +1941,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:26.433298+00:00",
+      "discovered_at": "2026-12-22T13:47:33.802183+00:00",
       "status": "needs_verification"
     },
     {
@@ -1962,7 +1962,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:27.951482+00:00",
+      "discovered_at": "2026-12-22T13:47:35.141999+00:00",
       "status": "needs_verification"
     },
     {
@@ -1983,7 +1983,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:30.348906+00:00",
+      "discovered_at": "2026-12-22T13:47:37.858858+00:00",
       "status": "needs_verification"
     },
     {
@@ -2004,7 +2004,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:29.110348+00:00",
+      "discovered_at": "2026-12-22T13:47:36.028739+00:00",
       "status": "needs_verification"
     },
     {
@@ -2025,7 +2025,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:27.760732+00:00",
+      "discovered_at": "2026-12-22T13:45:24.539273+00:00",
       "status": "needs_verification"
     },
     {
@@ -2046,7 +2046,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:32.892104+00:00",
+      "discovered_at": "2026-12-22T13:47:41.241670+00:00",
       "status": "needs_verification"
     },
     {
@@ -2067,7 +2067,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:24.555874+00:00",
+      "discovered_at": "2026-12-22T13:46:41.970686+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Oklahoma universities failing to support international students after recruiting them here - Oklahoma Voice",
+      "source": "Google News - International Student Opportunities",
+      "publisher_name": "Oklahoma Voice",
+      "publisher_url": "https://oklahomavoice.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFBMVEpCZEVEWUJyRkpaMC1UbENnQVdzUERvc1Jmb1ZlVDR6S2xFYTNLdUZPaC1ndjA4VF9vSTZVQmlnM3U4OGFrN29pQ3RoXzdFSm9sc1RzM0NzaV9sa2hmZ0M4V1dtYlZrV3dkYjdsemhRQTY3dWdhS3Y4blRMTUlONHRmRE1wX010MUJLbUxEcm4yVzJQbmVqZk9DeW9hcGFzaWl1SkRrNjZtaks2TTRxM25GWW1KejhKOThIeVJfMFI1TU93?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://oklahomavoice.com/",
+      "published": "2026-06-08T07:00:00+00:00",
+      "matched_keywords": [
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:47.084791+00:00",
       "status": "needs_verification"
     },
     {
@@ -2088,7 +2109,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:55.486372+00:00",
+      "discovered_at": "2026-12-22T13:47:12.637911+00:00",
       "status": "needs_verification"
     },
     {
@@ -2109,7 +2130,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:14.593037+00:00",
+      "discovered_at": "2026-12-22T13:46:21.937011+00:00",
       "status": "needs_verification"
     },
     {
@@ -2130,28 +2151,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:37.668610+00:00",
+      "discovered_at": "2026-12-22T13:47:48.207121+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "International Internship at the Indonesian Embassy in the Philippines: Political Science Students Explore Soft Diplomacy for Sustainable Development - Universitas Negeri Semarang (UNNES)",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Universitas Negeri Semarang (UNNES)",
-      "publisher_url": "https://unnes.ac.id/",
-      "news_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcmozYlRmbXgzTUcxVlFGUUZaaGhETDFJR2piMDYxbTJNOXNmT01CWUc3NjlmbHIxTWhWV0lxbmtpN1duNzdPRmRlLWxtT1U1emJmZFE1dUh5NHB5Sk04YklBdDJ2ek02eTZXV3FMakNEeVk0b2lOZHdVSGFRNHA5SGlnTnhiRlpxYnRwVzRaRkFGUEcyYVFBUXZFUnl1eUxSSDlIaEhFaTFOcVBhZTdIS0RCM1A0bGQ1MUUzZ2tFdjRYRnF0N2hvU3BIYzlEQWhNSDR5RENjSGJtWjktb3QzMVp3WDBaU2hYVlJOM2dXc0hkdFUzUHVvazlub3ZKZnU5ZlQw?oc=5",
+      "title": "Is the US losing its edge for international students as the ‘degree premium’ fades? - The American Bazaar",
+      "source": "Google News - International Student Opportunities",
+      "publisher_name": "The American Bazaar",
+      "publisher_url": "https://americanbazaaronline.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdUJRa08tMU40bDI5S3BGNE5qRmMyVUIwQVJUaTByVVpTOGhPT0V0TzVtRTdDbHZqR3lhTENJWDhpTDRDXzRCb0t0T2Z4WWNTNGszamUtVzE5b3VaTXBiNnp0cFE3d1lvUzA5QkR1U3pNczlBYkhVRkJEM0ZhenQxblY0RFN0OHVfUEtIQTlhNVJPR1d2OXJzUlRPODRfWmZLVWZ2Ti14TXY5MUdQaGFmX1NYYVN3WW1MekVrbWFYN3ZKWThpekdjWXBNVFI?oc=5",
       "resolved_url": "",
       "article_url": "",
-      "source_url": "https://unnes.ac.id/",
-      "published": "2026-04-01T07:00:00+00:00",
+      "source_url": "https://americanbazaaronline.com/",
+      "published": "2026-04-21T07:00:00+00:00",
       "matched_keywords": [
-        "internship",
-        "international internship",
         "students",
+        "international students",
+        "international student",
         "international"
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:20.723145+00:00",
+      "discovered_at": "2026-12-22T13:47:50.733720+00:00",
       "status": "needs_verification"
     },
     {
@@ -2172,7 +2193,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:37.123783+00:00",
+      "discovered_at": "2026-12-22T13:47:46.928379+00:00",
       "status": "needs_verification"
     },
     {
@@ -2193,7 +2214,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:34.721689+00:00",
+      "discovered_at": "2026-12-22T13:47:42.966824+00:00",
       "status": "needs_verification"
     },
     {
@@ -2214,7 +2235,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:35.260681+00:00",
+      "discovered_at": "2026-12-22T13:46:50.633480+00:00",
       "status": "needs_verification"
     },
     {
@@ -2235,7 +2256,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:39.665737+00:00",
+      "discovered_at": "2026-12-22T13:47:48.499599+00:00",
       "status": "needs_verification"
     },
     {
@@ -2256,49 +2277,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:41.927289+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "7 Best Places To Find Remote Jobs Online In 2026 - AWISEE",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "AWISEE",
-      "publisher_url": "https://awisee.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45NTlDT0dVSDhzSGN3NXNlWlFWbmtEQkFFVllXR0luNGJwZElVVEt5Rmo3NDRYWE1pdTBySmVobHluRnc4N0hnSU9wQzNldFllVksxOHlB?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://awisee.com/",
-      "published": "2025-11-20T08:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "remote job",
-        "remote jobs"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:30.399241+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "5 futuristic courses that can land you high-paying jobs abroad - Vanguard News",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Vanguard News",
-      "publisher_url": "https://www.vanguardngr.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0pGajVkQldKRXBmaVJQSF9YWDV0NVVNaGJmYTFXUEl2ams4WXlxVFU2dzlxSk5icEx5QXpGSXRxazRwMTBPWmZscERuOGtEcVI1Q05vQTVrMjViN21kSGw0T3I1Q1Q1YUxFNHZQekhtc1pqbWdrQ1FGRHozMlpNRHA3dm5aRUlxbzdCOFBkSmJXYlBiN05DWjVIbDFrc2k50gGmAUFVX3lxTE9mLVBFdWM5c2JUbkdhY0Nvb3d3V1JmUXVoVWVsM1QyYWhScnVhWlhSb1llbVgxanNLc1ZiQ0VOUW4taHM5QWVCZHR3TEFPbTFDTkVfQUs3RGZ0Z2x3UTNPQUtqS1NTcElQUGZPc0pvdkh4R0FTczBUWU54eFVaTDVSV3NPU29pRVdMR2ptbEZUUHFIc05sbkkzeUV2VjNRWXZWQ1lKTkE?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.vanguardngr.com/",
-      "published": "2025-10-29T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "course",
-        "courses"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:32.315960+00:00",
+      "discovered_at": "2026-12-22T13:46:54.829936+00:00",
       "status": "needs_verification"
     },
     {
@@ -2319,7 +2298,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:16.624399+00:00",
+      "discovered_at": "2026-12-22T13:46:23.736581+00:00",
       "status": "needs_verification"
     },
     {
@@ -2340,7 +2319,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:13.987839+00:00",
+      "discovered_at": "2026-12-22T13:46:21.240251+00:00",
       "status": "needs_verification"
     },
     {
@@ -2361,7 +2340,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:01.996922+00:00",
+      "discovered_at": "2026-12-22T13:47:15.090491+00:00",
       "status": "needs_verification"
     },
     {
@@ -2382,7 +2361,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:16.154646+00:00",
+      "discovered_at": "2026-12-22T13:46:23.491500+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Elevate Your Personal Finance Knowledge With These 12 Free Courses - US News Money",
+      "source": "Google News - Online Training",
+      "publisher_name": "US News Money",
+      "publisher_url": "https://money.usnews.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSmx3aWN3VHRxbEM1VlJ6WkQ2NENQVkhSV2dVNlFabWJQU2dxcjcxUFVRQXVUS3NOZmJ6VXc3N2lOR256SDF1ampTbzdib0JId1ZyNnlZRlRzR3V4cllTckg5MXlXU1VVUlNESjRkVTlid3ZZQ05TTHd4aFdkb0lPS3BsVzVIYnlXSlpLZ2h2aHpRZVo1MEpXbUJ0NkdSMUJ4R3lVVlV3cU5QVnU0QVM2RVBoYnE?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://money.usnews.com/",
+      "published": "2025-06-24T07:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "free course",
+        "free courses"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:22.655612+00:00",
       "status": "needs_verification"
     },
     {
@@ -2403,7 +2403,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:12.183604+00:00",
+      "discovered_at": "2026-12-22T13:47:19.672089+00:00",
       "status": "needs_verification"
     },
     {
@@ -2424,7 +2424,28 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:49.651310+00:00",
+      "discovered_at": "2026-12-22T13:45:46.329303+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Looking to Go Global? Here are the Top 7 Remote Work Job Boards to Find Jobs in 2025 - SUCCESS Magazine",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "SUCCESS Magazine",
+      "publisher_url": "https://www.success.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wMjZXRDVPcWNIQ0c5Y0ZxWWE5RV9uZHRSZzJtcGxid3dib3N4SEV2M0hWV2pRVGtnUFM0NVpFcHZYbnVBREY1VjUweE1xMnlwVzVNYmZLVjZtQQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.success.com/",
+      "published": "2025-01-19T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "remote work",
+        "global"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:41.265926+00:00",
       "status": "needs_verification"
     },
     {
@@ -2445,7 +2466,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:48.235240+00:00",
+      "discovered_at": "2026-12-22T13:47:57.979107+00:00",
       "status": "needs_verification"
     },
     {
@@ -2466,7 +2487,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:44.166525+00:00",
+      "discovered_at": "2026-12-22T13:46:58.461448+00:00",
       "status": "needs_verification"
     },
     {
@@ -2487,7 +2508,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:13.699991+00:00",
+      "discovered_at": "2026-12-22T13:47:21.009385+00:00",
       "status": "needs_verification"
     },
     {
@@ -2508,7 +2529,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:16.317557+00:00",
+      "discovered_at": "2026-12-22T13:47:24.124804+00:00",
       "status": "needs_verification"
     },
     {
@@ -2529,28 +2550,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:40.108534+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Work anywhere, wander everywhere: The best remote jobs for digital nomads - Digital Information World",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Digital Information World",
-      "publisher_url": "https://www.digitalinformationworld.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSE9GdDVtb3NGSzN4Vkp0VkVxbmhuRUVKdm0xZnB5LWZReUs0dnhMdmMxSHN0THRKdndmenpHdVJ0emRna0ZrQ1hZU08wd2N2dm5BeGtWamI5R3U4SFBKR0J0MDEtTTZfS3ZRLXJYOHZTcEdsUnZJQmJWa19vTGVUUThINXBJeGIybDVfQkhITnJxUUU?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.digitalinformationworld.com/",
-      "published": "2023-08-23T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "remote job",
-        "remote jobs"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:31.608484+00:00",
+      "discovered_at": "2026-12-22T13:46:52.991716+00:00",
       "status": "needs_verification"
     },
     {
@@ -2571,7 +2571,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:53.079879+00:00",
+      "discovered_at": "2026-12-22T13:45:50.954331+00:00",
       "status": "needs_verification"
     },
     {
@@ -2592,7 +2592,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:28.855138+00:00",
+      "discovered_at": "2026-12-22T13:46:41.395823+00:00",
       "status": "needs_verification"
     },
     {
@@ -2613,7 +2613,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:15.600527+00:00",
+      "discovered_at": "2026-12-22T13:47:22.950967+00:00",
       "status": "needs_verification"
     },
     {
@@ -2634,7 +2634,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:43.454640+00:00",
+      "discovered_at": "2026-12-22T13:46:56.323851+00:00",
       "status": "needs_verification"
     },
     {
@@ -2655,28 +2655,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:59.569041+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "10 helpful online learning websites that are offering free courses - Mashable SEA",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "Mashable SEA",
-      "publisher_url": "https://sea.mashable.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaVVaV0lySHJqX0tKZjU0NjczUHdiNDhxYUFXMUE2SC1FM1Z5OWxMRmVHUWp5c0RkbGdhUDIweHNKWWRjRnpmU1Fjd0lQeU5FS0N1TVBob19Zc201SWdBUHhXQjA1b1l4NXUzc29DTEo2Y0NHdGdVaEVwNnBhZnlFa2N0UDIwYWV3N29xem5BY3gtOEp1QnRvZWEwSVJVckxjVlVJRDBSOVA5YnNVVEZvYw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://sea.mashable.com/",
-      "published": "2020-03-24T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "free course",
-        "free courses"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:55.157371+00:00",
+      "discovered_at": "2026-12-22T13:47:14.150530+00:00",
       "status": "needs_verification"
     },
     {
@@ -2697,7 +2676,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:18.335520+00:00",
+      "discovered_at": "2026-12-22T13:47:25.429267+00:00",
       "status": "needs_verification"
     },
     {
@@ -2718,7 +2697,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:19.426858+00:00",
+      "discovered_at": "2026-12-22T13:47:26.330062+00:00",
       "status": "needs_verification"
     },
     {
@@ -2739,7 +2718,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:59.203154+00:00",
+      "discovered_at": "2026-12-22T13:47:13.530700+00:00",
       "status": "needs_verification"
     },
     {
@@ -2760,7 +2739,27 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:05.715887+00:00",
+      "discovered_at": "2026-12-22T13:47:16.102431+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "15 Jobs that Allow You to Travel - Coursera",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Coursera",
+      "publisher_url": "https://www.coursera.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoclliNkNNc2kyRm4yNzMzV1Fobjh3bE5RVW9KY2E4bk13TC1mekZ4Q3h5ZUdxZHRRR2dtS3NNLUVLX2c4TDNrcjBxekQ2V19IVW5EVmVKNHQ5ajNkOXZkN2tGZEFHeUh4dGc?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.coursera.org/",
+      "published": "2026-12-16T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "course"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:28.988145+00:00",
       "status": "needs_verification"
     },
     {
@@ -2780,7 +2779,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:44.420897+00:00",
+      "discovered_at": "2026-12-22T13:46:58.753488+00:00",
       "status": "needs_verification"
     },
     {
@@ -2800,7 +2799,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:40.017595+00:00",
+      "discovered_at": "2026-12-22T13:47:44.615411+00:00",
       "status": "needs_verification"
     },
     {
@@ -2820,7 +2819,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:23.793171+00:00",
+      "discovered_at": "2026-12-22T13:45:20.460914+00:00",
       "status": "needs_verification"
     },
     {
@@ -2840,7 +2839,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:26.171195+00:00",
+      "discovered_at": "2026-12-22T13:45:23.146326+00:00",
       "status": "needs_verification"
     },
     {
@@ -2860,7 +2859,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:23.569006+00:00",
+      "discovered_at": "2026-12-22T13:47:30.572806+00:00",
       "status": "needs_verification"
     },
     {
@@ -2880,7 +2879,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:27.327033+00:00",
+      "discovered_at": "2026-12-22T13:47:35.889902+00:00",
       "status": "needs_verification"
     },
     {
@@ -2900,7 +2899,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:24.054592+00:00",
+      "discovered_at": "2026-12-22T13:45:20.609364+00:00",
       "status": "needs_verification"
     },
     {
@@ -2920,7 +2919,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:26.717765+00:00",
+      "discovered_at": "2026-12-22T13:47:34.094183+00:00",
       "status": "needs_verification"
     },
     {
@@ -2940,7 +2939,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:28.323114+00:00",
+      "discovered_at": "2026-12-22T13:47:38.916660+00:00",
       "status": "needs_verification"
     },
     {
@@ -2960,7 +2959,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:24.392674+00:00",
+      "discovered_at": "2026-12-22T13:47:31.317955+00:00",
       "status": "needs_verification"
     },
     {
@@ -2980,27 +2979,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:29.660552+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "IIT Madras Pravartak announces free skill development courses for students, teachers - ET Education",
-      "source": "Google News - Online Training",
-      "publisher_name": "ET Education",
-      "publisher_url": "https://education.economictimes.indiatimes.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNN25CVmFWMVh6N1hzZW44YXh3eWdqQzdyTHE3WWZvMnNFVzM4WWhLbm5wdVZ4azEwb2hSQnpwZm91bkc2Z2pnVGw3SnF1ODJhRDkxTU8yWnc3a0lyWW1kX3drUnkzTHlVTUx5RVh4a2FPejVHY29IZWR3dmV3em0zQVZWOHhHeUhRQlVxWGo3NGVNZ05aRnUwQUx5VDFwMEF5RTNUMUhsMmVpM2RnYmI5bk16MnVFb1Z3TU1mM2V6V0hxTk9SZzFnWEtyVW82dDR3Si1ZOUlLQlRIdHo4a1NLRGhlUUNjT194SVHSAe8BQVVfeXFMT2h5QW1QUEYwdEZRaDlkMGVtQUUyUFNIbkhua2tTTVkwMmVyTVREV0o0ZW9iZ1BienVaaFhvWk12UlM1TWZ6SEZ1ZDh6M0ZIYmgtTko3dFU2WThvRmVVNkEzcTQxWXFFYmFUeTcwbC12Uk5zQUlxd1dmSzZSa3dfRGdWTTdzU0szRE5ZWEwxdUZ1MDRsRElTZzh6VEtFYUxiTjZ0TVJ4WHlUTkt6T0FYekFWSURpT0d5NjQwbUJrOEdRZllLNXBPLXp2ZzlRUTBkLU1HUjRiaEFZUTQydmdabUVrUzVJMUZPZ2tfV1Vvd2M?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://education.economictimes.indiatimes.com/",
-      "published": "2026-11-11T08:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "students"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:10.085048+00:00",
+      "discovered_at": "2026-12-22T13:47:37.085939+00:00",
       "status": "needs_verification"
     },
     {
@@ -3020,7 +2999,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:15.796470+00:00",
+      "discovered_at": "2026-12-22T13:46:22.713483+00:00",
       "status": "needs_verification"
     },
     {
@@ -3040,7 +3019,27 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:30.200587+00:00",
+      "discovered_at": "2026-12-22T13:47:37.683850+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "A Global Employer’s Guide to the Future of Global Employment—Remote Work, AI, and the Changing Workforce - Ogletree",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Ogletree",
+      "publisher_url": "https://ogletree.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRkRCQlM1Sll3YklBZkNJOV85SWhLZHZjT3BBOXNGYk02OXU4clA4QTdVM3JOVmJhR1A2T0RaaUw5ZlJtRlh3N3RFTVJMNVpLUUFpVlhrQ0RybTJXT0Jib04yaXB5azY5SGZPT0hCbmp2NHdTS2I1SW9adWhSOUc1UE1DVHhORU5GMVNxbHZtbERITlpLWE5ZZ0lFTkJMOW4xUGZnV3VWZ04xTHJFSTRuSGZxOUM0OW41UE1WVExuV3Z4eHk4NXdjcTRxSlEzVEF5SGtiU05VLVptQlk1SUlCTk1zWm9oS3Zxd0R0TklfaExTbE1k?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://ogletree.com/",
+      "published": "2026-10-28T07:00:00+00:00",
+      "matched_keywords": [
+        "employment",
+        "remote work",
+        "global"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:29.305844+00:00",
       "status": "needs_verification"
     },
     {
@@ -3060,7 +3059,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:29.398868+00:00",
+      "discovered_at": "2026-12-22T13:45:26.424898+00:00",
       "status": "needs_verification"
     },
     {
@@ -3080,7 +3079,27 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:35.493016+00:00",
+      "discovered_at": "2026-12-22T13:46:45.556389+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Slovakia Scholarships for Talented Students from All Over the World 2026/2027 (Deadline: Sept 8 2026) - After School Africa",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "After School Africa",
+      "publisher_url": "https://www.afterschoolafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPejNtOEtfeWZsNUtvOUdHSWNST1MxZDFaTXFkUGYwVzQzMVVVN3dqR0t3c0ZVMzdON0lReWoxa3JQbnM0aUdRNXlHMmt5WGJMeThkalRCTTJZSW9OdmV5dTktWWQycENvVDRWVVh1S2llVHpxSVFUNnVVREVKZlRGVzJzeE5hUktXREVRVWFuTEFBZlJpN0tYV29oUU5DcFE?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.afterschoolafrica.com/",
+      "published": "2026-08-18T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:45:40.270966+00:00",
       "status": "needs_verification"
     },
     {
@@ -3100,7 +3119,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:50.389542+00:00",
+      "discovered_at": "2026-12-22T13:47:10.689678+00:00",
       "status": "needs_verification"
     },
     {
@@ -3120,7 +3139,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:29.788909+00:00",
+      "discovered_at": "2026-12-22T13:47:36.771663+00:00",
       "status": "needs_verification"
     },
     {
@@ -3140,7 +3159,27 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:31.684713+00:00",
+      "discovered_at": "2026-12-22T13:47:39.858065+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Remote work reshapes Nigeria’s tech workforce, widens global opportunities - Vanguard News",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Vanguard News",
+      "publisher_url": "https://www.vanguardngr.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGNvMjhqeUdXLXlxZ1NqX1ZONHJkUk5DRXZ1andPQmZua0hqb2VYWTktUFU3c1g4TlR6ZWI0RFJNaFRzcTA0X0M5dzVfVzVkZFg1emJaX3U1TzJLQWF3XzFfTGVYcFVHMFVkeTI4bEdvTGUySU5xemNxT01NUFVmSjJYdF9KZDczUTJTaWlfZ0l5V2tXOTh4bkQ4dHIwVWJrYk04SUE3OHVqZTJvc0HSAbMBQVVfeXFMUGptZFg5WWlhd0lLWHh3a21oTHBkaUFaR1pDV3FkcndldXR5YUxZVmxhVF9tY3hsdE51a1FZSzBaQkp5UlB4N0hmbV9uZmR2eTBhbG5ERG1YY1ltemJQeDFFWDRjdHE2TXk0Sm1ibUJBQlc5OVhyX3h3UEJJOW5XYXlneUNOc0hkY19wRGx3bjVibDltcEpFMVRicFc0cTBwWEtkT09UVFJmejM4Z1Fmamo1SzA?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.vanguardngr.com/",
+      "published": "2026-07-23T07:00:00+00:00",
+      "matched_keywords": [
+        "remote work",
+        "global",
+        "global opportunities"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:37.619683+00:00",
       "status": "needs_verification"
     },
     {
@@ -3160,7 +3199,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:31.797809+00:00",
+      "discovered_at": "2026-12-22T13:47:40.028114+00:00",
       "status": "needs_verification"
     },
     {
@@ -3180,7 +3219,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:32.653477+00:00",
+      "discovered_at": "2026-12-22T13:47:40.956554+00:00",
       "status": "needs_verification"
     },
     {
@@ -3200,7 +3239,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:18.173475+00:00",
+      "discovered_at": "2026-12-22T13:46:25.365630+00:00",
       "status": "needs_verification"
     },
     {
@@ -3220,7 +3259,27 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:10.596063+00:00",
+      "discovered_at": "2026-12-22T13:46:14.530302+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Nigeria's remote work generation is building careers across the world — and doing it on infrastructure that wasn't designed for them - TheCable",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "TheCable",
+      "publisher_url": "https://www.thecable.ng/",
+      "news_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc29rT21BSndxbHRVa2lrWEMzWjdMOXpSV1pEeUpZaURyM1lEUGZ5dmF2ODhMSTd1RHlyOTdxeW9Ddjd0dnVUdlU4UmNkV1c0cDZ1bENHMVNhNFV5MnpWNzBuZHhLTDZMRFJTTXpaemZ5c2FKMkNHSGpxNEdzME1yeEZqWlVPN1pSS1BJa3lRVWpUb2hpRFQyMW5VcFEwblB4TGptQXVpWjV0NHEzc3FLaGc1M0t1aTRIQzNjVm01YklwT2VlMXRtN0RlcW1NQVI4ZFYxWm50Mk1ZRXRLNDNlckZ6YXI3Vjh3?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.thecable.ng/",
+      "published": "2026-05-07T07:00:00+00:00",
+      "matched_keywords": [
+        "career",
+        "careers",
+        "remote work"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:43.211860+00:00",
       "status": "needs_verification"
     },
     {
@@ -3240,27 +3299,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:21.599166+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Best Paid Jobs Worldwide for Expats (2026 Guide) - Expatriate Group",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Expatriate Group",
-      "publisher_url": "https://www.expatriatehealthcare.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ucWJyTmhkOUkxcnVhekNaaHBxcUdIb2lnVFZZMG1rSUsteE9PN0NxR2U2enhwYURTd3JET0Y2ekdVQ3BObGl5N3MzenZrMk9sc01iT3hfamhOS2djVy02YVo1OXhHTHNRa2dnN0pDY3pzZTRuSUhEdV9pcjF3UQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.expatriatehealthcare.com/",
-      "published": "2026-04-17T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "worldwide"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:27.866545+00:00",
+      "discovered_at": "2026-12-22T13:47:26.175593+00:00",
       "status": "needs_verification"
     },
     {
@@ -3280,7 +3319,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:17.968134+00:00",
+      "discovered_at": "2026-12-22T13:46:25.200049+00:00",
       "status": "needs_verification"
     },
     {
@@ -3300,47 +3339,27 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:49.406116+00:00",
+      "discovered_at": "2026-12-22T13:45:46.032788+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Expanding Global Access: Memorial Scholarship Opens Doors for Students - University of Missouri-Kansas City",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "University of Missouri-Kansas City",
-      "publisher_url": "https://www.umkc.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakc3SE13MEIzYlQ0NEZYM2x4SDBHRWVad0lpQm8td0Jqd1RYbkxzUFNrZVpxOEsydGdyY25tb2pEbktKMGF1N2ZVT09NY1ZUN3VhNTBqaUVfS3lXZTFXQ0JYSERMX09JYmRHLVlpTmpuZHJ2aGZtb3BzSTBYcnNsVXZ6LU9rNWJNTGJYYWNvVFRRSGpxZGx0YmN0OTNuQ0JiT1Bkb2xkQ3MxQ015QVFYRU9XUnVWeDJS?oc=5",
+      "title": "Job Prospects for Biology Education and Career Opportunities - unnes.ac.id",
+      "source": "Google News - International Student Opportunities",
+      "publisher_name": "unnes.ac.id",
+      "publisher_url": "https://unnes.ac.id/",
+      "news_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOakxtbGRQOGo3ZllZT0dTX01pTmo1dE9USnR3bW5DSWZpdUlqOWZ1T2hUVW9HbTVERU4yeWJKSFFCeUttOFhKWFpPeWExdmZTRUV2MW14SVNIb0tjSGh4bDlUQjRneWVVS0tNR3NqTDRoUWNNYzdXTWQ1MXFpS0VMbW16Qkh0X2l6?oc=5",
       "resolved_url": "",
       "article_url": "",
-      "source_url": "https://www.umkc.edu/",
-      "published": "2026-04-03T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "students",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:35.219853+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Global Job Market Trends: What the Latest Bain Data Reveals Worldwide - Bain & Company",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "Bain & Company",
-      "publisher_url": "https://www.bain.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBydXZnNndNNHVkdXV1SzJ0NV8xZEd1VHVuRVhWTWd5MUM4azhPYU1yNXllUEVTUkxlSlJydGd6aHhhcHlhdGdDVXgtRVNBdFBIb2pLWVgtUWMza2RmWmVVNldRNFNpZw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.bain.com/",
-      "published": "2026-03-04T17:21:51+00:00",
+      "source_url": "https://unnes.ac.id/",
+      "published": "2026-03-20T07:00:00+00:00",
       "matched_keywords": [
         "job",
-        "worldwide",
-        "global"
+        "career",
+        "career opportunities"
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:35.799860+00:00",
+      "discovered_at": "2026-12-22T13:47:57.676018+00:00",
       "status": "needs_verification"
     },
     {
@@ -3360,27 +3379,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:41.198743+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "61% Indians want international jobs without leaving India: Indeed report - India Today",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "India Today",
-      "publisher_url": "https://www.indiatoday.in/",
-      "news_url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdjJoS1M5RWcyM3V4NmZPdzc0THB1bm05ODlNZ0tOMHhYN3E0aF9ZZ19xbEttMXlXWXVpb0ItdnZVMkRzTmtKRURHLWhZLUR5cVM2MGZxeU1KSUM3eng5YTdDU0x5a2xuQi1xNnJ6WUVmRDNVWURxMkJQdkFwTkdVMzU0RGhEa3g1cExiUTRXSzFUeDRuaVJibnZoajdqcWE2X2w5VDZQSXdFUU14UkJtNVZKTGlmWDFlaXEyb3BKVkZIS3J2bzBjRUZ0WW5Jc09RenMtZ2ozUEE0eVg1TGYzYWR3TU5KbGpETEZDQUdVMWHSAfYBQVVfeXFMTzVUMDRBbEVOck04WE5pM1VOZkVKY0Jkb20zWEhoazJaVEc1RjBUS0RwMUdzVXdpWlk1ZEtERDQzVDFFWGxCOEJUY0hxMmlxOXllc0tOeUNxUnU1cWIwRGRQV3Ryc01tNjBRendjQVU3RDNwNm1UMklzU1BGYWlqRTVidTV5aHFxTFFJaUNyY3o2UWxRR0R0SzJ1UDVTNDZhWEVPTGRReFYzYXE1ZGpQeFgyTk9mVFZJc1FGZnBLVXBHRERVZEtWMTdrQlpWMjZRdmtFSk05MkJTUi1QMzAwUVU0Rk1KZHFjbVcyUDltdUlDNlliTTFn?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.indiatoday.in/",
-      "published": "2026-02-07T08:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:27.053168+00:00",
+      "discovered_at": "2026-12-22T13:45:37.476930+00:00",
       "status": "needs_verification"
     },
     {
@@ -3400,7 +3399,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:37.129298+00:00",
+      "discovered_at": "2026-12-22T13:46:48.050003+00:00",
       "status": "needs_verification"
     },
     {
@@ -3420,7 +3419,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:52.273821+00:00",
+      "discovered_at": "2026-12-22T13:45:50.016492+00:00",
       "status": "needs_verification"
     },
     {
@@ -3440,7 +3439,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:37.291812+00:00",
+      "discovered_at": "2026-12-22T13:46:48.223248+00:00",
       "status": "needs_verification"
     },
     {
@@ -3460,27 +3459,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:53.540569+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Top Remote Developer & Work-From-Home Jobs: A Complete Guide to Finding the Best Remote Opportunities in 2025–2026 - Onrec",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Onrec",
-      "publisher_url": "https://www.onrec.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWVlEdVA5NWtNcXpBMW1INHdHeTVYXzZCeHM0RjY1eWVsRmVPVGVmYlYwdG1Ecm1rWXlSVWFSdkxPZ2NUYTVnNkJsWTFpSzVwWE1oX2ktSmV1MDVodm5nWkpiTkVvY2tUVUNsRU1LMng0X0FhcWxrWWY4RUxtZU1IWENibEI4dFhPMU9NdTI3NEVzUUJKYlRmanVyWG1hMWRVZGtIMENzejNPM3p2QTlnZ1haRktFZ3ZD?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.onrec.com/",
-      "published": "2025-11-25T08:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "work-from-home"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:32.484430+00:00",
+      "discovered_at": "2026-12-22T13:45:51.381866+00:00",
       "status": "needs_verification"
     },
     {
@@ -3500,7 +3479,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:42.452753+00:00",
+      "discovered_at": "2026-12-22T13:47:51.021805+00:00",
       "status": "needs_verification"
     },
     {
@@ -3520,7 +3499,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:12.270765+00:00",
+      "discovered_at": "2026-12-22T13:46:19.474719+00:00",
       "status": "needs_verification"
     },
     {
@@ -3540,7 +3519,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:29.891168+00:00",
+      "discovered_at": "2026-12-22T13:46:42.866915+00:00",
       "status": "needs_verification"
     },
     {
@@ -3560,7 +3539,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:19.291902+00:00",
+      "discovered_at": "2026-12-22T13:47:26.028139+00:00",
       "status": "needs_verification"
     },
     {
@@ -3580,7 +3559,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:48.520996+00:00",
+      "discovered_at": "2026-12-22T13:47:58.262543+00:00",
       "status": "needs_verification"
     },
     {
@@ -3600,27 +3579,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:17.606595+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "University of Michigan to Offer Google Certificates, AI Training - GovTech",
-      "source": "Google News - Online Training",
-      "publisher_name": "GovTech",
-      "publisher_url": "https://www.govtech.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYzZldUpxTGV0YXlDRm9PbDJWelhnSUxLSW1hLXZkV3UybXVneXNvVklGV0RybUdqSFlUOEthenJGY2J0NFp2eGJuWGVLTEFlalF5ZWstY2hGUUhzbzFIaTRva0F4emxhTlZ5dnh3eHE4R0ZReDVURWh0S0JyTlo4ZzdmTkx6MkkyaU1XWFV1N0R5Rm9QYWNKbHlib3hWekVqOGJrOENtcW82MzQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.govtech.com/",
-      "published": "2025-05-19T07:00:00+00:00",
-      "matched_keywords": [
-        "training",
-        "certificate",
-        "certificates"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:14.329400+00:00",
+      "discovered_at": "2026-12-22T13:46:24.762968+00:00",
       "status": "needs_verification"
     },
     {
@@ -3640,7 +3599,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:19.027629+00:00",
+      "discovered_at": "2026-12-22T13:46:26.209494+00:00",
       "status": "needs_verification"
     },
     {
@@ -3660,47 +3619,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:37.725639+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Student Spotlight: Claire Keenan talks summer internship with Global Relations - University of Illinois Urbana-Champaign",
-      "source": "Google News - Global Internships",
-      "publisher_name": "University of Illinois Urbana-Champaign",
-      "publisher_url": "https://blogs.illinois.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4UmlXdmdtamc0NVN5Vzk3NUhuQnc5bGM0eTdjMVFxVmlFY1VNUTVQRmtrQ0FiUjQtVmI3SmE3UFJnNnl5dkg4QXBKbUlGdVFSMmU5NTlNSnVYdEU?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://blogs.illinois.edu/",
-      "published": "2024-10-21T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "summer internship",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:17.069919+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "The Rise Of Virtual Internships: Connecting Education And The Global Workforce - Vietcetera",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Vietcetera",
-      "publisher_url": "https://vietcetera.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX3FrUVM2RjA4WXEtaC16NU1ycFU3M25MbDc2WWZyOFhWOF9fRi1VNGI3TWZ3akx6UnJjLTl5b3NxdFFtdDlFd1FUVWRidFZ1dHJlRkkwSVFsTEIyaWNkWVJqMXVKZXVRUW5kT3Q1NVMzWlZzYkdOVDB2VW93T25pVEhiU2steWZpQ3Y1TTBrRkJwbF8yTUxvVlljZkRxMWo5aHdXcnJ30gGrAUFVX3lxTE9iUnhDNXlGNUs3cURsVGxpZzZmNThETi1NZk43WGU5bEgzNmt4U18xZDNINUZhOG1LeWhMcXdPbHRzZnNtVnFpbjlkcHIxWlhhUWthRW9HdjdoM21peVA5V2lnX3hfRWpNWFVxMWQtZGJoZkQtTUtwVGhxdkJmY1hmMTYxZjFKNlRyajNtdnJ4WGZoM1lENkRmNUxITEhUUkVMalNXLV8yNjNMMA?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://vietcetera.com/",
-      "published": "2024-10-03T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:18.716720+00:00",
+      "discovered_at": "2026-12-22T13:46:48.676063+00:00",
       "status": "needs_verification"
     },
     {
@@ -3720,7 +3639,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:14.407507+00:00",
+      "discovered_at": "2026-12-22T13:46:21.802310+00:00",
       "status": "needs_verification"
     },
     {
@@ -3740,7 +3659,27 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:41.348296+00:00",
+      "discovered_at": "2026-12-22T13:45:37.785927+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "15 Best Jobs for Remote Workers - U.S. News & World Report",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "U.S. News & World Report",
+      "publisher_url": "https://careers.usnews.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WRmozMVlXZUR2MXpHOWRKaERBUWdQM1R3TE1aMzlXWVZIcjNoY1JrSTA0bFN2Wlk5dEJaZGVSUmthS3JzX2U1NG9jMjhNLWVnaFg1Si1hS0Viam1TTjVQRzVQNkVSTWJvSkhGQWlMS09PUFJTejdGMA?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://careers.usnews.com/",
+      "published": "2024-02-13T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "remote work"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:40.823556+00:00",
       "status": "needs_verification"
     },
     {
@@ -3760,7 +3699,47 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:18.606480+00:00",
+      "discovered_at": "2026-12-22T13:47:25.896533+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Free online environmental justice courses available for middle, high school students - Yale Climate Connections",
+      "source": "Google News - Online Training",
+      "publisher_name": "Yale Climate Connections",
+      "publisher_url": "https://yaleclimateconnections.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV1ZZQkROTzk1bi01YlBEWUo5RW5FRjMwX2ljLWtNVzBkZUt5d3huSHF3NVE5YS0tcVYxMmZSendxUmt4TDhQTEVlWUl4Vkdna0tEU3RDTENPM2FPRjNvSzFTM0JCV1NVNWo1WmVYTHl5ZzhkU3FrV25HVW1JeW1MdGs3aXhHSVhyWkoxNDQwTUNYV2hHTEJkYTBDUWJYRjJ2bXlQbm1Mclp3dVlwVmVFbU9yNWYxLUh2YkRValExX3NVU2w5Snc?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://yaleclimateconnections.org/",
+      "published": "2022-06-24T07:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "students"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:23.489386+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Free Online Learning Courses from A German Platform in Demand Worldwide - IDN-InDepthNews",
+      "source": "Google News - Free Online Courses",
+      "publisher_name": "IDN-InDepthNews",
+      "publisher_url": "https://indepthnews.net/",
+      "news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVXRSZ24xTTVXczhVQ3Zoc2VpWXRZbTgyNFQxdUJseHlwZEFaNXZVM0V6c1VJcTZuR0FSaEZ6Vi1kVUNSS3BmT1ZTZUE4VEhtdjNTWXlEOUlHYTlRa2c2QjhmOFpTc05tR1B3NjNnSGFWbUc5UUFrZ3ZXRTY0bDZ0VGZSMVc1emowOWx2ZlpwbEx5UVJZVVA1aW9xWHc?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://indepthnews.net/",
+      "published": "2021-07-17T07:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "worldwide"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:11.457092+00:00",
       "status": "needs_verification"
     },
     {
@@ -3780,7 +3759,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:50.918464+00:00",
+      "discovered_at": "2026-12-22T13:47:11.316370+00:00",
       "status": "needs_verification"
     },
     {
@@ -3800,7 +3779,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:22.007179+00:00",
+      "discovered_at": "2026-12-22T13:47:28.857474+00:00",
       "status": "needs_verification"
     },
     {
@@ -3820,7 +3799,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:42.961448+00:00",
+      "discovered_at": "2026-12-22T13:45:39.444651+00:00",
       "status": "needs_verification"
     },
     {
@@ -3840,7 +3819,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:20.568656+00:00",
+      "discovered_at": "2026-12-22T13:46:27.724547+00:00",
       "status": "needs_verification"
     },
     {
@@ -3860,7 +3839,26 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:20.377070+00:00",
+      "discovered_at": "2026-12-22T13:46:27.584050+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "The top remote job boards in 2026 - Trinidad Guardian",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Trinidad Guardian",
+      "publisher_url": "http://www.guardian.co.tt/",
+      "news_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOVlaa1ljclBuMDJLMFMwdTdIR0tCRnhEbHEzLURKX1ZNc216NjFsNExYZzdublNiakI5c21pZVExQjJQTk5pb2RQcXVKMnB1MzJJMTYzYVhsTFQ2T3l4SU5xSFEycFhta2pYQzBEMjdCa1d0OHJYRjYtY0QyS3lKc3owVzdfMHJpMV93VXRPTkhUeU5RaHc?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "http://www.guardian.co.tt/",
+      "published": "2026-12-20T07:38:00+00:00",
+      "matched_keywords": [
+        "job",
+        "remote job"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:28.854337+00:00",
       "status": "needs_verification"
     },
     {
@@ -3879,7 +3877,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:45.010658+00:00",
+      "discovered_at": "2026-12-22T13:46:59.348014+00:00",
       "status": "needs_verification"
     },
     {
@@ -3898,26 +3896,26 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:20.372422+00:00",
+      "discovered_at": "2026-12-22T13:45:16.961900+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Call for Applications: IsDB Scholarship Program for Undergraduate - MSME Africa",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "MSME Africa",
-      "publisher_url": "https://msmeafricaonline.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTGRONVlUOE9yMDRwNHNKSEFyVTNQaFJCa0hXOEZ5WjNhM1ZfODhZc0g1d3AtOFZvYkQ5T1dVWDMtbktTRU0zRlRpVHpTVjFudXE3LUxWS0JKMmh0ZG1EMGlXR0w5cjd3Q295RmVUZENQSEVrXzZibUctM25ILW5NbGJIRWQtZ3htZ0kyVkRGNjJQRFdSV1pTNVJYX3FBMWF3YUxtczBNZ1RuRUF5dnRMbERmSXRyTjlqTjdIVkRXVUdGcmIzRzRwQjBDZHp0QnRqNDluQzZhMkdQRXQ3T3ZfZTdGSQ?oc=5",
+      "title": "International Education Week Introduces a World of Opportunity - Bowie State University",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "Bowie State University",
+      "publisher_url": "https://bowiestate.edu/",
+      "news_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORjF2dk5OYk4zRE5iZG53aURxNFZVUTE4YktybXVpdElWTldycXVlTWlXbkt2dDRYdVg4MkMyTnJpYmhQYTJRa2dTOHVNMGZlMC0yeFBmS0xvenlkdTdLbHljVHZUYXFWU1NENWVnd0M2THFZQkVWcWFRWGtCejJOS1R5TG5YdVFNVHRTT00yU1UzbGhudXVfRm4wV19uZFo3RjlPS1RQX0w?oc=5",
       "resolved_url": "",
       "article_url": "",
-      "source_url": "https://msmeafricaonline.com/",
-      "published": "2026-12-08T08:00:00+00:00",
+      "source_url": "https://bowiestate.edu/",
+      "published": "2026-11-24T08:00:00+00:00",
       "matched_keywords": [
-        "scholarship",
-        "undergraduate"
+        "international education",
+        "international"
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:26.641778+00:00",
+      "discovered_at": "2026-12-22T13:47:31.924492+00:00",
       "status": "needs_verification"
     },
     {
@@ -3936,7 +3934,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:23.857677+00:00",
+      "discovered_at": "2026-12-22T13:47:31.024858+00:00",
       "status": "needs_verification"
     },
     {
@@ -3955,7 +3953,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:25.889282+00:00",
+      "discovered_at": "2026-12-22T13:47:33.238537+00:00",
       "status": "needs_verification"
     },
     {
@@ -3974,7 +3972,26 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:28.070076+00:00",
+      "discovered_at": "2026-12-22T13:47:35.285173+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Careers in Malaysia - HSBC",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "HSBC",
+      "publisher_url": "https://www.hsbc.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44d3pCR1pHV21XVmFYTll2S0dfaW1IbUdqeUs4QzdEaU9rb3FIbG5NWDdldEg3NmNBcWI4alljWDQ5VE9INEk3RU9JVDh5bkVCbmNOcHAyd2czZlhMSUFsRg?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.hsbc.com/",
+      "published": "2026-11-03T08:00:00+00:00",
+      "matched_keywords": [
+        "career",
+        "careers"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:56.462558+00:00",
       "status": "needs_verification"
     },
     {
@@ -3993,7 +4010,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:23.731991+00:00",
+      "discovered_at": "2026-12-22T13:47:30.278170+00:00",
       "status": "needs_verification"
     },
     {
@@ -4012,7 +4029,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:32.080017+00:00",
+      "discovered_at": "2026-12-22T13:47:40.354667+00:00",
       "status": "needs_verification"
     },
     {
@@ -4031,7 +4048,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:26.033556+00:00",
+      "discovered_at": "2026-12-22T13:47:33.376712+00:00",
       "status": "needs_verification"
     },
     {
@@ -4050,32 +4067,13 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:42.808377+00:00",
+      "discovered_at": "2026-12-22T13:46:46.159019+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Scholarship Opportunities for Students, Graduates & Researchers - fundsforNGOs",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "fundsforNGOs",
-      "publisher_url": "https://www2.fundsforngos.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUVkN3UySkxSTXJicXEwMEVtVjBib21icndNZGlTVVJ2cWY2eEI2VGVITTA4QWVJa1pjUFIxdzkzejhFMjgyVWk2VmI4R2FmRnB3eHc2VEg0V1BPbWs3OTRVRDlFMng0dy1ab3cyVkxrYl9ZU1l4S29aNVBOZGZjVnVsLVYyOVlTN3ZiRVplNUs3U0xkdlBmbFRmZ3NhMTlL0gGmAUFVX3lxTE5zUVA2TS10MDhOREF4UUJNM0I0bmxYeG9Uc08zUjlIaTRDZUpVdzBWRzJGUnUxMHBvemhfS3hKUFhObHF2VHYxWUlfWjJ6ZkVPY3FwTHhTdWFIdldXZDFwbFhWcVlXYktxZGJJSWptb0NILVBGZzNSS2swazJkZnZHVDgzSDFLdlNiWHptZGJkTWU3ajJQT2ZrSGk0RjNZSWoxMGx1Y1E?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www2.fundsforngos.org/",
-      "published": "2026-09-29T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "students"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:30.857649+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "UNCG Honors Program Opens Affordable Study Abroad Opportunities in Copenhagen - UNCG",
+      "title": "UNCG Honors Program Opens Affordable Study Abroad Opportunities in Copenhagen - UNC Greensboro",
       "source": "Google News - Study Abroad",
-      "publisher_name": "UNCG",
+      "publisher_name": "UNC Greensboro",
       "publisher_url": "https://www.uncg.edu/",
       "news_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYWF5Y29vd25yQXFsaU1hcEM5NTc3eXlRUEJURUdhZVk4a1RBemFHWkdsR2xyZk9RT1hobUtkaVpvc3Z4bnM1UkhOdnlDWjBDVDlrRW92d0xLcTdMSTVlSTZXWU0zeDZCVjEtc2NWRWk0YVNBdmh1NU9EWElOYS1lQkI4bThZWlRhSWZ2QklhQkZKYW54cDMzWTBUeEUxUm1WdDZwXzQ3OA?oc=5",
       "resolved_url": "",
@@ -4088,26 +4086,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:25.714385+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Students expand program connecting GW, exchange students to ease study abroad transition - The GW Hatchet",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "The GW Hatchet",
-      "publisher_url": "https://gwhatchet.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWXllN3FXRm9IYjBzUDB1WDh4dHV4VEtnUkh6bTVoUC1CN1hPdzBPNTUzeGRkN05iVzMxaGY1ZjktaXI2SzNZdXFsN095eDFIeS1pb2xVVE1zN0tiSWl6SVhXTU9QaUptblBBWVphMzlrU21IRVQ4TDVUeGZ3LXJKcVVzVlVOWTBhVnh5eVdReEJBSDkyTDNERjNfOTBTa1Zrd1Vka3JncVFTYjVmeGtfbDFVZElDcTNkVkJ5T0Zn?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://gwhatchet.com/",
-      "published": "2026-09-28T07:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "study abroad"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:31.150814+00:00",
+      "discovered_at": "2026-12-22T13:47:32.202928+00:00",
       "status": "needs_verification"
     },
     {
@@ -4126,7 +4105,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:27.200810+00:00",
+      "discovered_at": "2026-12-22T13:47:34.549184+00:00",
       "status": "needs_verification"
     },
     {
@@ -4145,7 +4124,45 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:30.051359+00:00",
+      "discovered_at": "2026-12-22T13:47:37.388106+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Snoop Dogg seeks global hire for ice cream taster job - HR Magazine",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "HR Magazine",
+      "publisher_url": "https://www.hrmagazine.co.uk/",
+      "news_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkVsbnNsLXVjbkh4NVFTX19zQnBHNTlHYVNwOVZFTFNERzhDeWx2MHFEV2pjTlpTX0t4VWpYT0tDcUJIa00yYkdZNTVJRGpUWlpoZmdMX3NrWHpzMGkwaEJ2empzVUY1R1VtRHBPcUZDakJLR1VqREdWQ1IyZ3BzZDZxVGpCNGsyNGRndTVUY0VZZGhoQkF1WlRnTQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.hrmagazine.co.uk/",
+      "published": "2026-09-04T07:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "global"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:33.002677+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Scholarship Opportunities for Students, Graduates & Researchers - fundsforNGOs",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "fundsforNGOs",
+      "publisher_url": "https://www2.fundsforngos.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUVkN3UySkxSTXJicXEwMEVtVjBib21icndNZGlTVVJ2cWY2eEI2VGVITTA4QWVJa1pjUFIxdzkzejhFMjgyVWk2VmI4R2FmRnB3eHc2VEg0V1BPbWs3OTRVRDlFMng0dy1ab3cyVkxrYl9ZU1l4S29aNVBOZGZjVnVsLVYyOVlTN3ZiRVplNUs3U0xkdlBmbFRmZ3NhMTlL0gGmAUFVX3lxTE5zUVA2TS10MDhOREF4UUJNM0I0bmxYeG9Uc08zUjlIaTRDZUpVdzBWRzJGUnUxMHBvemhfS3hKUFhObHF2VHYxWUlfWjJ6ZkVPY3FwTHhTdWFIdldXZDFwbFhWcVlXYktxZGJJSWptb0NILVBGZzNSS2swazJkZnZHVDgzSDFLdlNiWHptZGJkTWU3ajJQT2ZrSGk0RjNZSWoxMGx1Y1E?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www2.fundsforngos.org/",
+      "published": "2026-09-03T05:19:03+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "students"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:45:29.953338+00:00",
       "status": "needs_verification"
     },
     {
@@ -4164,7 +4181,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:28.219378+00:00",
+      "discovered_at": "2026-12-22T13:47:36.170814+00:00",
       "status": "needs_verification"
     },
     {
@@ -4183,7 +4200,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:34.600515+00:00",
+      "discovered_at": "2026-12-22T13:46:45.242449+00:00",
       "status": "needs_verification"
     },
     {
@@ -4202,26 +4219,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:30.707927+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Capital Campus anchors IU students in the middle of international affairs in Washington, DC - News at IU",
-      "source": "Google News - Global Internships",
-      "publisher_name": "News at IU",
-      "publisher_url": "https://news.iu.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR0x4eDYzdzk2YUxfeWNxaUNGNGpScWJXWXdEVFVEM09PRTFzZnFGc0V3U1ZnSEhGQ2c3UUdmb3J5TDJNM2pPcmR5bm85cE05bGhMTng0UWIyQUd6ZkVjNHZLRFkzMW1RaW1sV05idHlwOU5Rb1FvYXRTTElPdUVkUVQ3SlV0bDlET2E5ZQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://news.iu.edu/",
-      "published": "2026-08-03T07:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:15.671432+00:00",
+      "discovered_at": "2026-12-22T13:47:38.635866+00:00",
       "status": "needs_verification"
     },
     {
@@ -4240,7 +4238,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:18.184428+00:00",
+      "discovered_at": "2026-12-22T13:47:25.285333+00:00",
       "status": "needs_verification"
     },
     {
@@ -4259,45 +4257,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:11.272545+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "How Overseas Remote Nurses Are Quietly Reshaping US Healthcare Jobs - Metaintro",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Metaintro",
-      "publisher_url": "https://www.metaintro.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeERlSjNtMzZ2TjRlVmZKTjhVNjF6SkQ1OWRVR085M3JkalpSbURoLXQ3MHNNTGdhZmJSbjNkRnJoTDdFZGR3ZVNuWk0yczZQLVlpVVdwaEJnSUliTW5jSVZ4TzlpNjZTZ0JjYmNVSlFmc2lwTTF0cWtsaXdhX01ubGEtN3pvLWRVc0FKNUVZUzFwdnlj?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.metaintro.com/",
-      "published": "2026-07-11T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:25.569542+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Only 28 students worldwide got in. Now this Northeast Ohio actor is racing to afford his dream - WKYC",
-      "source": "Google News - International Scholarships",
-      "publisher_name": "WKYC",
-      "publisher_url": "https://www.wkyc.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOcHo5MnlyektaaDQ3VkFjY3BkVE5GaUhEVFFiYWFqR01WeXFpdjJoWVpacWV1bmxqNzV0OWx2SV9IbHluM3gyOC1SZmoybGxtNFdTeFU1bVV5NmxtZUJVYXlmSk81cmZRaGtaSUJvV2xzTl9scjZaWmttbURQQUs5ZkNaM2V2dW9LSG95YWVWNTlaVjZDUlFxRjdndjJhT2ZEYi1hY2ZzRndWYXVPTVZiWEZnMHR3UmxyR3FBMkxaY3lWSEUtdWRCSFNBcURfUWp0Z2xXOTRBeXR2MTJfS1JpZVRXUWNwXzNxV3dKYW42TldfZkFCbVVKVks3MDVNcWI0TTVoQ1VXaFFfaXB3SHIxMmRzOU54TzFIeUFib2ZZSkZsRXJHaDBMUg?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.wkyc.com/",
-      "published": "2026-06-26T07:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "worldwide"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:39.562893+00:00",
+      "discovered_at": "2026-12-22T13:46:16.866831+00:00",
       "status": "needs_verification"
     },
     {
@@ -4316,7 +4276,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:21.743422+00:00",
+      "discovered_at": "2026-12-22T13:46:34.921859+00:00",
       "status": "needs_verification"
     },
     {
@@ -4335,7 +4295,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:34.150265+00:00",
+      "discovered_at": "2026-12-22T13:47:42.379123+00:00",
       "status": "needs_verification"
     },
     {
@@ -4354,26 +4314,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:15.244329+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "FSU students expand skills and worldviews through global experiential learning - Florida State University News",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Florida State University News",
-      "publisher_url": "https://news.fsu.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbTRVeUdUcmt1N3Z2VGI4bm81TnE5Y1UyemlRVVgxdGw5bWgtN3BfYVRWSFZYV1d2cjdOeWRta2tmX1Mtbk5ZeVZXendENnJibXN5WTVSUkN5MVVDTF96dmdRSTdjNzd5eEJjSFZKZUNkUjROajRuUUsySERCRU1MX0hUMXZWazY2eHRpaTdSUWk4M25mUGVTZzZrR2FOTnloNmdhVFNNNDhGaVN0d0g4Q0U5b3lqTzVmVnVqaUoxQ2FmTFJ2?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://news.fsu.edu/",
-      "published": "2026-04-22T07:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:10.119763+00:00",
+      "discovered_at": "2026-12-22T13:46:24.481497+00:00",
       "status": "needs_verification"
     },
     {
@@ -4392,7 +4333,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:35.056148+00:00",
+      "discovered_at": "2026-12-22T13:47:43.274002+00:00",
       "status": "needs_verification"
     },
     {
@@ -4411,7 +4352,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:34.883563+00:00",
+      "discovered_at": "2026-12-22T13:46:46.322929+00:00",
       "status": "needs_verification"
     },
     {
@@ -4430,7 +4371,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:40.594475+00:00",
+      "discovered_at": "2026-12-22T13:46:53.751042+00:00",
       "status": "needs_verification"
     },
     {
@@ -4449,7 +4390,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:10.317405+00:00",
+      "discovered_at": "2026-12-22T13:46:14.374848+00:00",
       "status": "needs_verification"
     },
     {
@@ -4468,7 +4409,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:59.684767+00:00",
+      "discovered_at": "2026-12-22T13:47:14.296694+00:00",
       "status": "needs_verification"
     },
     {
@@ -4487,7 +4428,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:33.405104+00:00",
+      "discovered_at": "2026-12-22T13:47:41.752528+00:00",
       "status": "needs_verification"
     },
     {
@@ -4506,7 +4447,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:09.523494+00:00",
+      "discovered_at": "2026-12-22T13:47:18.101150+00:00",
       "status": "needs_verification"
     },
     {
@@ -4525,7 +4466,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:19.793931+00:00",
+      "discovered_at": "2026-12-22T13:47:26.615734+00:00",
       "status": "needs_verification"
     },
     {
@@ -4544,7 +4485,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:30.789095+00:00",
+      "discovered_at": "2026-12-22T13:46:43.822698+00:00",
       "status": "needs_verification"
     },
     {
@@ -4563,7 +4504,26 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:22.128155+00:00",
+      "discovered_at": "2026-12-22T13:46:38.587110+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "New remote job and consultancy opportunities at ILGA World - ILGA World",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "ILGA World",
+      "publisher_url": "https://ilga.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jNFlkbmJvaFd0WFp6cWhlbnR5bFdRYlVoZGlpWjZuakNRSnFNcTVCUmxmcHYxYnJ5Y3J5V25IVVZtdHFQOF94eGZ2T0VNUjVOMVVzUUVYaFlCaWUxeTZCZmpnY20yVzlyVllEdEpvVnY?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://ilga.org/",
+      "published": "2026-01-19T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "remote job"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:39.061506+00:00",
       "status": "needs_verification"
     },
     {
@@ -4582,7 +4542,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:37.561847+00:00",
+      "discovered_at": "2026-12-22T13:46:50.341173+00:00",
       "status": "needs_verification"
     },
     {
@@ -4601,7 +4561,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:36.835660+00:00",
+      "discovered_at": "2026-12-22T13:45:34.033412+00:00",
       "status": "needs_verification"
     },
     {
@@ -4620,26 +4580,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:15.914074+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "16 Best Overseas Jobs for Americans and 10 Companies Hiring Now - Money Talks News",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Money Talks News",
-      "publisher_url": "https://www.moneytalksnews.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU3h2ODdITGVvUHE3ODJuREdJY09DaUs3Z09Yd0xvWDQ3a19Tb3JaRDEtR3BtejhkR1ZyakdtSlhkYkFQLVY0RWJyZXp4SnlrakdTR1N4RGxVTU51enZ0UkVhRzNCbTZRbUV3cFB1YXQ1YkJwR001ek1lMUs0WFptS0Zha2lJZGwzUm4wVkE1dmp5aXM?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.moneytalksnews.com/",
-      "published": "2025-10-28T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:28.710738+00:00",
+      "discovered_at": "2026-12-22T13:46:23.023427+00:00",
       "status": "needs_verification"
     },
     {
@@ -4658,26 +4599,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:48.098640+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Global Job Platforms Lock Out Kenyans From Remote Opportunities - The Kenya Times",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "The Kenya Times",
-      "publisher_url": "https://thekenyatimes.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbEMtSGEtSUVzTFBZbElYSERHbUJBWVRadkpqUi1maUNNb3ZqNEVvS3ZqN1N3cmpIcGpYNnNCa2k2SE9PMWUzbWxQdVJSU3plVEoyU19MR0dnMmJEUzlOZnBJbi05Q2xfS04wdlRRWFExTEV6QzVJWmo1a2tnTEdaaEwzVmFpaUlrYm5iMG92R29yWVlXNnBqWnEyeEo?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://thekenyatimes.com/",
-      "published": "2025-10-25T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:32.645480+00:00",
+      "discovered_at": "2026-12-22T13:47:09.771746+00:00",
       "status": "needs_verification"
     },
     {
@@ -4696,7 +4618,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:17.863685+00:00",
+      "discovered_at": "2026-12-22T13:46:25.055334+00:00",
       "status": "needs_verification"
     },
     {
@@ -4715,7 +4637,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:15.445795+00:00",
+      "discovered_at": "2026-12-22T13:46:22.580632+00:00",
       "status": "needs_verification"
     },
     {
@@ -4734,7 +4656,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:40.336983+00:00",
+      "discovered_at": "2026-12-22T13:46:53.602510+00:00",
       "status": "needs_verification"
     },
     {
@@ -4753,7 +4675,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:48.054599+00:00",
+      "discovered_at": "2026-12-22T13:47:57.839912+00:00",
       "status": "needs_verification"
     },
     {
@@ -4772,7 +4694,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:44.487509+00:00",
+      "discovered_at": "2026-12-22T13:47:53.987740+00:00",
       "status": "needs_verification"
     },
     {
@@ -4791,7 +4713,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:43.304810+00:00",
+      "discovered_at": "2026-12-22T13:47:52.754546+00:00",
       "status": "needs_verification"
     },
     {
@@ -4810,7 +4732,45 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:38.526652+00:00",
+      "discovered_at": "2026-12-22T13:46:51.218036+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Offshoring Jobs: Which Companies & IT Roles Lead - Revelio Labs",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Revelio Labs",
+      "publisher_url": "https://www.reveliolabs.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRWdFbWlab2ZGMnFtbXIzaHRPelkzRmRuMU5vLVBVMzl1b0tvRVVFNE9nT2gtOE1TTkluWkl5Y1hLNG5FWEJmTmxEVHZ3RWdDVXM5Vk53dkdiejVWN3Y0YTFtby1CUThkNjNZdnQ1Q2JLZnl0RE5vVjhxOURjYk9YNU9mblFpRGQ5d3JUZXVwRVBZTnJpLWVfNHpiRTBtazEzcEI4b3ZqenN6U0FB?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.reveliolabs.com/",
+      "published": "2025-02-18T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:39.213246+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "KU Introduces Free Online Tech Courses How To Apply - The Kenya Times",
+      "source": "Google News - Free Online Courses",
+      "publisher_name": "The Kenya Times",
+      "publisher_url": "https://thekenyatimes.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRGtWRC1IQW51TWZkbUN3Q2RmamdIaG9HMlNHYWYtdW9vd0Y0aS1FY2tNVlNIQ0FRVGFscTdtSDVCTUxyemR3YnBYcGtJOEhmWTluVjhOYmFaR29IOEJUYkJrbzkzMjY1cmdMTHB1Y0g3SHBkUzVQRUxmQ1pJWjVpOFhrVFp3ODU5ckVEOGtrWnlid2NvaGM4T0hzTDVZQ1piYjEzWWxnTV9yellBYXh1aTRrWW0?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://thekenyatimes.com/",
+      "published": "2025-01-20T08:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:16.387245+00:00",
       "status": "needs_verification"
     },
     {
@@ -4829,7 +4789,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:37.369653+00:00",
+      "discovered_at": "2026-12-22T13:45:34.336629+00:00",
       "status": "needs_verification"
     },
     {
@@ -4848,7 +4808,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:14.199536+00:00",
+      "discovered_at": "2026-12-22T13:47:22.067449+00:00",
       "status": "needs_verification"
     },
     {
@@ -4867,7 +4827,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:15.729864+00:00",
+      "discovered_at": "2026-12-22T13:47:23.113584+00:00",
       "status": "needs_verification"
     },
     {
@@ -4886,7 +4846,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:15.329657+00:00",
+      "discovered_at": "2026-12-22T13:47:22.514268+00:00",
       "status": "needs_verification"
     },
     {
@@ -4905,7 +4865,26 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:13.041011+00:00",
+      "discovered_at": "2026-12-22T13:47:20.861923+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Estimated 4,500 students in Singapore to receive free AI training by end-2025 - The Straits Times",
+      "source": "Google News - Online Training",
+      "publisher_name": "The Straits Times",
+      "publisher_url": "https://www.straitstimes.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU004bVRIY0hNQ3BjdDZCWmFaaFhKQlBfS1o0Ul84ZTBGblJReXBXaktNMWJsZkJYZVVLUjRjazQyaVFQVHpMVmkyQmRyNV9fVV95RjNrWHhMUXR5enk4YlMtMVZFeEE2WDN0RHRuR2lzcnIxX0todkg0YkZ5akc0MGJxUkI5UzY4NXdwMkRuTlAyUnMzZVB6SFJhVTMwdw?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.straitstimes.com/",
+      "published": "2024-08-23T07:00:00+00:00",
+      "matched_keywords": [
+        "training",
+        "students"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:27.777891+00:00",
       "status": "needs_verification"
     },
     {
@@ -4924,7 +4903,26 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:42.692543+00:00",
+      "discovered_at": "2026-12-22T13:45:39.175044+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "More and more jobs can be done from anywhere. What does that mean for workers? - World Economic Forum",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "World Economic Forum",
+      "publisher_url": "https://www.weforum.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQVoyUVFOSmhFck4xazNnTk9LS1pUZW9wOW5nUEY2WjVheFh1NnZ2cUpxeW9KczM5QnFBWnBRdzFZNVNacUJ5QmRzd1BvMVpGcnNfME44bEh6UzhUQ3ZXME5qbjV5eURsSEFjTUt2a01Uc20yVFdsNTRhT0Z6YmVtUW1kV1J2Zjdlbi1HQWRiVTM0bU15OXNheGZ4ZTdYUQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.weforum.org/",
+      "published": "2024-01-09T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:38.460186+00:00",
       "status": "needs_verification"
     },
     {
@@ -4943,7 +4941,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:15.551923+00:00",
+      "discovered_at": "2026-12-22T13:46:22.864210+00:00",
       "status": "needs_verification"
     },
     {
@@ -4962,7 +4960,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:17.197329+00:00",
+      "discovered_at": "2026-12-22T13:46:24.200553+00:00",
       "status": "needs_verification"
     },
     {
@@ -4981,7 +4979,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:39.416008+00:00",
+      "discovered_at": "2026-12-22T13:45:35.854060+00:00",
       "status": "needs_verification"
     },
     {
@@ -5000,7 +4998,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:46.168520+00:00",
+      "discovered_at": "2026-12-22T13:47:05.350165+00:00",
       "status": "needs_verification"
     },
     {
@@ -5019,7 +5017,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:12.916634+00:00",
+      "discovered_at": "2026-12-22T13:47:20.406062+00:00",
       "status": "needs_verification"
     },
     {
@@ -5038,7 +5036,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:20.424748+00:00",
+      "discovered_at": "2026-12-22T13:47:27.201038+00:00",
       "status": "needs_verification"
     },
     {
@@ -5057,7 +5055,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:50.224516+00:00",
+      "discovered_at": "2026-12-22T13:47:10.388310+00:00",
       "status": "needs_verification"
     },
     {
@@ -5076,7 +5074,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:20.024134+00:00",
+      "discovered_at": "2026-12-22T13:46:27.426898+00:00",
       "status": "needs_verification"
     },
     {
@@ -5095,7 +5093,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:44.027807+00:00",
+      "discovered_at": "2026-12-22T13:46:58.311685+00:00",
       "status": "needs_verification"
     },
     {
@@ -5114,7 +5112,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:19.910740+00:00",
+      "discovered_at": "2026-12-22T13:47:26.766751+00:00",
       "status": "needs_verification"
     },
     {
@@ -5133,7 +5131,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:20.065303+00:00",
+      "discovered_at": "2026-12-22T13:47:26.916464+00:00",
       "status": "needs_verification"
     },
     {
@@ -5152,7 +5150,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:55.335146+00:00",
+      "discovered_at": "2026-12-22T13:47:12.336333+00:00",
       "status": "needs_verification"
     },
     {
@@ -5170,8 +5168,8 @@
         "courses"
       ],
       "url_resolution": "fallback",
-      "url_resolution_error": "HTTP Error 429: Too Many Requests",
-      "discovered_at": "2026-12-21T14:45:08.036458+00:00",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:16.676653+00:00",
       "status": "needs_verification"
     },
     {
@@ -5190,7 +5188,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:45.935834+00:00",
+      "discovered_at": "2026-12-22T13:47:04.869728+00:00",
       "status": "needs_verification"
     },
     {
@@ -5209,7 +5207,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:03.784731+00:00",
+      "discovered_at": "2026-12-22T13:47:15.530618+00:00",
       "status": "needs_verification"
     },
     {
@@ -5228,7 +5226,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:43.881218+00:00",
+      "discovered_at": "2026-12-22T13:46:58.170532+00:00",
       "status": "needs_verification"
     },
     {
@@ -5247,7 +5245,61 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:56.136574+00:00",
+      "discovered_at": "2026-12-22T13:47:13.378742+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Call For Applications: University of Global Health Equity (UGHE) Mastercard - MSME Africa",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "MSME Africa",
+      "publisher_url": "https://msmeafricaonline.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQSUxpQkRsSEpKOE9kUDRodG9XV1FDOGJ4WFZuOWExeFdSTlo5eWcyYWVrZG0ybE5iT3BkUEQzVW5YSkloTEE5cnZxNndtTFJNbEY1bnNoalFXQUE5LXJjbkNjcXBsTTJOUGdTWEdOUmhwdlZSU2xFNzVKQmlmWllScERobkRUMUFocS1UM29mT3IzSVlkdjFORTlwZ3J1bzlLbkw4eTdaUWFQSjREeVdvSnNkS01HWXk1bHZRXzRlR1RPX214MmttR3YtMEdWb1l4eWpLRzJ6WHl6ZGh2N2tmRjE0VG5WaGhGM19aQlc5THM3OFdkUjFZNXZ1cXV0OTRwNXc2QWdGbDBsX1ctMVB6UjRUTQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://msmeafricaonline.com/",
+      "published": "2026-12-22T06:43:51+00:00",
+      "matched_keywords": [
+        "global"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:45:17.396712+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Study Abroad 2027: 7 countries changing Student Visa And Work rules - The Economic Times",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "The Economic Times",
+      "publisher_url": "https://m.economictimes.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNRTV1TlJGLVdPSGpDbXZraXFBR3BjMWR6UzE2SVd2WE03dk1QWW1STUt0THZJc1I1aHMzdms0bFV3ZFk0WXl0SkprYndndnFBc2dGbGdaSzh3MXJGeGM0TnBIQ1dIZldFT1ptZmZwSlEwLTZucnJ5djR5ejRsZl9MUXdCMlF4R1NtbkpONUJGRUU3ZlhhTnF2dS1sVHd6QTlHSldURGl1UjZYUU41OEJEZnBUUVBsSmVwX1NKb0lIaFhoVzdGSENlZV9NekFYRGJRNFhBekFSSkozQ3pEUm1iTEpDZGR1ZHUyR1R6UTdYOXk4RjY0SXlpVElYVGlOblE3N3JDM0h2UktVLWF5THlMbm5BYmJNNnFSc1oyOGk3b183ZzFjM0htNEE0TUNpOWdsN3Utbw?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://m.economictimes.com/",
+      "published": "2026-12-21T16:07:30+00:00",
+      "matched_keywords": [
+        "study abroad"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:30.438161+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "FSU ranks No. 1 among public universities for long-term study abroad - Florida State University News",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "Florida State University News",
+      "publisher_url": "https://news.fsu.edu/",
+      "news_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdW5DUG01Z1o3Wjd2eWRQeTBOSWdlNERER1pfeXdJb2wyWktaLUYwWW00VzFfU29aMVRVckprZWJzd1FFTHAzWEVTU2lKTEtGSVFFVTAyNTE2dmJ5V0sySm1DUTlsaWVYNHVaS0NBVkkyZGVPenJ0QzRNa3FJU1RCbkwxcmJxUUdDVnJMVUJaLXhMZmhCbEROY1dvejZsQ3dvLTUxMkdUbHU3dzlaa3Y4NUlESVFXQQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://news.fsu.edu/",
+      "published": "2026-12-17T16:06:52+00:00",
+      "matched_keywords": [
+        "study abroad"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:29.557444+00:00",
       "status": "needs_verification"
     },
     {
@@ -5265,7 +5317,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:20.930706+00:00",
+      "discovered_at": "2026-12-22T13:45:17.097012+00:00",
       "status": "needs_verification"
     },
     {
@@ -5283,7 +5335,25 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:23.320128+00:00",
+      "discovered_at": "2026-12-22T13:47:29.996658+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "IU Bloomington ranks fourth nationally for study abroad in latest Open Doors Report - News at IU",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "News at IU",
+      "publisher_url": "https://news.iu.edu/",
+      "news_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONTBWdEI1T1BEX3Y4RDhOOFd2dnEybjE0X0JpYzIyT0ZBQkFaNy1GenNIOXR1cV9DZmpUVEpqSjFEaXk3U1pVSkdINzNNZ1NEcDdibWxHanpSbkNLS2tNbW9fTWpDWE9GbG9PU01LX2htN0JiVDBEU2xOeGpfbFZ3cnU5UEZVU1pEVTh5eg?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://news.iu.edu/",
+      "published": "2026-11-24T08:00:00+00:00",
+      "matched_keywords": [
+        "study abroad"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:47:30.131251+00:00",
       "status": "needs_verification"
     },
     {
@@ -5301,7 +5371,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:24.265891+00:00",
+      "discovered_at": "2026-12-22T13:47:31.618181+00:00",
       "status": "needs_verification"
     },
     {
@@ -5319,7 +5389,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:12.615597+00:00",
+      "discovered_at": "2026-12-22T13:47:20.118159+00:00",
       "status": "needs_verification"
     },
     {
@@ -5337,7 +5407,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:28.954412+00:00",
+      "discovered_at": "2026-12-22T13:47:35.735479+00:00",
       "status": "needs_verification"
     },
     {
@@ -5355,7 +5425,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:26.901691+00:00",
+      "discovered_at": "2026-12-22T13:47:34.244103+00:00",
       "status": "needs_verification"
     },
     {
@@ -5373,7 +5443,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:24.615183+00:00",
+      "discovered_at": "2026-12-22T13:47:31.766041+00:00",
       "status": "needs_verification"
     },
     {
@@ -5391,7 +5461,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:24.774199+00:00",
+      "discovered_at": "2026-12-22T13:47:32.361886+00:00",
       "status": "needs_verification"
     },
     {
@@ -5409,7 +5479,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:24.121900+00:00",
+      "discovered_at": "2026-12-22T13:47:30.879528+00:00",
       "status": "needs_verification"
     },
     {
@@ -5427,7 +5497,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:25.453503+00:00",
+      "discovered_at": "2026-12-22T13:47:33.095868+00:00",
       "status": "needs_verification"
     },
     {
@@ -5445,25 +5515,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:28.680353+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Study Abroad | School of Business & Public Administration - University of the District of Columbia",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "University of the District of Columbia",
-      "publisher_url": "https://www.udc.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OTFFuMkhmRXB3YkxhNTFrOVVrRGpCZHJvWGJWVFp1TnNhS2tzb2x1eERNTTY0akJLZU1LOGo3NVBuN1FEVDdLZ2psTzg1MHJYU1JZTnFB?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.udc.edu/",
-      "published": "2026-10-15T04:10:16+00:00",
-      "matched_keywords": [
-        "study abroad"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:28.433922+00:00",
+      "discovered_at": "2026-12-22T13:47:35.575555+00:00",
       "status": "needs_verification"
     },
     {
@@ -5481,7 +5533,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:45.846679+00:00",
+      "discovered_at": "2026-12-22T13:45:39.917447+00:00",
       "status": "needs_verification"
     },
     {
@@ -5499,25 +5551,25 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:10.771173+00:00",
+      "discovered_at": "2026-12-22T13:46:14.682048+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Call Center Employment Is Shrinking for the First Time - Revelio Labs",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "Revelio Labs",
-      "publisher_url": "https://www.reveliolabs.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaXVuN2hSWXV2VUYyY0dPSnJEOGxyN0FNSVhkZURfR3N0eW51ckhKei00ZG4weTY4TzFsanBWN0xOVjZRbDJvWHVqdVFITHEyUU5GSjhWcE1SSzV2TFhXM2ZsOHdNLWJjbHRBbklJZUFqNThYd091SnR5QXgtcEVTREZzMVNLVUUyRDhJZHBLNzZuTTRWQW5Qd1VnbmMtNllaM045RnhaUGNEaDY1RHA3LWl3?oc=5",
+      "title": "Can an employee be dismissed for unauthorised remote working abroad? - RSM UK",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "RSM UK",
+      "publisher_url": "https://www.rsmuk.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUzJ6akFCYjM2dHZ6ZHgwWnhmbXhVck9sMkZ2c2JMV2M5ZnZhU29qaDgxVS1KSWllUGROakFrMWNySkg4UEplNy1FY0I0UklkcU5qZUh4ZVZ2Mm4yUEpHTmtNblhNcWpQbVFVQmV4RU5MMzhETHZuUHZuZTdpWWxQNlVITVlCTHYwbEt2Tm42YjhFV0tSZ2lzVnByRXNWc1U1Rk9UYmdSMEdrX3N4RGlFYnR6Uk1FMUlvbjFBZFEzY2ItalRPLW5haFNFYXp5QQ?oc=5",
       "resolved_url": "",
       "article_url": "",
-      "source_url": "https://www.reveliolabs.com/",
-      "published": "2026-10-06T07:00:00+00:00",
+      "source_url": "https://www.rsmuk.com/",
+      "published": "2026-09-23T07:00:00+00:00",
       "matched_keywords": [
-        "employment"
+        "remote work"
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:34.085199+00:00",
+      "discovered_at": "2026-12-22T13:46:29.665670+00:00",
       "status": "needs_verification"
     },
     {
@@ -5535,7 +5587,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:29.246964+00:00",
+      "discovered_at": "2026-12-22T13:47:36.321914+00:00",
       "status": "needs_verification"
     },
     {
@@ -5553,7 +5605,25 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:27.604501+00:00",
+      "discovered_at": "2026-12-22T13:47:34.846426+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Uber announces 3,000 job cuts as part of major restructure - BBC",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "BBC",
+      "publisher_url": "https://www.bbc.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kblpWYjNKdGFDQjZSSzlfZVJBQjVrM1BSaUlocDVQMG1aZkROSkxlZnlfM1c5czdNaFBCTVdBdFFMZkdXNXB1dW5VN0dwbGRiWFZJelBZRXFvUQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.bbc.com/",
+      "published": "2026-09-02T07:00:00+00:00",
+      "matched_keywords": [
+        "job"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:32.295983+00:00",
       "status": "needs_verification"
     },
     {
@@ -5571,7 +5641,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:30.583301+00:00",
+      "discovered_at": "2026-12-22T13:47:38.163110+00:00",
       "status": "needs_verification"
     },
     {
@@ -5589,7 +5659,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:35.942415+00:00",
+      "discovered_at": "2026-12-22T13:45:33.182686+00:00",
       "status": "needs_verification"
     },
     {
@@ -5607,7 +5677,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:34.479582+00:00",
+      "discovered_at": "2026-12-22T13:46:44.936656+00:00",
       "status": "needs_verification"
     },
     {
@@ -5625,7 +5695,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:31.382525+00:00",
+      "discovered_at": "2026-12-22T13:47:39.651607+00:00",
       "status": "needs_verification"
     },
     {
@@ -5643,25 +5713,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:31.022128+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "UN labour organisation sets first global standards for gig workers - Reuters",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "Reuters",
-      "publisher_url": "https://www.reuters.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZHA4NWQtbTU1Y0NJQ3c4SEhzNFJ4UHFLVlNWYnlMajR5MXliNlhGRXFIZXYwR1BCUTU2X0xudTRROUtfNUNVMGVhdmszYS1CTUNucEJwR0VIU28wSlEtSjJLVy1QaU5Oc3p1UjdjOGlaU1B2TEZJMEZtc0FmYi1aV1RnS2o1eE1DU1h5c2ZLdTJRYUNBdXBkOHI0amVzQVNSYzBJeFdPd21kSy1rVTBPWGFPcTJLUWFzVklGSzZOMHB4TWtwa0tvVUpKYVY5RFRTWVE?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.reuters.com/",
-      "published": "2026-06-12T07:00:00+00:00",
-      "matched_keywords": [
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:41.794194+00:00",
+      "discovered_at": "2026-12-22T13:47:39.056541+00:00",
       "status": "needs_verification"
     },
     {
@@ -5679,7 +5731,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:21.980301+00:00",
+      "discovered_at": "2026-12-22T13:46:37.897221+00:00",
       "status": "needs_verification"
     },
     {
@@ -5697,7 +5749,25 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:33.811448+00:00",
+      "discovered_at": "2026-12-22T13:47:42.202938+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "FAQ: Remote Work in 2026 — All Answers Inside - Vocal",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Vocal",
+      "publisher_url": "https://vocal.media/",
+      "news_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tRUVUeGJVWHViblc0bzhhTXVHdGV6ekEwZ0V1UXdmMXQ5YklXZTFaYURKV3dKTk9JdHR5SGhjYm1Sb2QwUGFzc3Z3RTg0RGQ3WURFc2lnQ0xFSVluRmZLM0JEYmdnV2hBbnVLVV9PV25VYlduVkh6N2o5WQ?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://vocal.media/",
+      "published": "2026-05-28T12:52:25+00:00",
+      "matched_keywords": [
+        "remote work"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:38.030966+00:00",
       "status": "needs_verification"
     },
     {
@@ -5715,7 +5785,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:36.291465+00:00",
+      "discovered_at": "2026-12-22T13:45:36.311426+00:00",
       "status": "needs_verification"
     },
     {
@@ -5733,7 +5803,25 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:33.682467+00:00",
+      "discovered_at": "2026-12-22T13:47:42.062355+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Best Platforms for Hiring International and Remote Tech Talent - Built In",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Built In",
+      "publisher_url": "https://builtin.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNnhzd3V0anU0UjhUODJJRWU0ZXhXdjRPamNwQVJtY0JldVZZTTlPdEpmTjlkcWstZUZGYW04eDFaVG5wVzBINEo1YWtWbTNrWUFYODJkUEVVNnBBWnVrM2pVOVJEejdGMW9QQ21mZGQ5NGJlQ2xLb3ByRFlocnB4TjEzMA?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://builtin.com/",
+      "published": "2026-03-19T21:38:04+00:00",
+      "matched_keywords": [
+        "international"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:38.308648+00:00",
       "status": "needs_verification"
     },
     {
@@ -5751,7 +5839,25 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:36.617723+00:00",
+      "discovered_at": "2026-12-22T13:45:33.868158+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "61% Indian professionals keen on global remote roles than relocating overseas: Indeed report - The Indian Express",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "The Indian Express",
+      "publisher_url": "https://indianexpress.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOU3BmY3BMWEE0bTZKNXpxUkdvWkdKNWhQQzZ0STFMWFF5Y2VaOHlDOG1PdWtyUWdjZzFqUktFYkhVNTFHTnZFcXlURjRsLUlrUU0tMU9yZkozd3hxMERiM3I5NlVXNS1RT21aOFFYdFNTSTY0VzdzR0FvdnJyblN6QjEwLVhpT0dQYmdLVW85aXNRU2hmRG4tMHNfa1pZdjdTU0JsSjg2N0l1c0JJelVVRFVSZW00TnFtU1lfNTVZNHNCR2g3YkQzaDBQWk9DSVhhMVFBd0hiQnBPZmt4Y0HSAeQBQVVfeXFMUENWeXJfZHBfQmlrOE5uMWtUYWNKRGdBS1R4U0Z5cDJJYUJXQm84aHI2QlZPWnNjSzFuMnpzbzJoV3JRekwwUGlQdDE0ZWxxa1V1TlBvZEc0X0R6WmtIN2NXQ0cydXYtclhTN1RLc1hmSk01U2w0d2dCSnVxRzhTdl9VN0RqVVp0eUZackp4dU9kM09QRDU4TkxrXzNHb2pvRGlpcEVoX3FfSk9CLXJZUVoxeVlLSVVFbmhHa1JHVmk2VEJiU19yNDFEbEhTdWJJTEU5eHZRbmNIcW1GVVhaeDhuUUR1?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://indianexpress.com/",
+      "published": "2026-02-06T08:00:00+00:00",
+      "matched_keywords": [
+        "global"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:42.554610+00:00",
       "status": "needs_verification"
     },
     {
@@ -5769,25 +5875,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:18.583378+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Unmasking the AI-powered, remote IT worker scams threatening businesses worldwide - World Economic Forum",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "World Economic Forum",
-      "publisher_url": "https://www.weforum.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmxhM05zVTRMNV91bmktR3lqenFuNWRfaWhfUFplTkh3Z3ZBMXlNQUp6N3lRR3ZCQ3NxbUJpSExzZVNlOU1pajlpSEZhb1VhZ3JuS041Yy12TEtoN0JncUI2N3VaU2JuV1lneTJXcmdCSTRfX09oOE9VQ3lYb1dsc1Qtc0FiS2N3S29jZGQzUWpYLUNMTkdwUGozN1RFZ1NzVVQ3VjdtNXJoWXV2dzVrbGpMYzZObFVhbS14RkJkbw?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.weforum.org/",
-      "published": "2025-12-15T08:00:00+00:00",
-      "matched_keywords": [
-        "worldwide"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:28.427761+00:00",
+      "discovered_at": "2026-12-22T13:46:25.929259+00:00",
       "status": "needs_verification"
     },
     {
@@ -5805,13 +5893,13 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:36.973827+00:00",
+      "discovered_at": "2026-12-22T13:46:47.497798+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Survey Finds Teens Worldwide Are Lost in the Transition After High School - The 74 Million",
+      "title": "Survey Finds Teens Worldwide Are Lost in the Transition After High School - The74million",
       "source": "Google News - Global Jobs",
-      "publisher_name": "The 74 Million",
+      "publisher_name": "The74million",
       "publisher_url": "https://www.the74million.org/",
       "news_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQUhlVjFWQ3p5Z3hCMVhUelJhaTNmUTBjSXJJbkVMeXJNS0JDTTFieG56QW9XT2JaZHZVMjN4dnRDbGZzNFFVb3h6OVc5LW5VSVo1YTZPZ2s0MGRoY3RqUnBTcmhwUFZSVUFudTdxa3ZoM1VvTjlxbkFvWnpKNndSUjZKbXNieEVuUGtocENqSmJFTVZRZC1GRDJKUUxhRzBTZUs0bDQ4QkNzUHNsT0NTMg?oc=5",
       "resolved_url": "",
@@ -5823,25 +5911,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:38.668181+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "The Global Skills Mismatch: Creating a Future-Ready Workforce - SHRM",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "SHRM",
-      "publisher_url": "https://www.shrm.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNb0swV2tUclJCbTVGd3cySGcyUnIwU0Y3a1BPY2g0SXdEbGlsTloxUzRUYkRnZmZwMmRJR1dYY3ZqNk56eGRpTjdOMnpfblc5STA1ZEcxaS1LVGxuZXFHYkVVS2dRNHRHcmJMQ3NkU3RBOTZnbnd2ZExfbTUzY0FPZ0dPdXZvVnhRX2RSbjNrTEpISU02dllQT2JJU2tPRTh3ampFYUVQbVBFNUsyTWV2a1E2dzI?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.shrm.org/",
-      "published": "2025-06-06T07:00:00+00:00",
-      "matched_keywords": [
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:40.897243+00:00",
+      "discovered_at": "2026-12-22T13:46:50.911593+00:00",
       "status": "needs_verification"
     },
     {
@@ -5859,7 +5929,43 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:43.026188+00:00",
+      "discovered_at": "2026-12-22T13:47:52.170074+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Fake job seekers are flooding U.S. companies that are hiring for remote positions, tech CEOs say - NBC News",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "NBC News",
+      "publisher_url": "https://www.nbcnews.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcUJGcnV6WkhJNks5TVZCTWtxUE1JRnFHMUdVQnQxZm9iZ3Uwd2FPN1kyeGFRQjVhRVFBYW0zai1JNkprVFpTbWhCTTFyMms3Mk1NdkFTTjZUUTVoVS1qUWdJVHZkWmlYaXR5allNTlNXQTAxVHBXdnFYeG40TU1XR3VoQVpkbUhvTzNIX2Ztb1BJZG5md1Z4Qk5OX3RLME5HV05DY0NKUVZqZWQ0NHE5WVlQaURjZEhvdWZr?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.nbcnews.com/",
+      "published": "2025-04-08T07:00:00+00:00",
+      "matched_keywords": [
+        "job"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:40.671692+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "27 popular remote work websites for your hiring needs - www.hcamag.com",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "www.hcamag.com",
+      "publisher_url": "https://www.hcamag.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNThUYWpyOU91ZlNuTUhiNG1DQUh4TnVJQ0ZyX2JyN19ZQnBsdmZ3MDg2TVRUSjU0V3lrSDdFODlNLTVKLW9XWkt1NTJyMHRvNWRQUFp4YXAxS1VRV3pLcmtPUFVEQWx1QUdzcWswbjMwNlBUZzEwWkRkaTZNOHUzMU85QUZEaTEtSVRHekxPVjl4U1B4UE9pOHBVMkNHUTdZcnVaQWVPd0JMN1F2M1Bxa083bw?oc=5",
+      "resolved_url": "",
+      "article_url": "",
+      "source_url": "https://www.hcamag.com/",
+      "published": "2025-04-02T07:00:00+00:00",
+      "matched_keywords": [
+        "remote work"
+      ],
+      "url_resolution": "fallback",
+      "url_resolution_error": "Could not resolve Google News URL",
+      "discovered_at": "2026-12-22T13:46:41.681305+00:00",
       "status": "needs_verification"
     },
     {
@@ -5877,7 +5983,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:17.719213+00:00",
+      "discovered_at": "2026-12-22T13:46:24.907254+00:00",
       "status": "needs_verification"
     },
     {
@@ -5895,7 +6001,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:19.459708+00:00",
+      "discovered_at": "2026-12-22T13:46:26.710329+00:00",
       "status": "needs_verification"
     },
     {
@@ -5913,7 +6019,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:43:36.108441+00:00",
+      "discovered_at": "2026-12-22T13:45:33.634538+00:00",
       "status": "needs_verification"
     },
     {
@@ -5931,7 +6037,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:41.167745+00:00",
+      "discovered_at": "2026-12-22T13:46:54.050356+00:00",
       "status": "needs_verification"
     },
     {
@@ -5949,7 +6055,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:17.305863+00:00",
+      "discovered_at": "2026-12-22T13:46:24.338766+00:00",
       "status": "needs_verification"
     },
     {
@@ -5967,7 +6073,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:38.155529+00:00",
+      "discovered_at": "2026-12-22T13:46:51.061098+00:00",
       "status": "needs_verification"
     },
     {
@@ -5985,7 +6091,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:42.904843+00:00",
+      "discovered_at": "2026-12-22T13:47:51.874387+00:00",
       "status": "needs_verification"
     },
     {
@@ -6003,7 +6109,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:15.854002+00:00",
+      "discovered_at": "2026-12-22T13:47:23.318715+00:00",
       "status": "needs_verification"
     },
     {
@@ -6021,97 +6127,7 @@
       ],
       "url_resolution": "fallback",
       "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:28.118851+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "The Semiconductor Industry Needs International Grads - FWD.us",
-      "source": "Google News - International Student Opportunities",
-      "publisher_name": "FWD.us",
-      "publisher_url": "https://www.fwd.us/",
-      "news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WS2plOTRLQmd6LWNxX3VHVkNxQmVXWmFfTERiT3ROSUpNQ2FiTjJpUEZCSWJycGFPdGlESFRIb2wzOWtfQV9kQ2hqT0RNOUdC?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.fwd.us/",
-      "published": "2023-10-11T07:00:00+00:00",
-      "matched_keywords": [
-        "international"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:43.155045+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Overseas remote working briefing note - NHS Employers",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "NHS Employers",
-      "publisher_url": "https://www.nhsemployers.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYk1QdEhiQk9EZ0VMb3ZnUkMxVjVLRTlXNENrV284T3RsbnplQ3F3c0hOVWJ1SGRoZjVtX0xoNllQTjNMZGtkX1I1bXV0QklEQUxwblpFeGlBMjQwQU5jM2V3TzByd2Z3X2F3TV8xLVJWUTFjNFVXS2lmdW90MllMQzVrVUJPUQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.nhsemployers.org/",
-      "published": "2022-09-27T07:00:00+00:00",
-      "matched_keywords": [
-        "remote work"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:32.784278+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Free biotech and pharma training - American Society for Biochemistry and Molecular Biology",
-      "source": "Google News - Online Training",
-      "publisher_name": "American Society for Biochemistry and Molecular Biology",
-      "publisher_url": "https://www.asbmb.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ2pIMmNqaW1YbV85WEplMXVoQXpINVFGM2xzejQ1d05uNFRjdkFvUnRmTTZncHpYNVU4ZndhY2p2OFlrVVdOVG9CVk55a3lPeXV3WW9aYlRMMGYxY3BmeUx2UEZuNzI5dnBULU9FMlB4TXlpS2dQdjdIWFpPNGl0TDBETQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.asbmb.org/",
-      "published": "2021-03-26T07:00:00+00:00",
-      "matched_keywords": [
-        "training"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:45:15.026677+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Employment law: can our employees work remotely overseas? - HRZone",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "HRZone",
-      "publisher_url": "https://hrzone.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaUVEQl81VUhUdFdVcUFRdzN6Y3hwM2NKR2N1cGtTVU5OU1BnaEgtY3JobmY4U3RoZHZMMFN0TGRHVWlpM2V6LTV1MXhSZzltM2NvZXBzeWtQbWJCQS13ck1VTmlRVmFSSDJ2LUJTc1I3OGllampXdXNRQ0VhN3FMUQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://hrzone.com/",
-      "published": "2020-11-19T08:00:00+00:00",
-      "matched_keywords": [
-        "employment"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:32.914189+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "The power of parity: How advancing women’s equality can add $12 trillion to global growth - McKinsey & Company",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "McKinsey & Company",
-      "publisher_url": "https://www.mckinsey.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV2RhMVZaVGtfZ1JrQ09RalA2R05ueEpxZHBoUGVQYjVwN0R6VGMwSFRFNnJBMVI2b2JRU1NFM2tVWFRQTlhKLWFGSTBtZHd2Z0dXbGNIaWE1VTZoRWg1QWxXYmQ2aUlHWkdUREstT0NqdmV3Um1jdllhMGx0aUFOMXF3R0tXNndpbXJGNFZLTWJKdkZjMVNIc3AwNVRlZ3h6bEp1UDlEWHVyaks1bVY3VFNSb0htY2pZYmFoeWhWeHJ3OTB3XzJaMjA0SQ?oc=5",
-      "resolved_url": "",
-      "article_url": "",
-      "source_url": "https://www.mckinsey.com/",
-      "published": "2015-09-01T07:00:00+00:00",
-      "matched_keywords": [
-        "global"
-      ],
-      "url_resolution": "fallback",
-      "url_resolution_error": "Could not resolve Google News URL",
-      "discovered_at": "2026-12-21T14:44:43.740878+00:00",
+      "discovered_at": "2026-12-22T13:46:40.969514+00:00",
       "status": "needs_verification"
     }
   ]
