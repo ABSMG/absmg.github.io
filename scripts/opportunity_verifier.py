@@ -8,6 +8,21 @@ from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
 from urllib.error import HTTPError, URLError
 from datetime import datetime, timezone
 
+# Google News article URL resolver
+try:
+    from opportunity_discovery import (
+        resolve_article_url,
+        is_google_news_url,
+    )
+    GOOGLE_NEWS_RESOLVER_AVAILABLE = True
+    GOOGLE_NEWS_RESOLVER_IMPORT_ERROR = ""
+except Exception as resolver_import_error:
+    resolve_article_url = None
+    is_google_news_url = None
+    GOOGLE_NEWS_RESOLVER_AVAILABLE = False
+    GOOGLE_NEWS_RESOLVER_IMPORT_ERROR = str(resolver_import_error)
+
+
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -2417,11 +2432,12 @@ def choose_candidate_source_url(
     item,
 ):
     """
-    Select the best URL from the discovered item.
+    Select a specific publisher article URL.
 
-    Discovery can contain multiple URL fields. We prefer the
-    most specific-looking source URL rather than blindly using
-    a publisher homepage.
+    Google News RSS URLs are not treated as publisher article
+    pages. Unresolved Google News links are skipped safely.
+    Publisher homepages are only fallback discovery sources,
+    never proof of an individual opportunity.
     """
 
     candidates = []
@@ -2435,83 +2451,59 @@ def choose_candidate_source_url(
     ]
 
     for field in field_names:
+        value = clean_text(item.get(field, ""))
 
-        value = clean_text(
-            item.get(
-                field,
-                "",
-            )
-        )
-
-        if not value:
-
+        if not value or not is_valid_url(value):
             continue
 
-        if not is_valid_url(
-            value
+        normalized = normalize_url(value).lower()
+
+        # Never fetch Google News as if it were the article.
+        if "news.google.com" in (
+            urlparse(normalized).hostname or ""
         ):
-
             continue
-
-        normalized = normalize_url(
-            value
-        ).lower()
 
         if any(
-            candidate["normalized"]
-            == normalized
+            candidate["normalized"] == normalized
             for candidate in candidates
         ):
-
             continue
 
-        candidates.append(
-            {
-                "field": field,
-                "url": value,
-                "normalized": normalized,
-                "homepage": is_homepage_url(
-                    value
-                ),
-            }
-        )
+        candidates.append({
+            "field": field,
+            "url": value,
+            "normalized": normalized,
+            "homepage": is_homepage_url(value),
+        })
 
     if not candidates:
-
         return ""
 
-    # Prefer non-homepage URLs.
     non_homepage = [
-        candidate
-        for candidate in candidates
+        candidate for candidate in candidates
         if not candidate["homepage"]
     ]
 
+    priority = {
+        "source_url": 5,
+        "url": 4,
+        "link": 4,
+        "news_url": 3,
+        "publisher_url": 1,
+    }
+
     if non_homepage:
-
-        # source_url / url / link / news_url preferred.
-        priority = {
-            "source_url": 5,
-            "url": 4,
-            "link": 4,
-            "news_url": 3,
-            "publisher_url": 1,
-        }
-
         non_homepage.sort(
             key=lambda candidate: priority.get(
-                candidate["field"],
-                0,
+                candidate["field"], 0
             ),
             reverse=True,
         )
-
-    
         return non_homepage[0]["url"]
 
-    # If everything is homepage-like, use the first URL.
+    # Homepage fallback is retained for link discovery only.
     return candidates[0]["url"]
-
 
 def find_more_specific_link(
     page,
@@ -4200,7 +4192,81 @@ def determine_verification(item):
             original_discovered_url = value
             break
 
+    original_news_url = clean_text(item.get("news_url", ""))
+
+    google_news_required = bool(
+        original_news_url
+        and (
+            is_google_news_url(original_news_url)
+            if callable(is_google_news_url)
+            else (
+                (urlparse(original_news_url).hostname or "").lower()
+                .endswith("news.google.com")
+            )
+        )
+    )
+
+    google_news_resolution_status = "not_required"
+    google_news_resolution_error = ""
+
+    # Resolve Google News RSS URLs to the actual publisher article.
+    if google_news_required:
+        google_news_resolution_status = "unresolved"
+
+        if callable(resolve_article_url):
+            try:
+                resolved_url, resolution_error = resolve_article_url(
+                    original_news_url
+                )
+
+                resolved_url = clean_text(resolved_url)
+                google_news_resolution_error = clean_text(
+                    resolution_error
+                )
+
+                if (
+                    resolved_url
+                    and is_valid_url(resolved_url)
+                    and not (
+                        is_google_news_url(resolved_url)
+                        if callable(is_google_news_url)
+                        else (
+                            (urlparse(resolved_url).hostname or "").lower()
+                            .endswith("news.google.com")
+                        )
+                    )
+                    and not is_homepage_url(resolved_url)
+                ):
+                    item = dict(item)
+                    item["source_url"] = resolved_url
+                    item["source_url_resolved"] = True
+                    item["source_url_resolution_method"] = (
+                        "google_news_redirect_or_rpc"
+                    )
+                    item["url_resolution"] = "resolved"
+                    google_news_resolution_status = "resolved"
+
+                elif not google_news_resolution_error:
+                    google_news_resolution_error = (
+                        "Resolver did not return a specific publisher article."
+                    )
+
+            except Exception as error:
+                google_news_resolution_error = str(error)
+
+        else:
+            google_news_resolution_error = (
+                GOOGLE_NEWS_RESOLVER_IMPORT_ERROR
+                or "Google News resolver is unavailable."
+            )
+
+    unresolved_google_news = bool(
+        google_news_required
+        and google_news_resolution_status != "resolved"
+    )
+
     selected_url = choose_candidate_source_url(item)
+
 
     title = clean_text(item.get("title", ""))
     description = clean_text(item.get("description", ""))
@@ -4221,6 +4287,9 @@ def determine_verification(item):
         "needs_human_review": False,
         "verification_reason": "",
         "checked_url": selected_url,
+        "google_news_resolution_required": unresolved_google_news,
+        "google_news_resolution_status": google_news_resolution_status,
+        "google_news_resolution_error": google_news_resolution_error,
         "original_discovered_url": original_discovered_url,
         "final_url": "",
         "official_url": "",
@@ -4252,8 +4321,12 @@ def determine_verification(item):
         "page_h1": "",
         "page_word_count": 0,
         "page_type": "",
-        "source_url_resolved": False,
-        "source_url_resolution_method": "",
+        "source_url_resolved": bool(
+            item.get("source_url_resolved", False)
+        ),
+        "source_url_resolution_method": clean_text(
+            item.get("source_url_resolution_method", "")
+        ),
         "application_candidates": [],
         "publisher_name": publisher_name,
         "direct_evidence_categories": [],
