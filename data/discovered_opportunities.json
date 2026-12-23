@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T21:10:35.244603+00:00",
+  "generated_at": "2026-12-23T13:29:26.414101+00:00",
   "total": 300,
   "discovery_limit": 300,
-  "total_before_limit": 749,
+  "total_before_limit": 765,
   "feed_count": 10,
   "geographic_scope": "global",
   "regional_restriction": null,
@@ -10,10 +10,41 @@
     "resolved_articles": 300,
     "fallback_google_news": 0,
     "publisher_homepage_sources": 0,
-    "resolution_successes": 784,
-    "resolution_failures": 13
+    "resolution_successes": 800,
+    "resolution_failures": 24
   },
   "items": [
+    {
+      "title": "University of Cambridge Harding Distinguished Postgraduate Scholarships 2027–2028 – Fully Funded Scholarships for International Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NeXdfckJOR2U3YzFiSUxQeWNRdkhScGJjZmQ1LXFtcWZCN2FrS01zWkNDTkx1LVFzRGhFR1F4WnA3ajB3aHJxaU1ENmoyd1VESEtjYTFWa0JmdUdRRDMwR3hKejkydFJWSU1uRnIwWQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/21/harding-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/21/harding-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/21/harding-2",
+      "published": "2026-12-21T07:40:36+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "funded scholarship",
+        "funded scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global",
+        "graduate scholarship",
+        "graduate scholarships",
+        "postgraduate scholarship",
+        "postgraduate scholarships"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:26:45.285555+00:00",
+      "status": "needs_verification"
+    },
     {
       "title": "Opportunities for Africans: Global Jobs, Fully Funded Scholarships, Fellowships, Internships and Grants - The Voice of Africa",
       "source": "Google News - Global Scholarships",
@@ -42,7 +73,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:42.955219+00:00",
+      "discovered_at": "2026-12-23T13:26:44.923053+00:00",
       "status": "needs_verification"
     },
     {
@@ -70,43 +101,12 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:14.594413+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "University of Cambridge Harding Distinguished Postgraduate Scholarships 2027–2028 – Fully Funded Scholarships for International Students - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9paDg0Y09nTVhDNWlwenZBRkQwb19SQkxzS1lzZzNQUHBIZjhhVG5OUkw3NmEwejVfTnVXUkNUb09pN2g5UjFLa0ttbC1kd05VaDJHRE1RNkxlMUs1VWdscTJucmZMUTVlXzQ2bVBFWQ?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/03/harding-2",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/03/harding-2",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/03/harding-2",
-      "published": "2026-12-03T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "funded scholarship",
-        "funded scholarships",
-        "students",
-        "international students",
-        "international student",
-        "international",
-        "global",
-        "graduate scholarship",
-        "graduate scholarships",
-        "postgraduate scholarship",
-        "postgraduate scholarships"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:47.106935+00:00",
+      "discovered_at": "2026-12-23T13:27:14.898191+00:00",
       "status": "needs_verification"
     },
     {
       "title": "Discover Manaaki New Zealand Government Scholarships 2026/2027 – Fully Funded Scholarships for International Students - Global South Opportunities",
-      "source": "Google News - Global Fellowships and Grants",
+      "source": "Google News - Global Scholarships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
       "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBTN1RWc3RSYjVSem1nb3owVTVpVFRRM1BHT0RsNEtEMlptXzRiVHdqZHkzS042Z3hHMlYzWHpsd3c5c05lZWZnakxsTkMzNHM4VURtanlWX2lrTjhLRjZJS0ZKb2UxMTViSEE?oc=5",
@@ -128,7 +128,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:30.687236+00:00",
+      "discovered_at": "2026-12-23T13:26:55.082483+00:00",
       "status": "needs_verification"
     },
     {
@@ -158,7 +158,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:58.558741+00:00",
+      "discovered_at": "2026-12-23T13:26:59.604017+00:00",
       "status": "needs_verification"
     },
     {
@@ -185,7 +185,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:59.651704+00:00",
+      "discovered_at": "2026-12-23T13:27:01.493487+00:00",
       "status": "needs_verification"
     },
     {
@@ -215,7 +215,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:13.363055+00:00",
+      "discovered_at": "2026-12-23T13:27:13.899487+00:00",
       "status": "needs_verification"
     },
     {
@@ -242,7 +242,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:24.991670+00:00",
+      "discovered_at": "2026-12-23T13:27:24.369221+00:00",
       "status": "needs_verification"
     },
     {
@@ -269,7 +269,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:32.000480+00:00",
+      "discovered_at": "2026-12-23T13:27:30.368344+00:00",
       "status": "needs_verification"
     },
     {
@@ -295,7 +295,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:43.596594+00:00",
+      "discovered_at": "2026-12-23T13:26:45.790403+00:00",
       "status": "needs_verification"
     },
     {
@@ -321,7 +321,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:43.808773+00:00",
+      "discovered_at": "2026-12-23T13:26:45.952694+00:00",
       "status": "needs_verification"
     },
     {
@@ -347,7 +347,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:44.298139+00:00",
+      "discovered_at": "2026-12-23T13:26:46.311502+00:00",
       "status": "needs_verification"
     },
     {
@@ -373,7 +373,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:29.145986+00:00",
+      "discovered_at": "2026-12-23T13:28:24.923304+00:00",
       "status": "needs_verification"
     },
     {
@@ -399,7 +399,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:36.492014+00:00",
+      "discovered_at": "2026-12-23T13:27:35.917940+00:00",
       "status": "needs_verification"
     },
     {
@@ -425,7 +425,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:46.457972+00:00",
+      "discovered_at": "2026-12-23T13:26:48.259842+00:00",
       "status": "needs_verification"
     },
     {
@@ -451,7 +451,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:28.912836+00:00",
+      "discovered_at": "2026-12-23T13:28:24.707462+00:00",
       "status": "needs_verification"
     },
     {
@@ -477,7 +477,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:51.868312+00:00",
+      "discovered_at": "2026-12-23T13:26:52.899394+00:00",
       "status": "needs_verification"
     },
     {
@@ -503,7 +503,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:52.716861+00:00",
+      "discovered_at": "2026-12-23T13:26:53.478054+00:00",
       "status": "needs_verification"
     },
     {
@@ -529,7 +529,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:56.155710+00:00",
+      "discovered_at": "2026-12-23T13:26:57.402141+00:00",
       "status": "needs_verification"
     },
     {
@@ -555,7 +555,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:29.634078+00:00",
+      "discovered_at": "2026-12-23T13:28:25.282220+00:00",
       "status": "needs_verification"
     },
     {
@@ -581,7 +581,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:49.086502+00:00",
+      "discovered_at": "2026-12-23T13:26:50.297877+00:00",
       "status": "needs_verification"
     },
     {
@@ -607,7 +607,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:30.081500+00:00",
+      "discovered_at": "2026-12-23T13:28:25.713732+00:00",
       "status": "needs_verification"
     },
     {
@@ -633,7 +633,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:38.706788+00:00",
+      "discovered_at": "2026-12-23T13:28:34.021554+00:00",
       "status": "needs_verification"
     },
     {
@@ -659,7 +659,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:27.945677+00:00",
+      "discovered_at": "2026-12-23T13:27:27.004481+00:00",
       "status": "needs_verification"
     },
     {
@@ -685,7 +685,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:14.180586+00:00",
+      "discovered_at": "2026-12-23T13:27:14.519344+00:00",
       "status": "needs_verification"
     },
     {
@@ -711,7 +711,33 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:34.347229+00:00",
+      "discovered_at": "2026-12-23T13:28:29.426752+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "List of Fully-funded Scholarships for International Students in Finland 2025 (How to Apply) - After School Africa",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "After School Africa",
+      "publisher_url": "https://www.afterschoolafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWS1RTWQ2MUExZTM5MUdReGFQbHhBX0s2MGkzVnZfY0FVN1BGRU44OGRnMnlzV2xlelpPeng1aThBa0pKUUNuTXA0LUNsOGxqa0MwRkU0Q3hnR2p4TGRSeXRFazkwUlQ2bGsxa0ZQVnVOaVR4TEJldzRRQ21IRmtuMnFpdw?oc=5",
+      "resolved_url": "https://www.afterschoolafrica.com/92491/fully-funded-scholarships-in-finland",
+      "article_url": "https://www.afterschoolafrica.com/92491/fully-funded-scholarships-in-finland",
+      "source_url": "https://www.afterschoolafrica.com/92491/fully-funded-scholarships-in-finland",
+      "published": "2024-12-19T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully-funded",
+        "funded scholarship",
+        "funded scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:18.797863+00:00",
       "status": "needs_verification"
     },
     {
@@ -737,7 +763,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:33.607762+00:00",
+      "discovered_at": "2026-12-23T13:27:31.761049+00:00",
       "status": "needs_verification"
     },
     {
@@ -762,7 +788,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:44.033003+00:00",
+      "discovered_at": "2026-12-23T13:26:46.154899+00:00",
       "status": "needs_verification"
     },
     {
@@ -787,7 +813,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:48.189348+00:00",
+      "discovered_at": "2026-12-23T13:26:49.694614+00:00",
       "status": "needs_verification"
     },
     {
@@ -812,7 +838,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:48.854438+00:00",
+      "discovered_at": "2026-12-23T13:26:50.141428+00:00",
       "status": "needs_verification"
     },
     {
@@ -837,7 +863,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:36.927298+00:00",
+      "discovered_at": "2026-12-23T13:27:36.144955+00:00",
       "status": "needs_verification"
     },
     {
@@ -862,7 +888,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:50.303247+00:00",
+      "discovered_at": "2026-12-23T13:26:51.176795+00:00",
       "status": "needs_verification"
     },
     {
@@ -887,7 +913,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:51.439146+00:00",
+      "discovered_at": "2026-12-23T13:26:51.979334+00:00",
       "status": "needs_verification"
     },
     {
@@ -912,7 +938,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:07.161816+00:00",
+      "discovered_at": "2026-12-23T13:27:07.960472+00:00",
       "status": "needs_verification"
     },
     {
@@ -937,7 +963,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:57.745855+00:00",
+      "discovered_at": "2026-12-23T13:26:58.768941+00:00",
       "status": "needs_verification"
     },
     {
@@ -962,7 +988,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:53.128694+00:00",
+      "discovered_at": "2026-12-23T13:26:54.320838+00:00",
       "status": "needs_verification"
     },
     {
@@ -987,7 +1013,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:16.873793+00:00",
+      "discovered_at": "2026-12-23T13:27:16.759090+00:00",
       "status": "needs_verification"
     },
     {
@@ -1012,7 +1038,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:48.651847+00:00",
+      "discovered_at": "2026-12-23T13:26:49.922905+00:00",
       "status": "needs_verification"
     },
     {
@@ -1037,7 +1063,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:07.994965+00:00",
+      "discovered_at": "2026-12-23T13:27:09.011979+00:00",
       "status": "needs_verification"
     },
     {
@@ -1062,7 +1088,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:00.543002+00:00",
+      "discovered_at": "2026-12-23T13:27:02.139860+00:00",
       "status": "needs_verification"
     },
     {
@@ -1087,7 +1113,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:12.944252+00:00",
+      "discovered_at": "2026-12-23T13:27:13.670887+00:00",
       "status": "needs_verification"
     },
     {
@@ -1112,7 +1138,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:11.676779+00:00",
+      "discovered_at": "2026-12-23T13:27:12.174610+00:00",
       "status": "needs_verification"
     },
     {
@@ -1137,7 +1163,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:28.479455+00:00",
+      "discovered_at": "2026-12-23T13:28:24.276576+00:00",
       "status": "needs_verification"
     },
     {
@@ -1162,7 +1188,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:39.773143+00:00",
+      "discovered_at": "2026-12-23T13:28:35.090192+00:00",
       "status": "needs_verification"
     },
     {
@@ -1187,7 +1213,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:51.085305+00:00",
+      "discovered_at": "2026-12-23T13:28:44.515927+00:00",
       "status": "needs_verification"
     },
     {
@@ -1212,12 +1238,12 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:30.022999+00:00",
+      "discovered_at": "2026-12-23T13:27:28.184076+00:00",
       "status": "needs_verification"
     },
     {
       "title": "20 Top Fully Funded Scholarships and Fellowships for 2026–2027 - Global South Opportunities",
-      "source": "Google News - Global Fellowships and Grants",
+      "source": "Google News - International Scholarships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
       "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5U292RlEtTmRVNlVPV2pzMnZGQVJQWEhNcGtwTTBXU3hMa3k5UWRXUm9mOUdkVUQ0TnBXcFVYa3UyOHYzTkd3RkF4Wno2cW9ZbXBwc19OcWx1NkNDMzY1RzE4Q3BYVHBnZERtWmFOejhBNDRP?oc=5",
@@ -1237,7 +1263,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:28.748536+00:00",
+      "discovered_at": "2026-12-23T13:27:13.305725+00:00",
       "status": "needs_verification"
     },
     {
@@ -1262,7 +1288,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:32.411812+00:00",
+      "discovered_at": "2026-12-23T13:27:30.729406+00:00",
       "status": "needs_verification"
     },
     {
@@ -1287,7 +1313,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:22.623694+00:00",
+      "discovered_at": "2026-12-23T13:27:22.740263+00:00",
       "status": "needs_verification"
     },
     {
@@ -1312,7 +1338,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:25.393538+00:00",
+      "discovered_at": "2026-12-23T13:27:24.758501+00:00",
       "status": "needs_verification"
     },
     {
@@ -1337,7 +1363,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:13.957731+00:00",
+      "discovered_at": "2026-12-23T13:27:14.332125+00:00",
       "status": "needs_verification"
     },
     {
@@ -1362,32 +1388,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:12.325956+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "10 fully funded PhD scholarships for international students in 2025 - Business News Nigeria",
-      "source": "Google News - International Scholarships",
-      "publisher_name": "Business News Nigeria",
-      "publisher_url": "https://businessday.ng/",
-      "news_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFclJPaE91WDdFRWc3dC15SDEtOVhIN29WaUNTcHJPZTRfR3RSbTB6VXJIZ1FPbjh6M1UxY1kxV3loSjF3RFFoRU02WG1ONTlUUi11QkZsb1pfVmVUVTdkXzNuWTJnTHQtdjhvZ0VmcEYzcVhfZFBCVW5vOFZtS1RldGNZWU44Q3FrUDNXZkhwbmRzQ1ktRnpCejNVcnExbGhsOGFkaE1qcEtWU2c?oc=5",
-      "resolved_url": "https://businessday.ng/education/article/10-fully-funded-phd-scholarships-for-international-students-in-2025",
-      "article_url": "https://businessday.ng/education/article/10-fully-funded-phd-scholarships-for-international-students-in-2025",
-      "source_url": "https://businessday.ng/education/article/10-fully-funded-phd-scholarships-for-international-students-in-2025",
-      "published": "2025-03-11T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "international students",
-        "international student",
-        "international",
-        "phd scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:11.430965+00:00",
+      "discovered_at": "2026-12-23T13:27:13.145850+00:00",
       "status": "needs_verification"
     },
     {
@@ -1412,7 +1413,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:17.071823+00:00",
+      "discovered_at": "2026-12-23T13:27:17.530567+00:00",
       "status": "needs_verification"
     },
     {
@@ -1437,7 +1438,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:16.479107+00:00",
+      "discovered_at": "2026-12-23T13:27:16.545457+00:00",
       "status": "needs_verification"
     },
     {
@@ -1462,7 +1463,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:36.100091+00:00",
+      "discovered_at": "2026-12-23T13:28:31.124094+00:00",
       "status": "needs_verification"
     },
     {
@@ -1487,7 +1488,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:31.932157+00:00",
+      "discovered_at": "2026-12-23T13:28:27.182459+00:00",
       "status": "needs_verification"
     },
     {
@@ -1511,7 +1512,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:42.754131+00:00",
+      "discovered_at": "2026-12-23T13:26:45.101477+00:00",
       "status": "needs_verification"
     },
     {
@@ -1535,7 +1536,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:04.350478+00:00",
+      "discovered_at": "2026-12-23T13:27:05.782659+00:00",
       "status": "needs_verification"
     },
     {
@@ -1559,7 +1560,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:24.530626+00:00",
+      "discovered_at": "2026-12-23T13:27:24.009775+00:00",
       "status": "needs_verification"
     },
     {
@@ -1583,7 +1584,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:07.597732+00:00",
+      "discovered_at": "2026-12-23T13:27:08.399725+00:00",
       "status": "needs_verification"
     },
     {
@@ -1607,19 +1608,19 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:50.078673+00:00",
+      "discovered_at": "2026-12-23T13:26:51.814037+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Study for Free with the Yenching Academy Scholarship 2027 at Peking University, China: Fully Funded Two-year Master's in China Studies for International Students - Global South Opportunities",
+      "title": "Study for FREE in the UK: University of Strathclyde Commonwealth Shared Scholarship 2027 - Fully Funded Master's Opportunity for International Students - Global South Opportunities",
       "source": "Google News - Global Scholarships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0wTC0zbk83Z191MWJwUXlaSVpfOGYybUVHUXFGVXBTWjEwcDRjRU4wQm9FTFlZdGpCV1ZxLUNwblVIQXJXXzR0RENmR05xbDI3YUE2eHVyUXNzOFJnLWpRT3ZhZGZ2cWpLdHF1RmtGd3A?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/12/yenching-3",
-      "article_url": "https://www.globalsouthopportunities.com/2026/11/12/yenching-3",
-      "source_url": "https://www.globalsouthopportunities.com/2026/11/12/yenching-3",
-      "published": "2026-11-12T08:00:00+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5welRfSDVha0dzRjlXU25DdUhZZHNraktUQjdTbFplWkc4QTBsdGRhSElmdFMwbVV5T3kzdTJwS0hBbGhKZEtfNktYd25YT25hQ1ZCR1FNZk9ORUZpSVc5NUJjSGNIZFRvazFtUXJTbU5ObjJreE9J?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/16/commonwealth-25",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/16/commonwealth-25",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/16/commonwealth-25",
+      "published": "2026-11-16T08:00:00+00:00",
       "matched_keywords": [
         "scholarship",
         "fully funded",
@@ -1631,7 +1632,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:55.729424+00:00",
+      "discovered_at": "2026-12-23T13:27:00.658473+00:00",
       "status": "needs_verification"
     },
     {
@@ -1655,7 +1656,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:44.022131+00:00",
+      "discovered_at": "2026-12-23T13:28:39.058035+00:00",
       "status": "needs_verification"
     },
     {
@@ -1679,7 +1680,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:45.651862+00:00",
+      "discovered_at": "2026-12-23T13:28:40.200865+00:00",
       "status": "needs_verification"
     },
     {
@@ -1703,31 +1704,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:47.677395+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Apply Now: UK Opens Fully Funded Commonwealth Shared Scholarships for International Students - Yen News",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Yen News",
-      "publisher_url": "https://yen.com.gh/",
-      "news_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVG9aNjBOa2lwaml5bmp6bm1lZUlXMjA4a1VmRnBVMDNMUXlhV1NnTzMwZU9Od3pPODR4dGtJT3lseVdPdVdiTEZMN2hRX0pjQkk2Wk85VjNKRGxKaG9lekZTU0FpQnphNU5jM0Z1NGUwbFBOYkF1YW1GZlhTeHdoV2x0NkZBUGxzVUpwX3draS1FQTAzZ3lxbWlXeUVJaWhYYjRtakh0YVJsNHM2UUhV?oc=5",
-      "resolved_url": "https://yen.com.gh/world/315444-uk-opens-fully-funded-commonwealth-shared-scholarships-international-students",
-      "article_url": "https://yen.com.gh/world/315444-uk-opens-fully-funded-commonwealth-shared-scholarships-international-students",
-      "source_url": "https://yen.com.gh/world/315444-uk-opens-fully-funded-commonwealth-shared-scholarships-international-students",
-      "published": "2026-11-10T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:59.442817+00:00",
+      "discovered_at": "2026-12-23T13:28:41.886940+00:00",
       "status": "needs_verification"
     },
     {
@@ -1751,7 +1728,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:27.761424+00:00",
+      "discovered_at": "2026-12-23T13:28:23.639128+00:00",
       "status": "needs_verification"
     },
     {
@@ -1775,7 +1752,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:07.395061+00:00",
+      "discovered_at": "2026-12-23T13:27:08.579769+00:00",
       "status": "needs_verification"
     },
     {
@@ -1799,7 +1776,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:28.339844+00:00",
+      "discovered_at": "2026-12-23T13:27:27.350602+00:00",
       "status": "needs_verification"
     },
     {
@@ -1823,7 +1800,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:14.588579+00:00",
+      "discovered_at": "2026-12-23T13:29:05.264893+00:00",
       "status": "needs_verification"
     },
     {
@@ -1847,7 +1824,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:58.157009+00:00",
+      "discovered_at": "2026-12-23T13:26:57.960103+00:00",
       "status": "needs_verification"
     },
     {
@@ -1871,7 +1848,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:54.472763+00:00",
+      "discovered_at": "2026-12-23T13:26:55.430693+00:00",
       "status": "needs_verification"
     },
     {
@@ -1895,7 +1872,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:31.776561+00:00",
+      "discovered_at": "2026-12-23T13:27:29.925946+00:00",
       "status": "needs_verification"
     },
     {
@@ -1919,7 +1896,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:21.530563+00:00",
+      "discovered_at": "2026-12-23T13:27:21.476799+00:00",
       "status": "needs_verification"
     },
     {
@@ -1943,7 +1920,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:29.838923+00:00",
+      "discovered_at": "2026-12-23T13:28:25.481021+00:00",
       "status": "needs_verification"
     },
     {
@@ -1967,7 +1944,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:26.878535+00:00",
+      "discovered_at": "2026-12-23T13:27:26.174492+00:00",
       "status": "needs_verification"
     },
     {
@@ -1991,7 +1968,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:30.445055+00:00",
+      "discovered_at": "2026-12-23T13:27:28.805992+00:00",
       "status": "needs_verification"
     },
     {
@@ -2015,7 +1992,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:15.203749+00:00",
+      "discovered_at": "2026-12-23T13:27:15.435254+00:00",
       "status": "needs_verification"
     },
     {
@@ -2039,7 +2016,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:32.208999+00:00",
+      "discovered_at": "2026-12-23T13:27:30.571725+00:00",
       "status": "needs_verification"
     },
     {
@@ -2063,7 +2040,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:34.126662+00:00",
+      "discovered_at": "2026-12-23T13:28:29.140274+00:00",
       "status": "needs_verification"
     },
     {
@@ -2087,7 +2064,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:11.011843+00:00",
+      "discovered_at": "2026-12-23T13:27:11.968074+00:00",
       "status": "needs_verification"
     },
     {
@@ -2111,7 +2088,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:06.537046+00:00",
+      "discovered_at": "2026-12-23T13:27:07.389569+00:00",
       "status": "needs_verification"
     },
     {
@@ -2135,7 +2112,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:34.563826+00:00",
+      "discovered_at": "2026-12-23T13:28:29.750782+00:00",
       "status": "needs_verification"
     },
     {
@@ -2159,7 +2136,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:37.177924+00:00",
+      "discovered_at": "2026-12-23T13:28:32.069967+00:00",
       "status": "needs_verification"
     },
     {
@@ -2183,7 +2160,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:30.240479+00:00",
+      "discovered_at": "2026-12-23T13:27:28.608576+00:00",
       "status": "needs_verification"
     },
     {
@@ -2207,7 +2184,31 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:39.990617+00:00",
+      "discovered_at": "2026-12-23T13:28:35.298822+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "30 Fully Funded University Government Scholarships in China for International Students 2025 | How to Apply - After School Africa",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "After School Africa",
+      "publisher_url": "https://www.afterschoolafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU00MXUxSEJsMzlEOG5TZGZ1MUM2YnJHcHczbFh1VGsxal9TWHpXa2ZMYktNWnN1MFdEWUxBZGU3Tnl5alFEZ2VMeTdwWjM5d0FIX0VRcDUzRUwxWjVwRlJXa1BRQnVVRzZad3lucHJCQXgwUjg0VG5YVGliM3ZNVElraUdOaFZqMENkb2dGVWhSa2otWVBkb1dFellmb2lTc3pxVA?oc=5",
+      "resolved_url": "https://www.afterschoolafrica.com/92714/fully-funded-scholarships-in-china-for-international-students",
+      "article_url": "https://www.afterschoolafrica.com/92714/fully-funded-scholarships-in-china-for-international-students",
+      "source_url": "https://www.afterschoolafrica.com/92714/fully-funded-scholarships-in-china-for-international-students",
+      "published": "2024-12-30T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:19.816585+00:00",
       "status": "needs_verification"
     },
     {
@@ -2231,7 +2232,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:48.345147+00:00",
+      "discovered_at": "2026-12-23T13:27:45.502855+00:00",
       "status": "needs_verification"
     },
     {
@@ -2255,7 +2256,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:30.184936+00:00",
+      "discovered_at": "2026-12-23T13:29:22.143474+00:00",
       "status": "needs_verification"
     },
     {
@@ -2279,7 +2280,31 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:41.541013+00:00",
+      "discovered_at": "2026-12-23T13:28:37.065579+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Open to all, anytime, anywhere: Free online courses bring vaccine knowledge to the global community - World Health Organization (WHO)",
+      "source": "Google News - Free Online Courses",
+      "publisher_name": "World Health Organization (WHO)",
+      "publisher_url": "https://www.who.int/",
+      "news_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNU2tzSGJaSmRLbTUteC13VmRvVklISmE0eFRjVEtvbUFiOUtYb3lQZmkybWRaUHhjSmtBYS16bm1ZSjZHOWlwNDRjck1nSmlwU1hhM0pmVjB1YkZ1YWJERllvNjRaUkpCYWZjX0FHbl94eGhXcDYzUDR0WGI0elVfbFRueXZrNHI2RGE2UExnNGdFVmhIdmxjTVdNWmU0YW53OE9mSnV1eE11dnU5U3QyeFFtS25QSC1yeGhua0NESWExQWY5Zkk2WnZxbUxOY1VUMWJ5RGtBTQ?oc=5",
+      "resolved_url": "https://www.who.int/news/item/07-04-2022-open-to-all--anytime--anywhere--free-online-courses-bring-vaccine-knowledge-to-the-global-community",
+      "article_url": "https://www.who.int/news/item/07-04-2022-open-to-all--anytime--anywhere--free-online-courses-bring-vaccine-knowledge-to-the-global-community",
+      "source_url": "https://www.who.int/news/item/07-04-2022-open-to-all--anytime--anywhere--free-online-courses-bring-vaccine-knowledge-to-the-global-community",
+      "published": "2022-04-07T07:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "online course",
+        "online courses",
+        "free online course",
+        "free online courses",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:28:29.277294+00:00",
       "status": "needs_verification"
     },
     {
@@ -2303,7 +2328,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:29.821171+00:00",
+      "discovered_at": "2026-12-23T13:27:28.385657+00:00",
       "status": "needs_verification"
     },
     {
@@ -2327,7 +2352,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:35.000758+00:00",
+      "discovered_at": "2026-12-23T13:28:30.352703+00:00",
       "status": "needs_verification"
     },
     {
@@ -2351,7 +2376,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:56.273659+00:00",
+      "discovered_at": "2026-12-23T13:28:49.667124+00:00",
       "status": "needs_verification"
     },
     {
@@ -2375,7 +2400,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:33.911998+00:00",
+      "discovered_at": "2026-12-23T13:28:28.759925+00:00",
       "status": "needs_verification"
     },
     {
@@ -2399,7 +2424,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:31.693499+00:00",
+      "discovered_at": "2026-12-23T13:28:27.001388+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "OECD Internships 2026–2027: Applications Open for International Student Opportunities with €1,000 Monthly Contribution - Global South Opportunities",
+      "source": "Google News - Global Internships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qbE9UN0dReUw2VmhQa1VkLWxmQ3dJQkFEM1IwWWd2NU9LYklvZHg3UWF6UXFYNFo3LVhMMkgtaE1IaGdKTGRhZlFqZmhkZVJDcU5IcGZtZlY0ZVI5RjFuODVNSFVkMDV4VmFfQg?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/07/oecd-12",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/07/oecd-12",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/07/oecd-12",
+      "published": "2026-12-23T09:49:19+00:00",
+      "matched_keywords": [
+        "internship",
+        "internships",
+        "student opportunities",
+        "international student",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:32.667895+00:00",
       "status": "needs_verification"
     },
     {
@@ -2411,7 +2459,7 @@
       "resolved_url": "https://www.globalsouthopportunities.com/2026/12/22/world-bank-13",
       "article_url": "https://www.globalsouthopportunities.com/2026/12/22/world-bank-13",
       "source_url": "https://www.globalsouthopportunities.com/2026/12/22/world-bank-13",
-      "published": "2026-12-22T10:07:03+00:00",
+      "published": "2026-12-22T09:21:45+00:00",
       "matched_keywords": [
         "scholarship",
         "scholarships",
@@ -2422,30 +2470,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:41.336292+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "SENSS ESRC Studentships 2027/28 – Fully Funded PhD Scholarships in the UK - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Eb0RWd0l0OW1HdmEtWmpCUHpCWlNfVGkzWncyY1pRVjVxWTMxb2tsOFBYUWlzRXVzZGhIdGFwcUNRa284X1RnZ0dlZDBZY3lMNlJoVGNZUGJOVDROZU9GdVd3bEZQNUZ2YUI2ZA?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/21/senss-3",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/21/senss-3",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/21/senss-3",
-      "published": "2026-12-21T12:46:28+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "global",
-        "phd scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:44.949865+00:00",
+      "discovered_at": "2026-12-23T13:26:45.625776+00:00",
       "status": "needs_verification"
     },
     {
@@ -2453,10 +2478,10 @@
       "source": "Google News - Global Scholarships",
       "publisher_name": "Education Times",
       "publisher_url": "https://www.educationtimes.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOUGpVVDU5WVFZSk9EY05aVG9GT2RGcjY3czhxTFktcWpMQ1VjYTZ1ODVFdHc3Z2hRUGRQZFdjNnE3ZWdmZHJPNVVoS1JEMy1ZbW03S0ZBdE82Yjk1bUNtRXpSZ1NjVTh4UEVDcjV3UDJYbUl6eU5TbktlR1U5OE9sU3J2bXpVSUJIQWdEck1yWERELW9kS0dWYzlEVXBKMnNqaDBsTmMxTm5PVC04TzNfdVU1ZmdWRGl6NmhubHlkZ1Zzd2xxdV9iYXdpQkV4Y3BQY3pTREJ4WC1qdmo2LWtudEVTODdXSU12UkxSNVVBekpGcWNsVTRSUmQzVXk4d0RWZ09TbW9sQi1mSGY4aFRNLWZUdGkxck9EVG9MTURzSzlzOGlYN0xpQ9IBrgJBVV95cUxPeXpMZl9tQVhlWkxfYjllV01oNzNoYXVieFFNVEpiT1BqVmtQbHA0R29pSEpMTHVXUEY5aUVfMDdlVndYdy1KcDZFVzRVeEktY3hrTjZ6ZFpWV3FpRFlVU2tCX1lrZ1QxajJuOVVGa2duOTd5VU9qS29PeFl6ZXhXTXRRNHU4dE1xN2o2UXdxazVTYzFwX01XaktDS3FKaVBVZElNMWx4eUFmZnhVZlFQY20zcGZGdFl1djRLTnJqYVF2QlUzMlgzTVNZSmhwbFdLS29PTl9MQi03b2dldy0wS1VrTzJhNGxlcEFFdlRNV002a2JvQk9HV1ZwMjRoeFQtcUZTcVdzbTBGTDh2dkdSZWp1VUM3by1la051SHg5YmpldXYyazQ5d2Rkbk83dw?oc=5",
-      "resolved_url": "https://www.educationtimes.com/news/fully-funded-scholarships-for-indian-students-gates-cambridge-clarendon-eiffel-erasmus-mundus-with-january-deadlines-and-benefits-explained/articleshow/136914940.cms",
-      "article_url": "https://www.educationtimes.com/news/fully-funded-scholarships-for-indian-students-gates-cambridge-clarendon-eiffel-erasmus-mundus-with-january-deadlines-and-benefits-explained/articleshow/136914940.cms",
-      "source_url": "https://www.educationtimes.com/news/fully-funded-scholarships-for-indian-students-gates-cambridge-clarendon-eiffel-erasmus-mundus-with-january-deadlines-and-benefits-explained/articleshow/136914940.cms",
+      "news_url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOb2VQU0R6RlZxV1hYdTBRV3RURDgzemZLcjNaeUd4cFhlMUl0b08wOWZUVlF6dzBzcW5helhMbjhHZlhhSmVDSnJPX3lBdnBxaVIzXy1yZHVOVnFrTVN0MmJ5YVdUbmVHTkVLdzRZX3J6dmIxdkJOeTUzX2hkc09JdkpzdW1WekxNTnFkUW1nbWxzZlhQNTFyeWJUV2piZmt3SVk5czlaTG1IVXlXQnF0WmFzeHJrZkpfMTRKRm11ZXFHQTdIeGliRDlpc0Q4R0pCXzlJMmgtbFVUeUhSbDRLVk9SMUg5b3k2OENtai1ha3BGck5pQkltTTByZ2VoX2lvc3dabVZ2Z0FVd0JxT2ZUQUFhU2FvaGJNM0xXeWhwV0dURS15YVlhRtIBrgJBVV95cUxPeXpMZl9tQVhlWkxfYjllV01oNzNoYXVieFFNVEpiT1BqVmtQbHA0R29pSEpMTHVXUEY5aUVfMDdlVndYdy1KcDZFVzRVeEktY3hrTjZ6ZFpWV3FpRFlVU2tCX1lrZ1QxajJuOVVGa2duOTd5VU9qS29PeFl6ZXhXTXRRNHU4dE1xN2o2UXdxazVTYzFwX01XaktDS3FKaVBVZElNMWx4eUFmZnhVZlFQY20zcGZGdFl1djRLTnJqYVF2QlUzMlgzTVNZSmhwbFdLS29PTl9MQi03b2dldy0wS1VrTzJhNGxlcEFFdlRNV002a2JvQk9HV1ZwMjRoeFQtcUZTcVdzbTBGTDh2dkdSZWp1VUM3by1la051SHg5YmpldXYyazQ5d2Rkbk83dw?oc=5",
+      "resolved_url": "https://www.educationtimes.com/news-fully-funded-scholarships-for-indian-students-gates-cambridge-clarendon-eiffel-erasmus-mundus-with-january-deadlines-and-benefits-explained/articleshow/136914940.cms",
+      "article_url": "https://www.educationtimes.com/news-fully-funded-scholarships-for-indian-students-gates-cambridge-clarendon-eiffel-erasmus-mundus-with-january-deadlines-and-benefits-explained/articleshow/136914940.cms",
+      "source_url": "https://www.educationtimes.com/news-fully-funded-scholarships-for-indian-students-gates-cambridge-clarendon-eiffel-erasmus-mundus-with-january-deadlines-and-benefits-explained/articleshow/136914940.cms",
       "published": "2026-12-21T07:45:00+00:00",
       "matched_keywords": [
         "scholarship",
@@ -2468,7 +2493,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:41.794229+00:00",
+      "discovered_at": "2026-12-23T13:26:44.297399+00:00",
       "status": "needs_verification"
     },
     {
@@ -2491,7 +2516,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:41.561207+00:00",
+      "discovered_at": "2026-12-23T13:26:44.102751+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement 2027–2029 – Fully Funded Scholarships - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXSURpQW5mZmxGWXM0UW5MWjcwN09MRGtCaGhYdUt2VnhRcElLN1pZYWxpVS1RY1R0VzJJZzhHUWUxNzUzUF9BMGZ1LW8zcFZpVndKVnFQZ2xDdUtPemJSNHZkSUl3VmVaLXV6Ql9n?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/19/mundus-9",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/19/mundus-9",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/19/mundus-9",
+      "published": "2026-12-19T11:34:58+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "funded scholarship",
+        "funded scholarships",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:26:47.310420+00:00",
       "status": "needs_verification"
     },
     {
@@ -2514,7 +2562,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:29.416720+00:00",
+      "discovered_at": "2026-12-23T13:28:25.108566+00:00",
       "status": "needs_verification"
     },
     {
@@ -2537,7 +2585,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:47.311062+00:00",
+      "discovered_at": "2026-12-23T13:26:49.056247+00:00",
       "status": "needs_verification"
     },
     {
@@ -2560,7 +2608,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:21.302878+00:00",
+      "discovered_at": "2026-12-23T13:27:21.303313+00:00",
       "status": "needs_verification"
     },
     {
@@ -2583,7 +2631,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:46.030668+00:00",
+      "discovered_at": "2026-12-23T13:26:47.839339+00:00",
       "status": "needs_verification"
     },
     {
@@ -2606,7 +2654,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:22.014089+00:00",
+      "discovered_at": "2026-12-23T13:29:17.372140+00:00",
       "status": "needs_verification"
     },
     {
@@ -2629,7 +2677,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:20.872414+00:00",
+      "discovered_at": "2026-12-23T13:29:14.734962+00:00",
       "status": "needs_verification"
     },
     {
@@ -2652,7 +2700,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:37.804721+00:00",
+      "discovered_at": "2026-12-23T13:27:38.067820+00:00",
       "status": "needs_verification"
     },
     {
@@ -2675,7 +2723,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:20.622778+00:00",
+      "discovered_at": "2026-12-23T13:29:13.466978+00:00",
       "status": "needs_verification"
     },
     {
@@ -2698,7 +2746,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:02.228561+00:00",
+      "discovered_at": "2026-12-23T13:27:03.330704+00:00",
       "status": "needs_verification"
     },
     {
@@ -2721,7 +2769,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:32.155599+00:00",
+      "discovered_at": "2026-12-23T13:28:27.375015+00:00",
       "status": "needs_verification"
     },
     {
@@ -2744,7 +2792,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:52.920677+00:00",
+      "discovered_at": "2026-12-23T13:26:54.144927+00:00",
       "status": "needs_verification"
     },
     {
@@ -2767,30 +2815,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:34.730113+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Graduate outcomes: AI could help international students build careers, not just acquire skills - The Koala News",
-      "source": "Google News - International Student Opportunities",
-      "publisher_name": "The Koala News",
-      "publisher_url": "https://thekoalanews.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM2JGdzBkc3pPMTVxQTRQV1UwZ19DN3psRUVMSkluODBHMFduTE9SLXo4R3h2dWxHNjRjZ3hwQnhKZEFhcXlrRFUzWEpCaFFkdHc0R0NnbFRHM2pGUzFlU3p6VEVLcVU0LXpaRjR6UFE0UXBQZmNkQVlBNjRpV3dVdy1xZlZleTl2dl9rbkh3UWxmRm9MSHlrdXJTSnprM2d5RG44cXFBVE5JRjE3MEJsU3JzaXcxYWxUR3c?oc=5",
-      "resolved_url": "https://thekoalanews.com/graduate-outcomes-ai-could-help-international-students-build-careers-not-just-acquire-skills",
-      "article_url": "https://thekoalanews.com/graduate-outcomes-ai-could-help-international-students-build-careers-not-just-acquire-skills",
-      "source_url": "https://thekoalanews.com/graduate-outcomes-ai-could-help-international-students-build-careers-not-just-acquire-skills",
-      "published": "2026-11-04T08:00:00+00:00",
-      "matched_keywords": [
-        "career",
-        "careers",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:21.572476+00:00",
+      "discovered_at": "2026-12-23T13:27:32.995223+00:00",
       "status": "needs_verification"
     },
     {
@@ -2813,7 +2838,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:57.386819+00:00",
+      "discovered_at": "2026-12-23T13:28:50.934499+00:00",
       "status": "needs_verification"
     },
     {
@@ -2836,7 +2861,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:55.314382+00:00",
+      "discovered_at": "2026-12-23T13:26:56.240876+00:00",
       "status": "needs_verification"
     },
     {
@@ -2859,7 +2884,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:03.093650+00:00",
+      "discovered_at": "2026-12-23T13:27:04.117888+00:00",
       "status": "needs_verification"
     },
     {
@@ -2882,7 +2907,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:49.611115+00:00",
+      "discovered_at": "2026-12-23T13:26:50.622868+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Fully Funded PhD Scholarships in the UK for 2027: UBEL ESRC Studentships Offer Tuition Fees and £23,805 Annual Stipend - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xX2FaMkxIQTkxNlFldXZPOUlPcmtVNEpCWGZEQk5xYWExZU5GYmxSaXBmd1hBaHYxLVlTeTlGQTlmQ0RYM09XanZhT1VubjBvcnMzdy0yRFQ3ZDlKTXZ3aEVidmVMWkJxelM4?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/10/21/ubel-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/10/21/ubel-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/10/21/ubel-2",
+      "published": "2026-10-21T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "global",
+        "phd scholarship"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:02.968382+00:00",
       "status": "needs_verification"
     },
     {
@@ -2905,7 +2953,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:20.217471+00:00",
+      "discovered_at": "2026-12-23T13:29:12.258512+00:00",
       "status": "needs_verification"
     },
     {
@@ -2928,7 +2976,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:52.475175+00:00",
+      "discovered_at": "2026-12-23T13:26:53.676458+00:00",
       "status": "needs_verification"
     },
     {
@@ -2951,7 +2999,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:23.452933+00:00",
+      "discovered_at": "2026-12-23T13:27:22.904019+00:00",
       "status": "needs_verification"
     },
     {
@@ -2974,30 +3022,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:26.895091+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Scholarships in Portugal for expats and international students - Expatica",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Expatica",
-      "publisher_url": "https://www.expatica.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ05sbVBzN3p2VlFhdHk3ZWRhdmEtQlVUaXYxUzBJM3p4dERWTU5OSnhRMi0xeG1uazQxNWwxVzN1Zll4NEVLWmFwaXVBTUlRWHR6QkFxM1FIem1wOFdtNFZXQ1A1WG50cE52amRfTUwyQWxyekJsZGZjaWd4S1l1aWE2Uk51ZTBNMDNrQmx1YWs?oc=5",
-      "resolved_url": "https://www.expatica.com/pt/education/higher-education/scholarship-in-portugal-2174636",
-      "article_url": "https://www.expatica.com/pt/education/higher-education/scholarship-in-portugal-2174636",
-      "source_url": "https://www.expatica.com/pt/education/higher-education/scholarship-in-portugal-2174636",
-      "published": "2026-09-15T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:59.866774+00:00",
+      "discovered_at": "2026-12-23T13:28:22.990341+00:00",
       "status": "needs_verification"
     },
     {
@@ -3020,7 +3045,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:57.951094+00:00",
+      "discovered_at": "2026-12-23T13:26:59.358434+00:00",
       "status": "needs_verification"
     },
     {
@@ -3043,7 +3068,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:16.041758+00:00",
+      "discovered_at": "2026-12-23T13:27:16.148525+00:00",
       "status": "needs_verification"
     },
     {
@@ -3066,7 +3091,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:47.993526+00:00",
+      "discovered_at": "2026-12-23T13:26:49.468775+00:00",
       "status": "needs_verification"
     },
     {
@@ -3089,7 +3114,53 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:20.876849+00:00",
+      "discovered_at": "2026-12-23T13:27:20.870468+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UM Social Justice Scholarship 2027-2028 for International Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vY3hlTmxXUWZUckNjQ1NuRWktWGpFc0VMeUlpdGRXeHdxZnYtc3FPWFdsdDZuZ3dDRm9JT3lNZmVZYW5ySmplVGI2cUNNWTJJUFBkOWtFLVFZYS1UNFNYNE5fd0NEQQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/08/31/um",
+      "article_url": "https://www.globalsouthopportunities.com/2026/08/31/um",
+      "source_url": "https://www.globalsouthopportunities.com/2026/08/31/um",
+      "published": "2026-08-31T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:04.559207+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "8 Ivy League Colleges That Offer Free Online Courses - Money Talks News",
+      "source": "Google News - Online Training",
+      "publisher_name": "Money Talks News",
+      "publisher_url": "https://www.moneytalksnews.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGdaWTN3OVJvQ1h4N2I5SkFvdDFEeG5kMjJMR0VDTU4wekhZVGRKS0pHYVFNY0tIeUVONEs5S1Q5QjUzY1BJOGtlbFk4UVlYQThkc0dBZlRFTnJSMTBmM1pFc0FmNkNEc1lRM2JvMDlPT2lEVzNRNDgwTFMyeHpfTTZrUl9lWWFxcE9jeXU2ZWNzSjh5UFVOag?oc=5",
+      "resolved_url": "https://www.moneytalksnews.com/slideshows/ivy-league-colleges-that-offer-free-online-courses",
+      "article_url": "https://www.moneytalksnews.com/slideshows/ivy-league-colleges-that-offer-free-online-courses",
+      "source_url": "https://www.moneytalksnews.com/slideshows/ivy-league-colleges-that-offer-free-online-courses",
+      "published": "2026-08-24T07:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "online course",
+        "online courses",
+        "free online course",
+        "free online courses"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:28:44.292074+00:00",
       "status": "needs_verification"
     },
     {
@@ -3112,7 +3183,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:38.414983+00:00",
+      "discovered_at": "2026-12-23T13:27:37.322607+00:00",
       "status": "needs_verification"
     },
     {
@@ -3135,7 +3206,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:23.027876+00:00",
+      "discovered_at": "2026-12-23T13:27:22.363742+00:00",
       "status": "needs_verification"
     },
     {
@@ -3158,7 +3229,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:31.146484+00:00",
+      "discovered_at": "2026-12-23T13:27:29.185835+00:00",
       "status": "needs_verification"
     },
     {
@@ -3181,7 +3252,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:52.067559+00:00",
+      "discovered_at": "2026-12-23T13:26:53.089972+00:00",
       "status": "needs_verification"
     },
     {
@@ -3204,7 +3275,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:01.391347+00:00",
+      "discovered_at": "2026-12-23T13:27:02.793460+00:00",
       "status": "needs_verification"
     },
     {
@@ -3227,7 +3298,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:10.301576+00:00",
+      "discovered_at": "2026-12-23T13:27:11.082291+00:00",
       "status": "needs_verification"
     },
     {
@@ -3250,7 +3321,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:25.811316+00:00",
+      "discovered_at": "2026-12-23T13:27:24.977464+00:00",
       "status": "needs_verification"
     },
     {
@@ -3273,7 +3344,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:57.953691+00:00",
+      "discovered_at": "2026-12-23T13:27:56.821085+00:00",
       "status": "needs_verification"
     },
     {
@@ -3296,7 +3367,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:56.860710+00:00",
+      "discovered_at": "2026-12-23T13:27:55.826865+00:00",
       "status": "needs_verification"
     },
     {
@@ -3319,12 +3390,12 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:23.967194+00:00",
+      "discovered_at": "2026-12-23T13:29:13.064466+00:00",
       "status": "needs_verification"
     },
     {
       "title": "Nursing Scholarships For International Students - NurseJournal.org",
-      "source": "Google News - Global Fellowships and Grants",
+      "source": "Google News - International Scholarships",
       "publisher_name": "NurseJournal.org",
       "publisher_url": "https://nursejournal.org/",
       "news_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXB6OVVsNEhkZkdVblNrT3ZlVnFHYm9PeU5SeERVTkdSOUpWektVUnNDa3Q2RFJWVlFnZXh3Y0cwZFRhaVJYazZGcjBpdVFXdFIzcmpETGExeV90UGlYaUlSekppdm94bDI3Nmc0QjFSeF8zQ3k2RUZpMHZQTzNLLVYzbmZKNXgyQXNwTTZtMkphTW9ValEtWWlEZWd2UQ?oc=5",
@@ -3342,7 +3413,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:21.938779+00:00",
+      "discovered_at": "2026-12-23T13:27:05.343568+00:00",
       "status": "needs_verification"
     },
     {
@@ -3365,7 +3436,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:41.742361+00:00",
+      "discovered_at": "2026-12-23T13:28:37.309027+00:00",
       "status": "needs_verification"
     },
     {
@@ -3388,30 +3459,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:36.952018+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Harvard Announces 6 Free Online Courses In AI, Web Development, Programming, Details Here - NDTV",
-      "source": "Google News - Online Training",
-      "publisher_name": "NDTV",
-      "publisher_url": "https://www.ndtv.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaVRVSkZUbEhIUnc3UXhKQjBMWnhRZnl4MFA5aTlkRnNYVE5pRk9tbFBMZ3JYVFk0bWNvcHhncVJnNFdXc0MwUzByUm45TjFvbWYzeDJYXy1fdE9ULWx4UmFGbXlCN19uaUo0eGFPbWVSNFc5bkY0d0tKZm9mMUx5U1YzV09ZOU15RjRRTFBuNjJyMHVnQnpDOFpJRzhQR2FwbkFqUDdwR3FxSHRGbGVjdkFTdFhTcHloSlg1cHZZRmZJSS1BbDdHd1RGR2hpN3l4eVozd2d3c9IB3wFBVV95cUxORFY5WTNqWER6LUp1SkROeE90YnpWeDBiUndXaTI5d2RtU1Vjc25tZlhwQ0dqWF90aEJvVTVnblNlZDIwZmt6bGJxcEt3TkVZSUFmbU9QZktRdVdGS25uQklIR0trczVDN1hsNDdRM2RmSFNSLVphYXlXUExUem9kU0NRWWlqU0w5cDVnMDhMaW9WbURja1FpRXZtWTY4R1BYb01NNzZ3YUx0YUZlU3d4WGlyTE1hUmkyNURySl96ZlVDaC1LY19kNEp4R09JTzBMX0hWdzdBNHNsU3VQQXRj?oc=5",
-      "resolved_url": "https://www.ndtv.com/education/harvard-announces-6-free-online-courses-in-ai-programming-for-learners-in-2026-application-link-here-11314000",
-      "article_url": "https://www.ndtv.com/education/harvard-announces-6-free-online-courses-in-ai-programming-for-learners-in-2026-application-link-here-11314000",
-      "source_url": "https://www.ndtv.com/education/harvard-announces-6-free-online-courses-in-ai-programming-for-learners-in-2026-application-link-here-11314000",
-      "published": "2026-04-05T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:54.185672+00:00",
+      "discovered_at": "2026-12-23T13:28:31.861778+00:00",
       "status": "needs_verification"
     },
     {
@@ -3434,7 +3482,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:27.519197+00:00",
+      "discovered_at": "2026-12-23T13:27:26.638556+00:00",
       "status": "needs_verification"
     },
     {
@@ -3457,7 +3505,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:28.151735+00:00",
+      "discovered_at": "2026-12-23T13:27:27.162771+00:00",
       "status": "needs_verification"
     },
     {
@@ -3480,7 +3528,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:21.741623+00:00",
+      "discovered_at": "2026-12-23T13:27:21.659083+00:00",
       "status": "needs_verification"
     },
     {
@@ -3503,7 +3551,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:25.191859+00:00",
+      "discovered_at": "2026-12-23T13:27:24.589245+00:00",
       "status": "needs_verification"
     },
     {
@@ -3526,7 +3574,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:45.140543+00:00",
+      "discovered_at": "2026-12-23T13:27:37.890067+00:00",
       "status": "needs_verification"
     },
     {
@@ -3549,7 +3597,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:26.226183+00:00",
+      "discovered_at": "2026-12-23T13:27:25.422060+00:00",
       "status": "needs_verification"
     },
     {
@@ -3572,7 +3620,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:16.255533+00:00",
+      "discovered_at": "2026-12-23T13:27:16.374647+00:00",
       "status": "needs_verification"
     },
     {
@@ -3595,7 +3643,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:15.002787+00:00",
+      "discovered_at": "2026-12-23T13:27:15.274234+00:00",
       "status": "needs_verification"
     },
     {
@@ -3618,7 +3666,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:15.394686+00:00",
+      "discovered_at": "2026-12-23T13:27:15.631274+00:00",
       "status": "needs_verification"
     },
     {
@@ -3641,7 +3689,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:24.193116+00:00",
+      "discovered_at": "2026-12-23T13:29:14.122900+00:00",
       "status": "needs_verification"
     },
     {
@@ -3664,7 +3712,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:31.885543+00:00",
+      "discovered_at": "2026-12-23T13:29:20.675954+00:00",
       "status": "needs_verification"
     },
     {
@@ -3687,7 +3735,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:32.331291+00:00",
+      "discovered_at": "2026-12-23T13:29:24.101072+00:00",
       "status": "needs_verification"
     },
     {
@@ -3710,7 +3758,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:52.226998+00:00",
+      "discovered_at": "2026-12-23T13:28:46.111268+00:00",
       "status": "needs_verification"
     },
     {
@@ -3733,7 +3781,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:40.395047+00:00",
+      "discovered_at": "2026-12-23T13:28:35.687498+00:00",
       "status": "needs_verification"
     },
     {
@@ -3756,7 +3804,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:35.405597+00:00",
+      "discovered_at": "2026-12-23T13:28:30.572015+00:00",
       "status": "needs_verification"
     },
     {
@@ -3779,7 +3827,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:52.654637+00:00",
+      "discovered_at": "2026-12-23T13:28:45.969089+00:00",
       "status": "needs_verification"
     },
     {
@@ -3802,7 +3850,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:05.921835+00:00",
+      "discovered_at": "2026-12-23T13:27:06.630651+00:00",
       "status": "needs_verification"
     },
     {
@@ -3825,7 +3873,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:30.859952+00:00",
+      "discovered_at": "2026-12-23T13:29:22.941142+00:00",
       "status": "needs_verification"
     },
     {
@@ -3848,7 +3896,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:38.077048+00:00",
+      "discovered_at": "2026-12-23T13:28:33.391944+00:00",
       "status": "needs_verification"
     },
     {
@@ -3871,7 +3919,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:23.906953+00:00",
+      "discovered_at": "2026-12-23T13:27:23.332055+00:00",
       "status": "needs_verification"
     },
     {
@@ -3894,7 +3942,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:10.544874+00:00",
+      "discovered_at": "2026-12-23T13:27:11.774348+00:00",
       "status": "needs_verification"
     },
     {
@@ -3917,7 +3965,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:53.331341+00:00",
+      "discovered_at": "2026-12-23T13:28:47.380656+00:00",
       "status": "needs_verification"
     },
     {
@@ -3940,7 +3988,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:25.941109+00:00",
+      "discovered_at": "2026-12-23T13:29:19.233014+00:00",
       "status": "needs_verification"
     },
     {
@@ -3963,7 +4011,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:32.615701+00:00",
+      "discovered_at": "2026-12-23T13:27:31.082031+00:00",
       "status": "needs_verification"
     },
     {
@@ -3986,7 +4034,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:17.498534+00:00",
+      "discovered_at": "2026-12-23T13:27:17.745717+00:00",
       "status": "needs_verification"
     },
     {
@@ -4009,7 +4057,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:44.989089+00:00",
+      "discovered_at": "2026-12-23T13:28:39.822391+00:00",
       "status": "needs_verification"
     },
     {
@@ -4032,7 +4080,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:34.947342+00:00",
+      "discovered_at": "2026-12-23T13:29:26.089035+00:00",
       "status": "needs_verification"
     },
     {
@@ -4055,7 +4103,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:19.922401+00:00",
+      "discovered_at": "2026-12-23T13:27:20.043593+00:00",
       "status": "needs_verification"
     },
     {
@@ -4078,7 +4126,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:18.173885+00:00",
+      "discovered_at": "2026-12-23T13:27:18.108598+00:00",
       "status": "needs_verification"
     },
     {
@@ -4101,7 +4149,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:17.281623+00:00",
+      "discovered_at": "2026-12-23T13:27:17.355058+00:00",
       "status": "needs_verification"
     },
     {
@@ -4124,7 +4172,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:18.835946+00:00",
+      "discovered_at": "2026-12-23T13:27:17.148698+00:00",
       "status": "needs_verification"
     },
     {
@@ -4147,7 +4195,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:17.949719+00:00",
+      "discovered_at": "2026-12-23T13:27:17.919766+00:00",
       "status": "needs_verification"
     },
     {
@@ -4170,7 +4218,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:27.557304+00:00",
+      "discovered_at": "2026-12-23T13:28:23.485831+00:00",
       "status": "needs_verification"
     },
     {
@@ -4193,7 +4241,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:44.436502+00:00",
+      "discovered_at": "2026-12-23T13:28:39.447701+00:00",
       "status": "needs_verification"
     },
     {
@@ -4216,7 +4264,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:47.246457+00:00",
+      "discovered_at": "2026-12-23T13:28:41.468216+00:00",
       "status": "needs_verification"
     },
     {
@@ -4239,30 +4287,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:19.663990+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Free online courses focus on sustainable urban planning - UNEP - UN Environment Programme",
-      "source": "Google News - Online Training",
-      "publisher_name": "UNEP - UN Environment Programme",
-      "publisher_url": "https://www.unep.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGxYaUw0WUtncEJUTWQwTEpNcmRxODltU1JPLXdBSm0wX3hiazNPdUl1bkpmVERIczIydWhsTHpNYjdYXzhiV2lzZWhwczRfSHE3WUJGMktsaHM4WWg4UHg5ZWZoUHJ3cUI1Q01SMjZxbEdXcVhYXzNVU0R1ZHlpckVQVHU0TkR6YmlPaXF0RmNzSDVmaHNfek43SkZtUlRyU2VlS25hZUY3MGlTTUhYeWVhdw?oc=5",
-      "resolved_url": "https://www.unep.org/en/news-and-stories/technical-highlight/free-online-courses-focus-sustainable-urban-planning",
-      "article_url": "https://www.unep.org/en/news-and-stories/technical-highlight/free-online-courses-focus-sustainable-urban-planning",
-      "source_url": "https://www.unep.org/en/news-and-stories/technical-highlight/free-online-courses-focus-sustainable-urban-planning",
-      "published": "2023-09-25T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:48.550081+00:00",
+      "discovered_at": "2026-12-23T13:27:19.429448+00:00",
       "status": "needs_verification"
     },
     {
@@ -4285,30 +4310,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:31.314739+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "UW students take on summer internships worldwide, from Colombia to South Africa - UW–Madison News",
-      "source": "Google News - Global Internships",
-      "publisher_name": "UW–Madison News",
-      "publisher_url": "https://news.wisc.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDAxUDBONkJVMERLQy16X0VqRmVWNWVSNkJXQTUxWkNuSVpWdVdoTXFYNWlzVVRqY3hFcUpPMmlCdllxS3F4LUp1NjVQN3FkUlpfWUc4NDRsSHdQTmhUNGFWUlJ5ZWk0RnhXX1ZoMGpDaVdKNWxJeDBWNmJxcFJENHotUWRFUnJ4M3gwdTZDek1UYzV0MjFRSWJaOTVEd013LWE4?oc=5",
-      "resolved_url": "https://news.wisc.edu/uw-students-take-on-summer-internships-worldwide-from-colombia-to-south-africa",
-      "article_url": "https://news.wisc.edu/uw-students-take-on-summer-internships-worldwide-from-colombia-to-south-africa",
-      "source_url": "https://news.wisc.edu/uw-students-take-on-summer-internships-worldwide-from-colombia-to-south-africa",
-      "published": "2023-08-22T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "summer internship",
-        "summer internships",
-        "students",
-        "worldwide"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:41.475607+00:00",
+      "discovered_at": "2026-12-23T13:29:23.374957+00:00",
       "status": "needs_verification"
     },
     {
@@ -4331,7 +4333,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:47.127330+00:00",
+      "discovered_at": "2026-12-23T13:27:44.905977+00:00",
       "status": "needs_verification"
     },
     {
@@ -4354,30 +4356,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:32.833088+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Top 10 UK scholarships for international students 2022-2023 - businesscloud.co.uk",
-      "source": "Google News - Global Fellowships and Grants",
-      "publisher_name": "businesscloud.co.uk",
-      "publisher_url": "https://businesscloud.co.uk/",
-      "news_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV281NkJxNE9DaHY0eU1FMTdrU3piYzJPeHlPODE1MllpdklMak5RT0dSVi0yWkxVTmF3UG8ydDZ4M2pQZkxjUWhtWEk1U2JrYWpVajlocGw0bndiWEQ3Wk55WXd3d2Q2UVhqeEhId0M2M0R1VHE3dnpELUo3Qko5LXBKN2ZUWEIxZTJ0MmFKdlZFRXJHQTRrZQ?oc=5",
-      "resolved_url": "https://businesscloud.co.uk/news/top-10-uk-scholarships-for-international-students-2022-2023",
-      "article_url": "https://businesscloud.co.uk/news/top-10-uk-scholarships-for-international-students-2022-2023",
-      "source_url": "https://businesscloud.co.uk/news/top-10-uk-scholarships-for-international-students-2022-2023",
-      "published": "2022-10-20T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:29.417856+00:00",
+      "discovered_at": "2026-12-23T13:29:24.508919+00:00",
       "status": "needs_verification"
     },
     {
@@ -4400,7 +4379,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:57.852469+00:00",
+      "discovered_at": "2026-12-23T13:28:51.265619+00:00",
       "status": "needs_verification"
     },
     {
@@ -4423,7 +4402,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:40.851149+00:00",
+      "discovered_at": "2026-12-23T13:28:36.140519+00:00",
       "status": "needs_verification"
     },
     {
@@ -4446,7 +4425,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:33.479883+00:00",
+      "discovered_at": "2026-12-23T13:28:28.931667+00:00",
       "status": "needs_verification"
     },
     {
@@ -4469,29 +4448,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:33.064599+00:00",
+      "discovered_at": "2026-12-23T13:28:28.368855+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Hungary Government Scholarships 2027/2028 for Ghanaian Students: Undergraduate, Master's and PhD Funding - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
+      "title": "Fully Funded MBZUAI Global Research Internship 2027 in UAE | Undergraduate and Master's Students from All Nationalities Eligible - Global South Opportunities",
+      "source": "Google News - Global Internships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lTi0xaVF1Z2MydHdLTm5qUjBFWVJXanpEcHVxcldBakdkNGdZT3hCMF9aSnZlbU9tYmdQQ3ZxUC0tM0F6UjJId3RlR05IVEJTblNQLVF6RTViNXFUbE1FLVVoY2toZmV6NWc?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/22/ships",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/22/ships",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/22/ships",
-      "published": "2026-12-22T09:42:05+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DUGRqZGFoUjUyQmt6QmEyNmVGbXFxTlZzSFhyZW5UWWNKejJMZTFObFJ5RndUdDJRWXRZZ2d6UkdlS2hRVG1rVHRoUGM5aG10NTdMSk9lRi1ETHVMa3ltMEZDdmNTZkFlTjl3?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
+      "published": "2026-12-22T22:22:18+00:00",
       "matched_keywords": [
-        "scholarship",
-        "scholarships",
+        "fully funded",
+        "internship",
         "students",
         "global",
         "undergraduate"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:43.379815+00:00",
+      "discovered_at": "2026-12-23T13:27:34.165401+00:00",
       "status": "needs_verification"
     },
     {
@@ -4513,29 +4492,51 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:44.723311+00:00",
+      "discovered_at": "2026-12-23T13:26:47.114868+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Fully Funded MBZUAI Global Research Internship 2027 in UAE | Undergraduate and Master's Students from All Nationalities Eligible - Global South Opportunities",
+      "title": "Electricity jobs surge even as global energy employment growth slows amid economic and geopolitical uncertainty - IEA - International Energy Agency",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "IEA - International Energy Agency",
+      "publisher_url": "https://www.iea.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWGQ0MDAtRmMwZFViTlNfRlVpbjg1LVlMdGxVVGQtbU9wb21mbVhoWkpWVjNSbnl4WmYxZmxPdkxHN0NBb3pOZ2FUVlhYQ3F4RXZGX3FDTEVFYTFPQ0phcDZRSE9JTkJ4ZDF5bnliRXBIVUZsS3FiY2VZUFQwN0NmLXdVcXFNOEZNaV9XV1oyamEzNW01TW4ydjZHa1V4eUdyMlNjLWt3a1I1dDBJOVZUN3FwYk5SR0xFcW1JcTJQN2FrOUZFc2xzSFBpZ1hGcE5LOEE?oc=5",
+      "resolved_url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty",
+      "article_url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty",
+      "source_url": "https://www.iea.org/news/electricity-jobs-surge-even-as-global-energy-employment-growth-slows-amid-economic-and-geopolitical-uncertainty",
+      "published": "2026-12-15T06:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "employment",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:28:05.658335+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Apply for the OIST Research Internship 2027 in Japan: International Research Opportunity for Undergraduate and Master's Students - Global South Opportunities",
       "source": "Google News - Global Internships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DUGRqZGFoUjUyQmt6QmEyNmVGbXFxTlZzSFhyZW5UWWNKejJMZTFObFJ5RndUdDJRWXRZZ2d6UkdlS2hRVG1rVHRoUGM5aG10NTdMSk9lRi1ETHVMa3ltMEZDdmNTZkFlTjl3?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
-      "published": "2026-12-10T08:00:00+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYmo2MzRjVlJSMzhhd1BlX0xMWW9URmowYUxZY1FCYW5NZVg0UGdOTl9GeUVCSEtGTEJJdGRwVWVZaWhMOEFud0ZVczh4SVVsMENGUTVTYVNveWEyTnd0X295M3FwejZRdm93?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/11/oist-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/11/oist-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/11/oist-2",
+      "published": "2026-12-11T14:04:04+00:00",
       "matched_keywords": [
-        "fully funded",
         "internship",
         "students",
+        "international",
         "global",
         "undergraduate"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:35.184998+00:00",
+      "discovered_at": "2026-12-23T13:27:35.753836+00:00",
       "status": "needs_verification"
     },
     {
@@ -4557,51 +4558,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:58.989451+00:00",
+      "discovered_at": "2026-12-23T13:28:52.310100+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "University of Alabama International Scholarships 2027: Up to Full Tuition Plus Housing for Outstanding Students - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
+      "title": "The Nature Conservancy is Hiring Senior Technical Policy Associate – Remote Jobs in the UK, USA, South Africa, Germany and Belgium - Global South Opportunities",
+      "source": "Google News - Remote Jobs",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtbjNyQzRSRE5Zd05NUFJaZzh6b0FrMjBzYmNnYnJpT0NSOFlRWS1RQW1KVTV4WWEyVkVrdXg1TmxXYmpuVnowWWZoVnl1YkJRaEpFX1lBeFBQYV9lVjFvYV9VUG00SWNYX0JrWF9SbHZtd005?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/25/university-54",
-      "article_url": "https://www.globalsouthopportunities.com/2026/11/25/university-54",
-      "source_url": "https://www.globalsouthopportunities.com/2026/11/25/university-54",
-      "published": "2026-11-25T08:00:00+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfZXVXeUhhYWpObkNhX002X0Q2TUJFVFRUS09GZW9MR0VoRjd6V28tRWxVUE5jdFZ0NGNJLVN4U1B3cHdOdHJZM2JIdXZPcXJod1N0dWNoYzk1bm5ZMm1zZ0hfekZJOUExWTczQy1vQQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/04/policy-26",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/04/policy-26",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/04/policy-26",
+      "published": "2026-12-04T08:00:00+00:00",
       "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
-        "international",
+        "job",
+        "jobs",
+        "remote job",
+        "remote jobs",
         "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:48.397992+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "DAAD In-Country/In-Region Scholarships 2026: Fully Funded Master's and PhD Opportunities for Sub-Saharan African Students - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9abnRsWTdlbFU1MkFmN3Nid0F6dDl6Vk9nM1RwT3pHazRrVzh1eU0zaDA5OUJ0VkJKM0I1bmRvRkNPOFhIdmNTemNVc2lrSDZpTWRXZS15Y09RNFdkZGFUYjBzU01wT2dGbWVNbg?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/20/daad-19",
-      "article_url": "https://www.globalsouthopportunities.com/2026/11/20/daad-19",
-      "source_url": "https://www.globalsouthopportunities.com/2026/11/20/daad-19",
-      "published": "2026-11-20T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:00.738153+00:00",
+      "discovered_at": "2026-12-23T13:27:58.788730+00:00",
       "status": "needs_verification"
     },
     {
@@ -4623,29 +4602,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:56.595458+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Simons Foundation and Flatiron Institute Careers 2026: Exciting Research and Employment Opportunities Worldwide - Global South Opportunities",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00bEdwcTh6Y3NGOGdwY21WV2l6b05BaTJiai0tZlgtcTZ4YllWQkhrZ2hTMXY1azVaSVBaWTd6Rk1Rdm9kaWE4MDlFT2hyaERSbVlMMEI0Y1hkZnpOMEIzNk9qN1pEOVR4V3RZ?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/14/simons",
-      "article_url": "https://www.globalsouthopportunities.com/2026/11/14/simons",
-      "source_url": "https://www.globalsouthopportunities.com/2026/11/14/simons",
-      "published": "2026-11-14T08:00:00+00:00",
-      "matched_keywords": [
-        "career",
-        "careers",
-        "employment",
-        "worldwide",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:11.888503+00:00",
+      "discovered_at": "2026-12-23T13:26:57.810750+00:00",
       "status": "needs_verification"
     },
     {
@@ -4667,7 +4624,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:54.910145+00:00",
+      "discovered_at": "2026-12-23T13:27:50.490993+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Free UN Diploma in Freshwater Resources: Complete 3 Online Courses and Earn an InforMEA Diploma - Global South Opportunities",
+      "source": "Google News - Free Online Courses",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kWEhRRDJnMGdlTFJWR1dxdFR6YUxNLTZfbFUtaW1VamNWamlHcmRYNzcwb0RyNjFjQWhXYktFTE5rcTVreUQzU3RBZGxzQ0Z0TTlDblBINzJFUUtHOW9kTDFHV0RuN1dQZ1hzSQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/11/diploma",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/11/diploma",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/11/diploma",
+      "published": "2026-11-11T08:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "online course",
+        "online courses",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:28:26.254271+00:00",
       "status": "needs_verification"
     },
     {
@@ -4689,7 +4668,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:59.623318+00:00",
+      "discovered_at": "2026-12-23T13:28:52.995851+00:00",
       "status": "needs_verification"
     },
     {
@@ -4711,7 +4690,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:54.910490+00:00",
+      "discovered_at": "2026-12-23T13:26:55.825966+00:00",
       "status": "needs_verification"
     },
     {
@@ -4733,7 +4712,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:09.018924+00:00",
+      "discovered_at": "2026-12-23T13:28:04.181817+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "University of Alabama International Scholarships 2027: Up to Full Tuition Plus Housing for Outstanding Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtbjNyQzRSRE5Zd05NUFJaZzh6b0FrMjBzYmNnYnJpT0NSOFlRWS1RQW1KVTV4WWEyVkVrdXg1TmxXYmpuVnowWWZoVnl1YkJRaEpFX1lBeFBQYV9lVjFvYV9VUG00SWNYX0JrWF9SbHZtd005?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/25/university-54",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/25/university-54",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/25/university-54",
+      "published": "2026-11-02T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:26:51.614218+00:00",
       "status": "needs_verification"
     },
     {
@@ -4755,7 +4756,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:28.538753+00:00",
+      "discovered_at": "2026-12-23T13:27:27.690439+00:00",
       "status": "needs_verification"
     },
     {
@@ -4777,7 +4778,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:36.058407+00:00",
+      "discovered_at": "2026-12-23T13:27:34.691050+00:00",
       "status": "needs_verification"
     },
     {
@@ -4799,7 +4800,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:55.361219+00:00",
+      "discovered_at": "2026-12-23T13:27:50.089606+00:00",
       "status": "needs_verification"
     },
     {
@@ -4821,7 +4822,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:53.828189+00:00",
+      "discovered_at": "2026-12-23T13:26:54.928385+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Save the Children Jobs and Internships Around the World October 2026 - Global South Opportunities",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DU0pIZHpsbzUzRGIxQUtHT0ZUdldhWTFZNDFFUEFBS2pENG1ZbFhubE8wbXpXUjZyRzVxM3diUUh6SFhGUTE1UnVRS18takx6S0VHdXRjb0k3Nlc3M0I2aEpNZWctaHdUTG9N?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/10/06/save-8",
+      "article_url": "https://www.globalsouthopportunities.com/2026/10/06/save-8",
+      "source_url": "https://www.globalsouthopportunities.com/2026/10/06/save-8",
+      "published": "2026-10-06T07:00:00+00:00",
+      "matched_keywords": [
+        "internship",
+        "internships",
+        "job",
+        "jobs",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:28:12.563692+00:00",
       "status": "needs_verification"
     },
     {
@@ -4843,7 +4866,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:59.217963+00:00",
+      "discovered_at": "2026-12-23T13:27:00.460461+00:00",
       "status": "needs_verification"
     },
     {
@@ -4865,7 +4888,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:38.920612+00:00",
+      "discovered_at": "2026-12-23T13:28:34.229637+00:00",
       "status": "needs_verification"
     },
     {
@@ -4887,7 +4910,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:49.841970+00:00",
+      "discovered_at": "2026-12-23T13:27:46.570118+00:00",
       "status": "needs_verification"
     },
     {
@@ -4909,7 +4932,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:53.798749+00:00",
+      "discovered_at": "2026-12-23T13:27:49.090773+00:00",
       "status": "needs_verification"
     },
     {
@@ -4931,7 +4954,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:46.236044+00:00",
+      "discovered_at": "2026-12-23T13:26:47.652338+00:00",
       "status": "needs_verification"
     },
     {
@@ -4953,7 +4976,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:04.609635+00:00",
+      "discovered_at": "2026-12-23T13:27:05.535034+00:00",
       "status": "needs_verification"
     },
     {
@@ -4975,7 +4998,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:22.216389+00:00",
+      "discovered_at": "2026-12-23T13:29:16.706711+00:00",
       "status": "needs_verification"
     },
     {
@@ -4997,7 +5020,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:30.518439+00:00",
+      "discovered_at": "2026-12-23T13:28:26.074456+00:00",
       "status": "needs_verification"
     },
     {
@@ -5019,7 +5042,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:47.573392+00:00",
+      "discovered_at": "2026-12-23T13:26:48.853594+00:00",
       "status": "needs_verification"
     },
     {
@@ -5041,7 +5064,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:55.115064+00:00",
+      "discovered_at": "2026-12-23T13:26:56.079222+00:00",
       "status": "needs_verification"
     },
     {
@@ -5063,7 +5086,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:20.664162+00:00",
+      "discovered_at": "2026-12-23T13:27:20.684327+00:00",
       "status": "needs_verification"
     },
     {
@@ -5085,7 +5108,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:30.296663+00:00",
+      "discovered_at": "2026-12-23T13:28:25.869899+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "CFPs: Women’s Scholarship for International Students 2026 - fundsforNGOs",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "fundsforNGOs",
+      "publisher_url": "https://www2.fundsforngos.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWhQUi16WXJGNEF2X3hwS3ZfSTZJYmNuT1E5d1lkMF9CMEFoUjJyallxSkJieTZDZlNmX3FFU1lWR2gtMmZ4Wks1X1JONFNWRS1FQ0Vob1EyX3RkZ0JQMUhyT3FIZnFyTVB0UHl0bk0zVm9WNjNLczQyUE5zdkc4bFpBcUxLaVZlaXFuMndBNXlsMG9abFBxYUdKME15dTFJ0gGmAUFVX3lxTE5oMjdFSnNfdnZCX3oyWXRrcnM4MWhCTFNRdk1VeGtMWm5ha2pjLVhtaHNfeURLblg2bElUV21xWHlWSjdmUERCcDlWanBLVXhYWEE1UnI2c0xQMjE2WHRyNm94ZE1RSXBlNFVnVkwxUVh3Mll6ajhrUEMxcTZZQUlkSnM4UjFRRGRVWnlEOTNkQWYyRml5Z2pkN3RBWEVjUzNRSGFHSEE?oc=5",
+      "resolved_url": "https://www2.fundsforngos.org/women-gender/cfps-womens-scholarship-for-international-students-2026",
+      "article_url": "https://www2.fundsforngos.org/women-gender/cfps-womens-scholarship-for-international-students-2026",
+      "source_url": "https://www2.fundsforngos.org/women-gender/cfps-womens-scholarship-for-international-students-2026",
+      "published": "2026-08-28T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:09.233201+00:00",
       "status": "needs_verification"
     },
     {
@@ -5107,7 +5152,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:36.276082+00:00",
+      "discovered_at": "2026-12-23T13:27:34.975908+00:00",
       "status": "needs_verification"
     },
     {
@@ -5129,7 +5174,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:42.915754+00:00",
+      "discovered_at": "2026-12-23T13:28:38.270100+00:00",
       "status": "needs_verification"
     },
     {
@@ -5151,7 +5196,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:39.120121+00:00",
+      "discovered_at": "2026-12-23T13:28:34.411866+00:00",
       "status": "needs_verification"
     },
     {
@@ -5173,7 +5218,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:22.818388+00:00",
+      "discovered_at": "2026-12-23T13:27:22.207899+00:00",
       "status": "needs_verification"
     },
     {
@@ -5195,7 +5240,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:31.031032+00:00",
+      "discovered_at": "2026-12-23T13:28:26.451835+00:00",
       "status": "needs_verification"
     },
     {
@@ -5217,7 +5262,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:57.138368+00:00",
+      "discovered_at": "2026-12-23T13:28:50.719229+00:00",
       "status": "needs_verification"
     },
     {
@@ -5239,7 +5284,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:23.242266+00:00",
+      "discovered_at": "2026-12-23T13:27:22.518850+00:00",
       "status": "needs_verification"
     },
     {
@@ -5261,7 +5306,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:27.116048+00:00",
+      "discovered_at": "2026-12-23T13:28:23.161393+00:00",
       "status": "needs_verification"
     },
     {
@@ -5283,7 +5328,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:01.591974+00:00",
+      "discovered_at": "2026-12-23T13:27:59.420788+00:00",
       "status": "needs_verification"
     },
     {
@@ -5305,7 +5350,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:12.094788+00:00",
+      "discovered_at": "2026-12-23T13:28:12.405229+00:00",
       "status": "needs_verification"
     },
     {
@@ -5327,7 +5372,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:03.161388+00:00",
+      "discovered_at": "2026-12-23T13:27:56.479959+00:00",
       "status": "needs_verification"
     },
     {
@@ -5349,7 +5394,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:39.256743+00:00",
+      "discovered_at": "2026-12-23T13:27:33.334277+00:00",
       "status": "needs_verification"
     },
     {
@@ -5371,7 +5416,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:08.417543+00:00",
+      "discovered_at": "2026-12-23T13:27:09.833687+00:00",
       "status": "needs_verification"
     },
     {
@@ -5393,7 +5438,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:23.764462+00:00",
+      "discovered_at": "2026-12-23T13:29:13.263366+00:00",
       "status": "needs_verification"
     },
     {
@@ -5415,7 +5460,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:24.839304+00:00",
+      "discovered_at": "2026-12-23T13:29:15.509234+00:00",
       "status": "needs_verification"
     },
     {
@@ -5437,7 +5482,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:26.997744+00:00",
+      "discovered_at": "2026-12-23T13:29:17.804264+00:00",
       "status": "needs_verification"
     },
     {
@@ -5459,7 +5504,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:37.426777+00:00",
+      "discovered_at": "2026-12-23T13:28:32.658578+00:00",
       "status": "needs_verification"
     },
     {
@@ -5481,7 +5526,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:43.777581+00:00",
+      "discovered_at": "2026-12-23T13:28:38.828029+00:00",
       "status": "needs_verification"
     },
     {
@@ -5503,7 +5548,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:15.836760+00:00",
+      "discovered_at": "2026-12-23T13:27:15.993807+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Enhance Your Knowledge!! 5 Free Environmental Courses With Certificates You Can Complete Online - Global South Opportunities",
+      "source": "Google News - Free Online Courses",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JUThtMlFqcW5PSm1RTVNudWtoQ0N5eWlOS1FHNXRxQ2lIb2htZDR1cHctc0JNLVYzMHoyYTlSYTJ4OFdXNjYyNGl6ZjhINGsybklrZ3NtRmhoMHkyNTlycGtBRElPZG52OU04NjU1UQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2025/12/07/courses-2",
+      "article_url": "https://www.globalsouthopportunities.com/2025/12/07/courses-2",
+      "source_url": "https://www.globalsouthopportunities.com/2025/12/07/courses-2",
+      "published": "2025-12-07T08:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "certificate",
+        "certificates",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:28:36.367074+00:00",
       "status": "needs_verification"
     },
     {
@@ -5525,7 +5592,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:32.101349+00:00",
+      "discovered_at": "2026-12-23T13:29:23.927284+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Which Countries Give 100% Scholarships to Study Abroad? - Y-Axis Overseas Careers",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "Y-Axis Overseas Careers",
+      "publisher_url": "https://www.y-axis.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNY25qc0ZGQ2k4Z1dtUjhLSUprTFNFSVpoQlJzbi1iRXprekplVFRBdmxXNTEyMWxHU1AtczREMENVOFRCdW1xWVpTYnFLaHdMQXZzbE5TcUoxcDZvdVR5dDRzeTVUaGYzOGNobVc3aS1iem9CY3F4SDZ2emEwbzlqSTBGMWFuQnR2cm1VWDZZaVkweDRK?oc=5",
+      "resolved_url": "https://www.y-axis.com/blog/which-countries-give-100-percent-scholarships-to-study-abroad",
+      "article_url": "https://www.y-axis.com/blog/which-countries-give-100-percent-scholarships-to-study-abroad",
+      "source_url": "https://www.y-axis.com/blog/which-countries-give-100-percent-scholarships-to-study-abroad",
+      "published": "2025-11-24T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "career",
+        "careers",
+        "study abroad"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:30.909257+00:00",
       "status": "needs_verification"
     },
     {
@@ -5547,7 +5636,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:13.155084+00:00",
+      "discovered_at": "2026-12-23T13:27:13.508579+00:00",
       "status": "needs_verification"
     },
     {
@@ -5569,7 +5658,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:46.439791+00:00",
+      "discovered_at": "2026-12-23T13:27:44.523732+00:00",
       "status": "needs_verification"
     },
     {
@@ -5591,7 +5680,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:33.049946+00:00",
+      "discovered_at": "2026-12-23T13:29:24.680727+00:00",
       "status": "needs_verification"
     },
     {
@@ -5613,7 +5702,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:49.215603+00:00",
+      "discovered_at": "2026-12-23T13:27:45.889507+00:00",
       "status": "needs_verification"
     },
     {
@@ -5635,7 +5724,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:07.858112+00:00",
+      "discovered_at": "2026-12-23T13:28:03.006250+00:00",
       "status": "needs_verification"
     },
     {
@@ -5657,29 +5746,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:29.111105+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "University of Connecticut Hagan International Scholarship 2025/2026 offers $30,000 for international students in The US- Apply! - After School Africa",
-      "source": "Google News - International Scholarships",
-      "publisher_name": "After School Africa",
-      "publisher_url": "https://www.afterschoolafrica.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ2hwQ3BHWVg0TWMzbkdBU29ma2ZMbnhyOTMtYVJXXzVkY1ROdm56VU9YTkNWSGVlekRxM2Rvb2dBNG9kdVVjZkhlRllsR0JDMDVMZnRXRGlCdFJhZFpqbnRFZ216QUZ1eklfQkFjak9ZV2tucmFjOUZZNmJvVVpSWTA4Sm00Nk1GTkJFTHdTaU52N2NzR19tY2xTUTRab2FXWVpOaEdBdjhXZzU1c3ltLUEyVEFEOXM4VVBQTTlQaGlPcGlPS3FfQWtzRktIWktxdlpHSzJDbER5WFZSUnRHOVN3TmlzbEtIVnhlcERKUHhXT2p6VVUw?oc=5",
-      "resolved_url": "https://www.afterschoolafrica.com/94842/university-of-connecticut-hagan-international-scholarship-2025-2026-offers-30000-for-international-students-in-the-us-apply",
-      "article_url": "https://www.afterschoolafrica.com/94842/university-of-connecticut-hagan-international-scholarship-2025-2026-offers-30000-for-international-students-in-the-us-apply",
-      "source_url": "https://www.afterschoolafrica.com/94842/university-of-connecticut-hagan-international-scholarship-2025-2026-offers-30000-for-international-students-in-the-us-apply",
-      "published": "2025-02-28T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:17.711754+00:00",
+      "discovered_at": "2026-12-23T13:29:21.385002+00:00",
       "status": "needs_verification"
     },
     {
@@ -5701,7 +5768,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:34.529173+00:00",
+      "discovered_at": "2026-12-23T13:29:25.744556+00:00",
       "status": "needs_verification"
     },
     {
@@ -5723,7 +5790,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:18.387830+00:00",
+      "discovered_at": "2026-12-23T13:27:18.303501+00:00",
       "status": "needs_verification"
     },
     {
@@ -5745,7 +5812,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:31.571955+00:00",
+      "discovered_at": "2026-12-23T13:27:29.381731+00:00",
       "status": "needs_verification"
     },
     {
@@ -5767,7 +5834,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:26.365524+00:00",
+      "discovered_at": "2026-12-23T13:29:19.396782+00:00",
       "status": "needs_verification"
     },
     {
@@ -5789,7 +5856,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:27.579677+00:00",
+      "discovered_at": "2026-12-23T13:29:19.817052+00:00",
       "status": "needs_verification"
     },
     {
@@ -5811,7 +5878,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:10.811199+00:00",
+      "discovered_at": "2026-12-23T13:27:11.600272+00:00",
       "status": "needs_verification"
     },
     {
@@ -5833,7 +5900,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:24.300413+00:00",
+      "discovered_at": "2026-12-23T13:27:23.769458+00:00",
       "status": "needs_verification"
     },
     {
@@ -5855,7 +5922,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:29.760601+00:00",
+      "discovered_at": "2026-12-23T13:29:21.959798+00:00",
       "status": "needs_verification"
     },
     {
@@ -5877,7 +5944,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:19.037103+00:00",
+      "discovered_at": "2026-12-23T13:27:18.991694+00:00",
       "status": "needs_verification"
     },
     {
@@ -5899,7 +5966,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:26.007459+00:00",
+      "discovered_at": "2026-12-23T13:27:25.640939+00:00",
       "status": "needs_verification"
     },
     {
@@ -5921,7 +5988,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:23.691698+00:00",
+      "discovered_at": "2026-12-23T13:27:23.107127+00:00",
       "status": "needs_verification"
     },
     {
@@ -5943,7 +6010,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:31.370673+00:00",
+      "discovered_at": "2026-12-23T13:27:29.537120+00:00",
       "status": "needs_verification"
     },
     {
@@ -5965,7 +6032,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:05.574865+00:00",
+      "discovered_at": "2026-12-23T13:28:01.833235+00:00",
       "status": "needs_verification"
     },
     {
@@ -5987,7 +6054,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:27.737652+00:00",
+      "discovered_at": "2026-12-23T13:27:26.805056+00:00",
       "status": "needs_verification"
     },
     {
@@ -6009,51 +6076,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:56.930919+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Future Jobs: 6 Green Careers Shaping the Next Decade - Global Citizen",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "Global Citizen",
-      "publisher_url": "https://www.globalcitizen.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGVzT2sxejRGLWNtMExoTFpWS3NMcHpKQllYVjEyOHVoTkRVSTJJUEFpSllMWUVmX3Z2NTU5M01vLVN1WnFGODZGQ0xacTRsSnBRbXdhcDNQYnM2RVNrQXg2ekxKWW1JS3BPczFaTmVRa1hycWZ4QXB6VmFVS1NoZVlNLUdZUXVMT09HeGRYSmRKSU14?oc=5",
-      "resolved_url": "https://www.globalcitizen.org/en/content/future-jobs-green-careers-for-young-people-gen-z",
-      "article_url": "https://www.globalcitizen.org/en/content/future-jobs-green-careers-for-young-people-gen-z",
-      "source_url": "https://www.globalcitizen.org/en/content/future-jobs-green-careers-for-young-people-gen-z",
-      "published": "2021-02-23T08:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "career",
-        "careers",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:20.266239+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "You can now access 3,800 Coursera free courses via your university - Study International",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "Study International",
-      "publisher_url": "https://studyinternational.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pY1I5N2V0aDU3R0Z0dzhNN0MzMVd2SFlxanVEU3dTWldrVFBzdUJVcndUMzB6RTRONjRWX0FMMUxaNWFtT2F3Ukk2dDhGNnI3dksyeER3bTNGLW9ZMTZNc2NGbm1UY2d5ZmFlOGtwSzRMYmVL?oc=5",
-      "resolved_url": "https://studyinternational.com/news/coursera-free-courses-covid19",
-      "article_url": "https://studyinternational.com/news/coursera-free-courses-covid19",
-      "source_url": "https://studyinternational.com/news/coursera-free-courses-covid19",
-      "published": "2020-06-10T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "free course",
-        "free courses",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:35.844853+00:00",
+      "discovered_at": "2026-12-23T13:28:50.541960+00:00",
       "status": "needs_verification"
     },
     {
@@ -6075,7 +6098,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:32.810020+00:00",
+      "discovered_at": "2026-12-23T13:28:27.998869+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "EMILDAI Erasmus Mundus Scholarships 2027–2029: Fully Funded Master's Opportunities with €1,400 Monthly Stipend - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jZWFtY0hJbzd5a2trWTdJMWxUQ01YUkUyZER6QmdBNWZONm9HM2RxYWpCU2poeURrUUlRT0FsVUstdVJSTG80VjU3dGZuWGpDemhZSWpyQTFmR3RHSXAzOHRsY3hRazRTZXZ0WQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/23/emildai",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/23/emildai",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/23/emildai",
+      "published": "2026-12-23T07:31:33+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:26:43.919503+00:00",
       "status": "needs_verification"
     },
     {
@@ -6087,7 +6131,7 @@
       "resolved_url": "https://www.globalsouthopportunities.com/2026/12/22/riken",
       "article_url": "https://www.globalsouthopportunities.com/2026/12/22/riken",
       "source_url": "https://www.globalsouthopportunities.com/2026/12/22/riken",
-      "published": "2026-12-22T16:57:21+00:00",
+      "published": "2026-12-22T14:57:21+00:00",
       "matched_keywords": [
         "fully funded",
         "training",
@@ -6096,7 +6140,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:43.168489+00:00",
+      "discovered_at": "2026-12-23T13:26:46.506022+00:00",
       "status": "needs_verification"
     },
     {
@@ -6117,28 +6161,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:45.152481+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Bayes Business School PhD Scholarships 2027 – Funded Doctoral Opportunities in Accounting, Finance and Management - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5pY2RLcDlldDcwVGlHdkZVRGVEZG95Vy1TYXhoQkQxblZNbW1SQ3dQc2F2akhVUFlIZ3BrLWMweVh4WmpXNndDRktNcmNDa3UzRi1jaUQtRUZzaWd5b0JIeWVRNk9OYUM5NXc?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/20/bayes",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/20/bayes",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/20/bayes",
-      "published": "2026-12-20T10:41:17+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "global",
-        "phd scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:45.575364+00:00",
+      "discovered_at": "2026-12-23T13:26:46.944221+00:00",
       "status": "needs_verification"
     },
     {
@@ -6159,7 +6182,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:52.689264+00:00",
+      "discovered_at": "2026-12-23T13:27:48.345561+00:00",
       "status": "needs_verification"
     },
     {
@@ -6180,7 +6203,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:42.696138+00:00",
+      "discovered_at": "2026-12-23T13:28:38.074293+00:00",
       "status": "needs_verification"
     },
     {
@@ -6201,28 +6224,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:47.773461+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Prosper Global Safeguarding and Human Resources Investigator – Africa Region Job 2026: International Humanitarian Career Opportunity - Global South Opportunities",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MZG1haXFYYnBNVW5kQ3hPdm53MjMydnk5YTVHelZ5X3BZb0lPcUtkRlZaakxrVWFDcnlOcFU0QWdkYnlaX0hLZmtQREdwUWtDVFZNdjZTT1ZZMHZERWZ3b0JoMHhfR3hlVlBCWTB3U3NBa2I5Tnc?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
-      "article_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
-      "source_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
-      "published": "2026-11-28T20:32:10+00:00",
-      "matched_keywords": [
-        "job",
-        "career",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:24.601918+00:00",
+      "discovered_at": "2026-12-23T13:26:49.273822+00:00",
       "status": "needs_verification"
     },
     {
@@ -6243,7 +6245,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:21.366805+00:00",
+      "discovered_at": "2026-12-23T13:29:16.530955+00:00",
       "status": "needs_verification"
     },
     {
@@ -6264,7 +6266,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:16.727413+00:00",
+      "discovered_at": "2026-12-23T13:29:04.690856+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Prosper Global Safeguarding and Human Resources Investigator – Africa Region Job 2026: International Humanitarian Career Opportunity - Global South Opportunities",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MZG1haXFYYnBNVW5kQ3hPdm53MjMydnk5YTVHelZ5X3BZb0lPcUtkRlZaakxrVWFDcnlOcFU0QWdkYnlaX0hLZmtQREdwUWtDVFZNdjZTT1ZZMHZERWZ3b0JoMHhfR3hlVlBCWTB3U3NBa2I5Tnc?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
+      "published": "2026-11-21T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "career",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:28:14.215420+00:00",
       "status": "needs_verification"
     },
     {
@@ -6285,7 +6308,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:38.006859+00:00",
+      "discovered_at": "2026-12-23T13:27:39.287646+00:00",
       "status": "needs_verification"
     },
     {
@@ -6306,7 +6329,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:57.641211+00:00",
+      "discovered_at": "2026-12-23T13:28:51.093309+00:00",
       "status": "needs_verification"
     },
     {
@@ -6327,7 +6350,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:07.745567+00:00",
+      "discovered_at": "2026-12-23T13:28:58.563045+00:00",
       "status": "needs_verification"
     },
     {
@@ -6348,7 +6371,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:21.088067+00:00",
+      "discovered_at": "2026-12-23T13:29:13.888791+00:00",
       "status": "needs_verification"
     },
     {
@@ -6369,7 +6392,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:19.756699+00:00",
+      "discovered_at": "2026-12-23T13:29:12.009060+00:00",
       "status": "needs_verification"
     },
     {
@@ -6390,7 +6413,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:06.946091+00:00",
+      "discovered_at": "2026-12-23T13:27:08.176818+00:00",
       "status": "needs_verification"
     },
     {
@@ -6411,7 +6434,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:38.210097+00:00",
+      "discovered_at": "2026-12-23T13:27:38.876562+00:00",
       "status": "needs_verification"
     },
     {
@@ -6432,7 +6455,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:37.833450+00:00",
+      "discovered_at": "2026-12-23T13:28:33.170909+00:00",
       "status": "needs_verification"
     },
     {
@@ -6453,7 +6476,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:21.793798+00:00",
+      "discovered_at": "2026-12-23T13:29:14.312598+00:00",
       "status": "needs_verification"
     },
     {
@@ -6474,7 +6497,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:02.430201+00:00",
+      "discovered_at": "2026-12-23T13:27:03.552041+00:00",
       "status": "needs_verification"
     },
     {
@@ -6495,7 +6518,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:13.473641+00:00",
+      "discovered_at": "2026-12-23T13:29:03.563246+00:00",
       "status": "needs_verification"
     },
     {
@@ -6516,7 +6539,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:37.124939+00:00",
+      "discovered_at": "2026-12-23T13:27:36.521860+00:00",
       "status": "needs_verification"
     },
     {
@@ -6537,28 +6560,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:46.309833+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Cannes Lions Scholarship 2027: 10 Fully Funded International Creative Industry Opportunities - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TTk92LWN5c29PYTA4YXhEZ0lMZFYtbU1FSTc3Nk0zRzM1ZkVLX3dRN0p3NThmcWNZbldjWGwyYWVEb0oxc0RXZDVtRmJqazdERkZPX1lzZDVNWmI1X2ZNMUdkN1hfRThsYV93?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/06/cannes",
-      "article_url": "https://www.globalsouthopportunities.com/2026/11/06/cannes",
-      "source_url": "https://www.globalsouthopportunities.com/2026/11/06/cannes",
-      "published": "2026-11-06T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "fully funded",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:01.602024+00:00",
+      "discovered_at": "2026-12-23T13:28:40.543066+00:00",
       "status": "needs_verification"
     },
     {
@@ -6579,7 +6581,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:34.524119+00:00",
+      "discovered_at": "2026-12-23T13:27:32.827211+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UNICEF Internship 2026 in Italy: This is a Paid, Full-time Artificial Intelligence International Internship Offering a 26-week Opportunity to Gain Practical Experience - Global South Opportunities",
+      "source": "Google News - Global Internships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94QmR6dDlHbXp5ay14MTZwQndUbjRtNDB3dDY5QW0wUkFyb2JjM004dVpYVlpJZXozNHphSFFQdFNKRVVUMHMtTUsxMkF4T2h4X3YtQTVYdmpOWTVoU1I1eVUtUlB1T3Zwd0dhc3ByWQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/05/unicef-95",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/05/unicef-95",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/05/unicef-95",
+      "published": "2026-11-05T08:00:00+00:00",
+      "matched_keywords": [
+        "internship",
+        "international internship",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2026-12-23T13:27:36.382069+00:00",
       "status": "needs_verification"
     },
     {
@@ -6600,7 +6623,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:04.845773+00:00",
+      "discovered_at": "2026-12-23T13:27:05.973023+00:00",
       "status": "needs_verification"
     },
     {
@@ -6621,7 +6644,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:57.068925+00:00",
+      "discovered_at": "2026-12-23T13:27:51.813364+00:00",
       "status": "needs_verification"
     },
     {
@@ -6642,7 +6665,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:45.443692+00:00",
+      "discovered_at": "2026-12-23T13:28:48.429342+00:00",
       "status": "needs_verification"
     },
     {
@@ -6663,7 +6686,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:53.328041+00:00",
+      "discovered_at": "2026-12-23T13:26:54.760567+00:00",
       "status": "needs_verification"
     },
     {
@@ -6684,7 +6707,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:10.979973+00:00",
+      "discovered_at": "2026-12-23T13:29:01.749362+00:00",
       "status": "needs_verification"
     },
     {
@@ -6705,7 +6728,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:48.012956+00:00",
+      "discovered_at": "2026-12-23T13:27:45.277113+00:00",
       "status": "needs_verification"
     },
     {
@@ -6726,7 +6749,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:07:54.248760+00:00",
+      "discovered_at": "2026-12-23T13:26:55.230630+00:00",
       "status": "needs_verification"
     },
     {
@@ -6747,7 +6770,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:07.966271+00:00",
+      "discovered_at": "2026-12-23T13:28:59.102835+00:00",
       "status": "needs_verification"
     },
     {
@@ -6768,7 +6791,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:54.477517+00:00",
+      "discovered_at": "2026-12-23T13:27:50.295938+00:00",
       "status": "needs_verification"
     },
     {
@@ -6789,7 +6812,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:53.588477+00:00",
+      "discovered_at": "2026-12-23T13:27:49.247975+00:00",
       "status": "needs_verification"
     },
     {
@@ -6810,28 +6833,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:22.851157+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "FAMU Study Abroad Fair Connects Students to Global Opportunities - Florida A&M University - FAMU",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "Florida A&M University - FAMU",
-      "publisher_url": "https://news.famu.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT20ybnRzRHVJeTRHRDVFbm82Szd2SThPNUxSQ01xSjlRajVheTlLdmQxUG02RDdSZTZvTFdvdk1sTW96Y2Q1UkEtX2RnUFRhZThaZzlFcnBXUS1td0pFdFBjTE41WmhlTFJiUWVydWRTLWdheVFXRkd6YUpRbzFZWUotNkdRTGhlYWZjb2swbTZiOWJvbzBqNlpSTQ?oc=5",
-      "resolved_url": "https://news.famu.edu/2026/famu-study-abroad-fair-connects-students-to-global-opportunities.php",
-      "article_url": "https://news.famu.edu/2026/famu-study-abroad-fair-connects-students-to-global-opportunities.php",
-      "source_url": "https://news.famu.edu/2026/famu-study-abroad-fair-connects-students-to-global-opportunities.php",
-      "published": "2026-10-07T07:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "study abroad",
-        "global",
-        "global opportunities"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:02.459083+00:00",
+      "discovered_at": "2026-12-23T13:29:18.060314+00:00",
       "status": "needs_verification"
     },
     {
@@ -6852,7 +6854,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:08:21.088071+00:00",
+      "discovered_at": "2026-12-23T13:27:21.111984+00:00",
       "status": "needs_verification"
     },
     {
@@ -6873,7 +6875,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:31.268751+00:00",
+      "discovered_at": "2026-12-23T13:28:26.632417+00:00",
       "status": "needs_verification"
     },
     {
@@ -6894,28 +6896,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:02.932732+00:00",
+      "discovered_at": "2026-12-23T13:28:56.727738+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Emerson Study Abroad Fair highlights global opportunities for students - The Berkeley Beacon",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "The Berkeley Beacon",
-      "publisher_url": "https://berkeleybeacon.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkFUYTl0RGo4Nk8wVzE2THJTS0hMRDdhQlRvSGlFcG9NZ2hNa19kZ2xCcUxzd2lxalNfTDBQM29oWG9HdTNIUlZDZERXNkg5Sl9tdkg1YWZMaFVjc3dUT19VeUM0a0NRbTFlLUIwMkxFS1lmWHl4Q3VjSVppQVNZbGt0dkgxaElTcDRJT0V6Y2JDUWJxWTVNRG9pelFjR0U?oc=5",
-      "resolved_url": "https://berkeleybeacon.com/emerson-study-abroad-fair-highlights-global-opportunities-for-students",
-      "article_url": "https://berkeleybeacon.com/emerson-study-abroad-fair-highlights-global-opportunities-for-students",
-      "source_url": "https://berkeleybeacon.com/emerson-study-abroad-fair-highlights-global-opportunities-for-students",
-      "published": "2026-09-24T07:00:00+00:00",
+      "title": "Mars Careers in Kenya & Globally: Explore Global Job Opportunities Across 11 Career Areas - Global South Opportunities",
+      "source": "Google News - Remote Jobs",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BVjgyNWtCMU1SOEJGLVZJSl9wMldEdnVhZWdqekJfY2JIU1lMcmZWN2pGTlhfLTNoV3N4dXU5MF9EYVJzNzRndmV6Z1EzcWpWM1RwTlpLdWpWaEQ0ME9KejVXbS04dHZJQ3o4?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/09/22/mars-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/09/22/mars-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/09/22/mars-2",
+      "published": "2026-09-22T07:00:00+00:00",
       "matched_keywords": [
-        "students",
-        "study abroad",
-        "global",
-        "global opportunities"
+        "job",
+        "career",
+        "careers",
+        "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:06.059311+00:00",
+      "discovered_at": "2026-12-23T13:28:03.245338+00:00",
       "status": "needs_verification"
     },
     {
@@ -6936,28 +6938,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:10:11.941175+00:00",
+      "discovered_at": "2026-12-23T13:29:03.246249+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Landscape Alliance Opens 6 International Career Opportunities Across Kenya, Peru and Global Locations - Global South Opportunities",
-      "source": "Google News - Global Jobs",
+      "title": "Application Guide for the Gates Cambridge Fully Funded International Scholarship Programme 2027: Study in the UK, University of Cambridge - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE43cnNxTXZnbEk3bzJpcjhYQi1MaGV6QjRtVlppemg4d0h0WkY3MkYtN2NmbzRnazNFWmJNZDhVd3MweE1uNEFRMjQyNFJzNmxWNm13OUdtRXkycE9Wc0EwN251TFlEazBnS1J0aDNNdEZMUQ?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/09/19/landscape-2",
-      "article_url": "https://www.globalsouthopportunities.com/2026/09/19/landscape-2",
-      "source_url": "https://www.globalsouthopportunities.com/2026/09/19/landscape-2",
-      "published": "2026-09-19T07:00:00+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBS3ZwZ1l0b01KaGxRWC1CYWVyZ1NXMDJqNHBNc0tKMWtXTER6X2RBRXFnZUNYNlRQWlpNdUl3MVFabk4tbGFyNVE4d2ZDQVB2T2JNWkNyX3A4UE9BUFZDUWc4Zi1jSmNMcXFxaw?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/09/12/gates-3",
+      "article_url": "https://www.globalsouthopportunities.com/2026/09/12/gates-3",
+      "source_url": "https://www.globalsouthopportunities.com/2026/09/12/gates-3",
+      "published": "2026-09-12T07:00:00+00:00",
       "matched_keywords": [
-        "career",
+        "scholarship",
+        "fully funded",
         "international",
-        "global",
-        "career opportunities"
+        "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2026-12-22T21:09:17.238053+00:00",
+      "discovered_at": "2026-12-23T13:26:59.804691+00:00",
       "status": "needs_verification"
     }
   ]
