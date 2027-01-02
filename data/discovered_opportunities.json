@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T14:49:21.725454+00:00",
+  "generated_at": "2027-01-02T13:22:38.106935+00:00",
   "total": 300,
   "discovery_limit": 300,
-  "total_before_limit": 748,
+  "total_before_limit": 738,
   "feed_count": 10,
   "geographic_scope": "global",
   "regional_restriction": null,
@@ -10,10 +10,72 @@
     "resolved_articles": 300,
     "fallback_google_news": 0,
     "publisher_homepage_sources": 0,
-    "resolution_successes": 771,
-    "resolution_failures": 51
+    "resolution_successes": 753,
+    "resolution_failures": 48
   },
   "items": [
+    {
+      "title": "University of Cambridge Harding Distinguished Postgraduate Scholarships 2027–2028 – Fully Funded Scholarships for International Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9NeXdfckJOR2U3YzFiSUxQeWNRdkhScGJjZmQ1LXFtcWZCN2FrS01zWkNDTkx1LVFzRGhFR1F4WnA3ajB3aHJxaU1ENmoyd1VESEtjYTFWa0JmdUdRRDMwR3hKejkydFJWSU1uRnIwWQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/21/harding-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/21/harding-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/21/harding-2",
+      "published": "2026-12-21T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "funded scholarship",
+        "funded scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global",
+        "graduate scholarship",
+        "graduate scholarships",
+        "postgraduate scholarship",
+        "postgraduate scholarships"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:19:47.581280+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Opportunities for Africans: Global Jobs, Fully Funded Scholarships, Fellowships, Internships and Grants - The Voice of Africa",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "The Voice of Africa",
+      "publisher_url": "https://thevoiceofafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1hWQlJ0aTRBb3NMVFdKZjBFSGxhS1dNZHhRSW5DNU5jZGVJS3c3Ul9Pd3JDdzMwdnNhSkI1OV85dDctYmstREpVV00yMTdKVlpHWGZfdnpBbWlweW53QnY5bXNsR0dscmpkd1VxODQtaFdRWHhPMmJrOUNHbFRHcVptTlg5Y0ZtYkhZdjhNb0wwdXhMRnRNZVA1LTc5MEstbUxlbnI5TnM1YmZfYTAyYTRVV1M1dkNrWHpVNnV6ZmFKZlh5bXZkSkhtMEFwSHBmQUIxajRDYw?oc=5",
+      "resolved_url": "https://thevoiceofafrica.com/2026/12/15/opportunities-for-africans-global-jobs-fully-funded-scholarships-fellowships-internships-and-grants",
+      "article_url": "https://thevoiceofafrica.com/2026/12/15/opportunities-for-africans-global-jobs-fully-funded-scholarships-fellowships-internships-and-grants",
+      "source_url": "https://thevoiceofafrica.com/2026/12/15/opportunities-for-africans-global-jobs-fully-funded-scholarships-fellowships-internships-and-grants",
+      "published": "2026-12-15T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "funded scholarship",
+        "funded scholarships",
+        "fellowship",
+        "fellowships",
+        "grant",
+        "grants",
+        "internship",
+        "internships",
+        "job",
+        "jobs",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:19:46.371914+00:00",
+      "status": "needs_verification"
+    },
     {
       "title": "Discover Manaaki New Zealand Government Scholarships 2026/2027 – Fully Funded Scholarships for International Students - Global South Opportunities",
       "source": "Google News - Global Scholarships",
@@ -38,7 +100,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:44.067460+00:00",
+      "discovered_at": "2027-01-02T13:19:54.937668+00:00",
       "status": "needs_verification"
     },
     {
@@ -68,7 +130,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:50.859064+00:00",
+      "discovered_at": "2027-01-02T13:19:59.397167+00:00",
       "status": "needs_verification"
     },
     {
@@ -95,7 +157,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:54.375482+00:00",
+      "discovered_at": "2027-01-02T13:20:01.848308+00:00",
       "status": "needs_verification"
     },
     {
@@ -125,35 +187,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:14.747338+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "FirstRand International Postgraduate Scholarships 2027: Fully Funded Opportunities for South African Students to Study Abroad - Global South Opportunities",
-      "source": "Google News - International Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44SGlJcTROSl9jNmJ1TTZkc1pJSW1pZ1l4aUJpTzF4LWxPNGY4eGstS3RUemNiamlPSXR2Z1JyMnV5UnpSc3Z1MEt3aWFhWkIwbXB1b3BES3Z4RDlwcnlTeG4xb3ljNTBqNWJvSDhqcw?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/07/22/firstrand",
-      "article_url": "https://www.globalsouthopportunities.com/2026/07/22/firstrand",
-      "source_url": "https://www.globalsouthopportunities.com/2026/07/22/firstrand",
-      "published": "2026-07-22T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "study abroad",
-        "international",
-        "global",
-        "graduate scholarship",
-        "graduate scholarships",
-        "postgraduate scholarship",
-        "postgraduate scholarships"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:15.634718+00:00",
+      "discovered_at": "2027-01-02T13:20:17.664386+00:00",
       "status": "needs_verification"
     },
     {
@@ -180,7 +214,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:31.314516+00:00",
+      "discovered_at": "2027-01-02T13:20:28.465876+00:00",
       "status": "needs_verification"
     },
     {
@@ -207,7 +241,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:42.382754+00:00",
+      "discovered_at": "2027-01-02T13:20:37.136109+00:00",
       "status": "needs_verification"
     },
     {
@@ -219,7 +253,7 @@
       "resolved_url": "https://www.globalsouthopportunities.com/2026/12/31/ahrc",
       "article_url": "https://www.globalsouthopportunities.com/2026/12/31/ahrc",
       "source_url": "https://www.globalsouthopportunities.com/2026/12/31/ahrc",
-      "published": "2026-12-31T15:05:29+00:00",
+      "published": "2026-12-31T15:04:54+00:00",
       "matched_keywords": [
         "scholarship",
         "scholarships",
@@ -233,33 +267,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:31.255009+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "DCU Empower PhD Scholarships 2027 in Ireland: Fully Funded Doctoral Opportunities for International Students - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lRVYwNl8xYVNRQk5NaUxfTnpGbzBSQ0FfZXUxWjZ0M0R6MFlnRFc3MXVsaEFja3B1SFZxMkVFbXI4Zkxid3NPOG1wQmt0SDRfQXdSeFF3UU93VlBmajl2M3lZc2pVdnhzdHc?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/17/dcu-4",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/17/dcu-4",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/17/dcu-4",
-      "published": "2026-12-30T18:21:26+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "international students",
-        "international student",
-        "international",
-        "global",
-        "phd scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:32.441632+00:00",
+      "discovered_at": "2027-01-02T13:19:46.971869+00:00",
       "status": "needs_verification"
     },
     {
@@ -285,7 +293,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:06.767770+00:00",
+      "discovered_at": "2027-01-02T13:21:42.657076+00:00",
       "status": "needs_verification"
     },
     {
@@ -311,7 +319,33 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:34.404707+00:00",
+      "discovered_at": "2027-01-02T13:19:48.021285+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "DCU Empower PhD Scholarships 2027 in Ireland: Fully Funded Doctoral Opportunities for International Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lRVYwNl8xYVNRQk5NaUxfTnpGbzBSQ0FfZXUxWjZ0M0R6MFlnRFc3MXVsaEFja3B1SFZxMkVFbXI4Zkxid3NPOG1wQmt0SDRfQXdSeFF3UU93VlBmajl2M3lZc2pVdnhzdHc?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/17/dcu-4",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/17/dcu-4",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/17/dcu-4",
+      "published": "2026-12-17T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global",
+        "phd scholarship"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:19:48.847840+00:00",
       "status": "needs_verification"
     },
     {
@@ -337,33 +371,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:48.896353+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "EDISS Erasmus Mundus Scholarship 2027–2029 – Fully Funded Master's Scholarships in Europe for International Students - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96cUJscHJaaXB0RzdpaGNqNzJIUHJkV3RuWmRzbF9kZ1hSTi0tRWNja0hUaTRiclpWclc3TW5QVEhTSDd6Njk5Si1zZTJkeVdINTcyNXNMenB4MzZyNzBSZG1CVDZEeHNSWEduUmVB?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/03/mundus-7",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/03/mundus-7",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/03/mundus-7",
-      "published": "2026-12-03T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "international students",
-        "international student",
-        "international",
-        "global",
-        "master's scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:41.804560+00:00",
+      "discovered_at": "2027-01-02T13:20:42.240602+00:00",
       "status": "needs_verification"
     },
     {
@@ -389,7 +397,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:37.269179+00:00",
+      "discovered_at": "2027-01-02T13:19:50.310188+00:00",
       "status": "needs_verification"
     },
     {
@@ -415,7 +423,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:56.587333+00:00",
+      "discovered_at": "2027-01-02T13:21:34.218143+00:00",
       "status": "needs_verification"
     },
     {
@@ -441,7 +449,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:47.169489+00:00",
+      "discovered_at": "2027-01-02T13:19:56.951319+00:00",
       "status": "needs_verification"
     },
     {
@@ -467,7 +475,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:42.928330+00:00",
+      "discovered_at": "2027-01-02T13:19:53.892440+00:00",
       "status": "needs_verification"
     },
     {
@@ -493,7 +501,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:51.418639+00:00",
+      "discovered_at": "2027-01-02T13:19:59.785448+00:00",
       "status": "needs_verification"
     },
     {
@@ -519,7 +527,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:46.893063+00:00",
+      "discovered_at": "2027-01-02T13:19:56.739285+00:00",
       "status": "needs_verification"
     },
     {
@@ -545,7 +553,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:57.177596+00:00",
+      "discovered_at": "2027-01-02T13:21:34.425001+00:00",
       "status": "needs_verification"
     },
     {
@@ -571,33 +579,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:36.127007+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "6 Trending Free & Funded Online Courses with Free Certificates You Should Enrol in Right Now: No Degree or Experience Required! - Global South Opportunities",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CZzhWSkttXzljWnpNR1Y2SU5ieXBaRENrS0I2RXFMNkpKNDBXSThzZkRoM2hKVXlmdEdTWXlSLVd0WGlDVENOdXVrQXFpYlhVZUNYWTZvU1E0TEtPU3gydVdGU0tMejZnRHJV?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/08/06/free-8",
-      "article_url": "https://www.globalsouthopportunities.com/2026/08/06/free-8",
-      "source_url": "https://www.globalsouthopportunities.com/2026/08/06/free-8",
-      "published": "2026-08-06T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "certificate",
-        "certificates",
-        "free certificate",
-        "free certificates",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:58.039501+00:00",
+      "discovered_at": "2027-01-02T13:19:49.479536+00:00",
       "status": "needs_verification"
     },
     {
@@ -623,33 +605,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:05.445516+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "University of Verona Launches 104 Fully Funded PhD Scholarships for International Students in Italy - Global South Opportunities",
-      "source": "Google News - Global Fellowships and Grants",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wRE9lM0J1N2VWdUNPb2JxTVIzTFhXLWxtMEhMZFVjN09rVXBCeXVXdGtEX0hVYm9RakZHOGxsYmxBampRam5ybDNTYnc5V1FFOGpaOC1ZaVYzSjdPb3V1M3pqbGFUYVA0OGpR?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/05/15/phd-48",
-      "article_url": "https://www.globalsouthopportunities.com/2026/05/15/phd-48",
-      "source_url": "https://www.globalsouthopportunities.com/2026/05/15/phd-48",
-      "published": "2026-05-15T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "international students",
-        "international student",
-        "international",
-        "global",
-        "phd scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:36.468230+00:00",
+      "discovered_at": "2027-01-02T13:21:37.375710+00:00",
       "status": "needs_verification"
     },
     {
@@ -675,7 +631,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:17.572019+00:00",
+      "discovered_at": "2027-01-02T13:20:18.921194+00:00",
       "status": "needs_verification"
     },
     {
@@ -701,7 +657,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:08.288472+00:00",
+      "discovered_at": "2027-01-02T13:21:39.253605+00:00",
       "status": "needs_verification"
     },
     {
@@ -727,32 +683,33 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:23.091008+00:00",
+      "discovered_at": "2027-01-02T13:20:22.939951+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Asian Development Bank Institute offers free online courses with certificates - Philippine Canadian Inquirer",
-      "source": "Google News - Online Training",
-      "publisher_name": "Philippine Canadian Inquirer",
-      "publisher_url": "https://canadianinquirer.net/",
-      "news_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDI0ckhvU2NqNFBZNmdLVkZmOHpxdnNyek1na1MtcTNfME9SaFBwUHNVMElnRjZFUDlIUXU2OG1DNExwN3BFUC16NVBNbTNTd2NteU12TlpBVFdXYlBMdjVReWNsVVNLaGEtODdXLWlUS0h4Mlh4MVZwS0ViWFprWlFqNnR2RDNIUTNzMnJzWWtMcDZRN2pIbEpzQzA3SVNocW56ZXhkR25RQW5XbE90aU5RTDBZaVIyTlE?oc=5",
-      "resolved_url": "https://canadianinquirer.net/2026/12/30/asian-development-bank-institute-offers-free-online-courses-with-certificates",
-      "article_url": "https://canadianinquirer.net/2026/12/30/asian-development-bank-institute-offers-free-online-courses-with-certificates",
-      "source_url": "https://canadianinquirer.net/2026/12/30/asian-development-bank-institute-offers-free-online-courses-with-certificates",
-      "published": "2026-12-30T12:56:57+00:00",
+      "title": "Top 10 Fully Funded Scholarships in UK for International Students - After School Africa",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "After School Africa",
+      "publisher_url": "https://www.afterschoolafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXR1Z3hxaWphTDNFMUpLNUk0R3ZNVkMwMnM4YU9uT0xXUEFrNzN2MFcybmNEZkVPalNvSjA1ZXNKWFNDQm5xUl9mVF9zSkV6YUhRaUZnaW1INVRRbV9QLWUyR1ZuNDdVWENmVEVtS2FxNm9mUGdKMmpVQUFEZHAzaURRYlhtUlRla3VCUno2bW9LWS1NSVU5X1NKcHFyVmdNWURjdHNGVFJydw?oc=5",
+      "resolved_url": "https://www.afterschoolafrica.com/41165/top-10-fully-funded-scholarships-in-uk-for-international-students",
+      "article_url": "https://www.afterschoolafrica.com/41165/top-10-fully-funded-scholarships-in-uk-for-international-students",
+      "source_url": "https://www.afterschoolafrica.com/41165/top-10-fully-funded-scholarships-in-uk-for-international-students",
+      "published": "2024-05-30T07:00:00+00:00",
       "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses",
-        "certificate",
-        "certificates"
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "funded scholarship",
+        "funded scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:16.107515+00:00",
+      "discovered_at": "2027-01-02T13:20:22.736115+00:00",
       "status": "needs_verification"
     },
     {
@@ -777,7 +734,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:41.185714+00:00",
+      "discovered_at": "2027-01-02T13:19:53.260281+00:00",
       "status": "needs_verification"
     },
     {
@@ -802,7 +759,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:46.616875+00:00",
+      "discovered_at": "2027-01-02T13:19:56.285260+00:00",
       "status": "needs_verification"
     },
     {
@@ -827,7 +784,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:49.165614+00:00",
+      "discovered_at": "2027-01-02T13:20:42.438156+00:00",
       "status": "needs_verification"
     },
     {
@@ -852,7 +809,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:37.573028+00:00",
+      "discovered_at": "2027-01-02T13:19:51.164586+00:00",
       "status": "needs_verification"
     },
     {
@@ -877,32 +834,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:39.094035+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "International internships offer global opportunities for CSU students - Colorado State University",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Colorado State University",
-      "publisher_url": "https://source.colostate.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamN6a3FndG4zY1ZQTEdsU3RKZ2VvenQ2MWs1RkxTaWJCbE5FcGJjemUtSmxCUm1pbEttaVBQTC05MDVGa0pLOE1mbGlmZTBvSUlKTGVQZFFsNi1KOERWb2FuR0FjLU9NaU5tSzU5MktLTWxvdzZJWW9UQnZhakc0Z0syS25naFRNOWRUb2J1akFDcjlNaHlBcHJXUE9leFF6?oc=5",
-      "resolved_url": "https://source.colostate.edu/international-internships-offer-global-opportunities-for-csu-students",
-      "article_url": "https://source.colostate.edu/international-internships-offer-global-opportunities-for-csu-students",
-      "source_url": "https://source.colostate.edu/international-internships-offer-global-opportunities-for-csu-students",
-      "published": "2026-10-15T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "international internship",
-        "international internships",
-        "students",
-        "international",
-        "global",
-        "global opportunities"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:44.371085+00:00",
+      "discovered_at": "2027-01-02T13:19:51.362050+00:00",
       "status": "needs_verification"
     },
     {
@@ -927,7 +859,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:04.523686+00:00",
+      "discovered_at": "2027-01-02T13:20:10.183334+00:00",
       "status": "needs_verification"
     },
     {
@@ -952,7 +884,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:51.134501+00:00",
+      "discovered_at": "2027-01-02T13:20:00.007230+00:00",
       "status": "needs_verification"
     },
     {
@@ -977,7 +909,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:42.643198+00:00",
+      "discovered_at": "2027-01-02T13:19:54.502229+00:00",
       "status": "needs_verification"
     },
     {
@@ -1002,12 +934,12 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:35.555038+00:00",
+      "discovered_at": "2027-01-02T13:19:49.263853+00:00",
       "status": "needs_verification"
     },
     {
       "title": "Erasmus Mundus Joint Masters 2026-2027: Fully Funded Scholarships Open to Students Worldwide - Global South Opportunities",
-      "source": "Google News - Global Fellowships and Grants",
+      "source": "Google News - International Scholarships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
       "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCVk9McGtpUWdHRVFLSDl3cDBkSGJiMVNTZ3N4TGdFVFcxOUFuWlZfYms4eWRwZnJQbGZ3YlB5MmZ1RUxTOGtvMXN6TmtqenlHOUVGSzBlMnEyMEFrTGVmNTZjckY4ZGdnbVlWVk93?oc=5",
@@ -1027,7 +959,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:29.397382+00:00",
+      "discovered_at": "2027-01-02T13:20:10.872392+00:00",
       "status": "needs_verification"
     },
     {
@@ -1052,7 +984,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:53.797292+00:00",
+      "discovered_at": "2027-01-02T13:20:02.071218+00:00",
       "status": "needs_verification"
     },
     {
@@ -1077,7 +1009,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:12.691316+00:00",
+      "discovered_at": "2027-01-02T13:20:16.217481+00:00",
       "status": "needs_verification"
     },
     {
@@ -1102,32 +1034,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:05.374584+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Stanford University Free Online Courses with Certificates 2026 | How to Apply - edugist.org",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "edugist.org",
-      "publisher_url": "https://edugist.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS0YwREtiQzQzaHQ2X2l3S1JiX21vZU9kMVBFeTJfby1UaFFUOVhPU1B1dGwwbFJaRFh2YUM2TlBSeFVvdWw1ZElmRVc2ck9sYVRyd2tlUGt4UWJiWTlwRHktVmRuLUhOcUM5TGhLWHE3QnlldWtvNHBaOFdiSVRTNDVGTmVUeU9KdGJPUEQxMFFjZ1RBNnd1bEdCWlA?oc=5",
-      "resolved_url": "https://edugist.org/stanford-university-free-online-courses-with-certificates-2026-how-to-apply",
-      "article_url": "https://edugist.org/stanford-university-free-online-courses-with-certificates-2026-how-to-apply",
-      "source_url": "https://edugist.org/stanford-university-free-online-courses-with-certificates-2026-how-to-apply",
-      "published": "2026-06-29T11:12:33+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses",
-        "certificate",
-        "certificates"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:06.067672+00:00",
+      "discovered_at": "2027-01-02T13:20:15.139640+00:00",
       "status": "needs_verification"
     },
     {
@@ -1152,32 +1059,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:26.344064+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "SK Global Scholarship Program 2026 at Korea University: Fully Funded for International Students - Global South Opportunities",
-      "source": "Google News - Global Fellowships and Grants",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YT0FRSWUwVVJRanFRUVRTZ2RkelpxTWowOGl6b2lEbUVhLWhScnBsajF1V0RKajE0cXVxWTdqQ3hXOHNXMlRxNGttTHMyNnpsMFBOcFVKeUhuUDVqalpMNjB6azV2MEZvWmVCWA?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/03/20/korea-2",
-      "article_url": "https://www.globalsouthopportunities.com/2026/03/20/korea-2",
-      "source_url": "https://www.globalsouthopportunities.com/2026/03/20/korea-2",
-      "published": "2026-03-20T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "fully funded",
-        "students",
-        "international students",
-        "international student",
-        "global scholarship",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:41.220929+00:00",
+      "discovered_at": "2027-01-02T13:21:56.593325+00:00",
       "status": "needs_verification"
     },
     {
@@ -1202,7 +1084,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:39.548599+00:00",
+      "discovered_at": "2027-01-02T13:20:34.989147+00:00",
       "status": "needs_verification"
     },
     {
@@ -1227,12 +1109,12 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:37.911522+00:00",
+      "discovered_at": "2027-01-02T13:20:33.938682+00:00",
       "status": "needs_verification"
     },
     {
       "title": "Scholarships in Australia Without IELTS 2026: Fully Funded Opportunities for International Students - Global South Opportunities",
-      "source": "Google News - Global Fellowships and Grants",
+      "source": "Google News - International Scholarships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
       "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jbjZReTBfbG0xOWd4SnkyVmdKMTZxb2V0MjdheWM4OGoxNmxEakUzTGp4aXVYY0xzNlFLbnJ3TGotUUNNSktpeVdwVm9Yakwxb0s1M0t3ZzhwTEpFYmlCLUJZaFZZc2FOd3c?oc=5",
@@ -1252,7 +1134,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:41.775701+00:00",
+      "discovered_at": "2027-01-02T13:20:18.284548+00:00",
       "status": "needs_verification"
     },
     {
@@ -1277,7 +1159,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:28.223637+00:00",
+      "discovered_at": "2027-01-02T13:20:27.034577+00:00",
       "status": "needs_verification"
     },
     {
@@ -1302,7 +1184,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:14.766597+00:00",
+      "discovered_at": "2027-01-02T13:22:33.040104+00:00",
       "status": "needs_verification"
     },
     {
@@ -1327,7 +1209,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:31.885520+00:00",
+      "discovered_at": "2027-01-02T13:20:29.332565+00:00",
       "status": "needs_verification"
     },
     {
@@ -1352,7 +1234,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:12.365242+00:00",
+      "discovered_at": "2027-01-02T13:20:15.989259+00:00",
       "status": "needs_verification"
     },
     {
@@ -1377,7 +1259,32 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:22.779883+00:00",
+      "discovered_at": "2027-01-02T13:20:22.527408+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "30+ Fully Funded Masters Scholarships in USA for International Students - After School Africa",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "After School Africa",
+      "publisher_url": "https://www.afterschoolafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM3BpNllDWWN3cXNITnhwcjVwd256S2N3bS1wMVd1VXVyckt4d25aZTlEMjY5YWtiOEFFeHFFZGZuaExFTUNXZERDSWdCd1BPRGVFc283dm92OTZZWTFGeUVERURRUndlUmJZbmR1N0FUeldQX3ZPNEtmTWdSTV9XZTRIZFlaWTh2U2VZQ05lOXlXVktPUnFhUmEwQQ?oc=5",
+      "resolved_url": "https://www.afterschoolafrica.com/40562/masters-scholarships-in-usa-for-international-students",
+      "article_url": "https://www.afterschoolafrica.com/40562/masters-scholarships-in-usa-for-international-students",
+      "source_url": "https://www.afterschoolafrica.com/40562/masters-scholarships-in-usa-for-international-students",
+      "published": "2024-06-12T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "masters scholarship"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:37.971487+00:00",
       "status": "needs_verification"
     },
     {
@@ -1402,7 +1309,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:06.388544+00:00",
+      "discovered_at": "2027-01-02T13:21:41.614446+00:00",
       "status": "needs_verification"
     },
     {
@@ -1427,7 +1334,55 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:00.954428+00:00",
+      "discovered_at": "2027-01-02T13:21:37.170423+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UNICEF Internship Programme 2027: Paid Internships for Students and Recent Graduates Worldwide - Global South Opportunities",
+      "source": "Google News - Global Internships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sOGdQQlRVQ3pBVy11M0o1Q2Q2VnR5UVp4MTBtS0N6U0Z6RTczUDhBRmZpaW1rWGdXMzVqU0thLWp5WlY2OWtYUW93X3lER2hQem44YVJuQ0xwS0hCU2tGSGd3b1VZUDN1djYzemppcw?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2027/01/01/unicef-94",
+      "article_url": "https://www.globalsouthopportunities.com/2027/01/01/unicef-94",
+      "source_url": "https://www.globalsouthopportunities.com/2027/01/01/unicef-94",
+      "published": "2027-01-01T21:02:21+00:00",
+      "matched_keywords": [
+        "internship",
+        "internships",
+        "paid internship",
+        "paid internships",
+        "students",
+        "worldwide",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:38.713868+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Free Online Courses at Laurea University of Applied Sciences in Finland 2027: Study Online for €0 and Earn ECTS Credits - Global South Opportunities",
+      "source": "Google News - Free Online Courses",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kclpKUEYweTBaZHZxNHEzZldqQTRLaUJRdkloSzFuMnpRVllnWE45TVZXdWIyYVNSblVFQzl5cFZ1NXFzdzJMaV9fcE5YMWdoSC03RUlqUXNBOXBobFV4YXRwdzYtOFd4Rl93?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/18/laurea",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/18/laurea",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/18/laurea",
+      "published": "2026-12-30T19:23:52+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "online course",
+        "online courses",
+        "free online course",
+        "free online courses",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:21:42.246164+00:00",
       "status": "needs_verification"
     },
     {
@@ -1451,7 +1406,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:00.393437+00:00",
+      "discovered_at": "2027-01-02T13:20:08.000092+00:00",
       "status": "needs_verification"
     },
     {
@@ -1475,7 +1430,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:32.177772+00:00",
+      "discovered_at": "2027-01-02T13:20:29.795863+00:00",
       "status": "needs_verification"
     },
     {
@@ -1499,7 +1454,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:05.073320+00:00",
+      "discovered_at": "2027-01-02T13:20:10.640596+00:00",
       "status": "needs_verification"
     },
     {
@@ -1523,7 +1478,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:39.702909+00:00",
+      "discovered_at": "2027-01-02T13:19:52.226125+00:00",
       "status": "needs_verification"
     },
     {
@@ -1547,7 +1502,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:39.820804+00:00",
+      "discovered_at": "2027-01-02T13:20:35.200386+00:00",
       "status": "needs_verification"
     },
     {
@@ -1571,7 +1526,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:53.463888+00:00",
+      "discovered_at": "2027-01-02T13:20:02.277634+00:00",
       "status": "needs_verification"
     },
     {
@@ -1579,7 +1534,7 @@
       "source": "Google News - Online Training",
       "publisher_name": "Education Times",
       "publisher_url": "https://www.educationtimes.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMXRhOEpfVkJEdFZrbkFzX2hrUnEzZmpVcVF5ZGRvSC1hbVZLdjhBNkZBQXRBdm9QSEw1U1VIRXJJWE45ZUFDVFp1a2V3UDdoZkx4OHBManBwRzhUbmtNcGRNZUNDeFVjUDBmWm5LUk5aU0YxTkFxeThMTlBnbTl4b0QtYl9tUG9xTFFQRWJza19Uajl1MThnWmVfYjMtczlQenp5MXNjU3AzM1ZBTk1GUHRpN2xxd19oMjA1b2ZyQ213TVMySEFWelFUdlBLVVFnekhsWDkySE8td3duV2NVdnJVUy1RU2JkbEY0elUzQXMxLU9jcFJiMV9faVNSX2lSd2ZNTjd0d3d5S3Y0a0tacXAzU3A1MFNTdVlCQjFKMkFBcmZ1d1A4LXNCUHR6NWxaS1ZBZXdSY0U?oc=5",
+      "news_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPMXRhOEpfVkJEdFZrbkFzX2hrUnEzZmpVcVF5ZGRvSC1hbVZLdjhBNkZBQXRBdm9QSEw1U1VIRXJJWE45ZUFDVFp1a2V3UDdoZkx4OHBManBwRzhUbmtNcGRNZUNDeFVjUDBmWm5LUk5aU0YxTkFxeThMTlBnbTl4b0QtYl9tUG9xTFFQRWJza19Uajl1MThnWmVfYjMtczlQenp5MXNjU3AzM1ZBTk1GUHRpN2xxd19oMjA1b2ZyQ213TVMySEFWelFUdlBLVVFnekhsWDkySE8td3duV2NVdnJVUy1RU2JkbEY0elUzQXMxLU9jcFJiMV9faVNSX2lSd2ZNTjd0d3d5S3Y0a0tacXAzU3A1MFNTdVlCQjFKMkFBcmZ1d1A4LXNCUHR6NWxaS1ZBZXdSY0XSAb4CQVVfeXFMT3BwQVJjdjdBMjBTZXgzc1FKcW1qSGhBVzE0SW4tU0c4ZHRUUXlLVHkxU3YxRnNRdnk0RXFyWV80aVJYZ1k5QzEtQVNFU2k5c0ZQRjE3emhtMThpSlUyay1sYUc3Q1EzRjRwNU1HZklncEpWbmJnTXI5STF6cURKeE55enlxUEV6YW1iTjZaTkp1aERtWFhBVFZVVGt3VEtOTTUwM284NVdQUWs3T0JnLWYweHRxcmtYRkQ5dWVkdGZ1LTJUUXJiSkgxSzBKNHJPdWlFOTg5WTRjTmZZWl9yTkpBX0U2NkdLTnM2TFJBVVpxTFFoNUpUbmFvS1Aybmtpc2swWmxoWWF3YS1LeExMeFAtTUtxZ2hPaFBfdmd4SmtIOWJ3R3NMaDg0d2pQQ1lBTmphV0NtS0ZCVjhMd0tB?oc=5",
       "resolved_url": "https://www.educationtimes.com/learning/iit-madras-offers-free-online-courses-for-class-7-to-12-students-learn-ai-electric-vehicles-and-entrepreneurship-check-eligibility-and-how-to-apply/articleshow/135755389.cms",
       "article_url": "https://www.educationtimes.com/learning/iit-madras-offers-free-online-courses-for-class-7-to-12-students-learn-ai-electric-vehicles-and-entrepreneurship-check-eligibility-and-how-to-apply/articleshow/135755389.cms",
       "source_url": "https://www.educationtimes.com/learning/iit-madras-offers-free-online-courses-for-class-7-to-12-students-learn-ai-electric-vehicles-and-entrepreneurship-check-eligibility-and-how-to-apply/articleshow/135755389.cms",
@@ -1595,7 +1550,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:16.928975+00:00",
+      "discovered_at": "2027-01-02T13:21:49.329610+00:00",
       "status": "needs_verification"
     },
     {
@@ -1619,7 +1574,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:18.720732+00:00",
+      "discovered_at": "2027-01-02T13:21:50.585930+00:00",
       "status": "needs_verification"
     },
     {
@@ -1643,7 +1598,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:20.274405+00:00",
+      "discovered_at": "2027-01-02T13:21:51.412847+00:00",
       "status": "needs_verification"
     },
     {
@@ -1667,7 +1622,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:22.004671+00:00",
+      "discovered_at": "2027-01-02T13:21:52.612944+00:00",
       "status": "needs_verification"
     },
     {
@@ -1691,7 +1646,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:52.597498+00:00",
+      "discovered_at": "2027-01-02T13:20:00.820397+00:00",
       "status": "needs_verification"
     },
     {
@@ -1715,7 +1670,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:55.782043+00:00",
+      "discovered_at": "2027-01-02T13:21:33.272286+00:00",
       "status": "needs_verification"
     },
     {
@@ -1739,7 +1694,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:36.761342+00:00",
+      "discovered_at": "2027-01-02T13:20:33.124480+00:00",
       "status": "needs_verification"
     },
     {
@@ -1763,7 +1718,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:04.796513+00:00",
+      "discovered_at": "2027-01-02T13:20:10.438164+00:00",
       "status": "needs_verification"
     },
     {
@@ -1787,7 +1742,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:35.371652+00:00",
+      "discovered_at": "2027-01-02T13:20:31.884405+00:00",
       "status": "needs_verification"
     },
     {
@@ -1811,7 +1766,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:28.825891+00:00",
+      "discovered_at": "2027-01-02T13:20:27.459827+00:00",
       "status": "needs_verification"
     },
     {
@@ -1835,31 +1790,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:05.072132+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Career platform helps international students find jobs amid immigration restrictions - www.dailyuw.com",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "www.dailyuw.com",
-      "publisher_url": "https://www.dailyuw.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWVlFVklKU1RTRkt4NTNJbWRKZ1JMMXVud0FQOU13ZTM2WTkyTXV2NUQtejk5dzJLWkNKTk5WaC01Z2VtTkpTallCRDZWblhFVnRQZVFlTkcwSWNxOXpaLUxza2taWXZVTHdhQWlZcl90dnJsUkg3d1Y0blRXZTJLazkxU1hscHdPV1ZYM0doRGV5UWN2TlJYNTlVOHhId3VaVEJ0ZjlCbmFaRkZaY2U5SFFDVHAxcGNlakZkdU05Rnh3N0E?oc=5",
-      "resolved_url": "https://www.dailyuw.com/article/career-platform-helps-international-students-find-jobs-amid-immigration-restrictions-20261002",
-      "article_url": "https://www.dailyuw.com/article/career-platform-helps-international-students-find-jobs-amid-immigration-restrictions-20261002",
-      "source_url": "https://www.dailyuw.com/article/career-platform-helps-international-students-find-jobs-amid-immigration-restrictions-20261002",
-      "published": "2026-10-02T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "career",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:52.896263+00:00",
+      "discovered_at": "2027-01-02T13:22:25.975600+00:00",
       "status": "needs_verification"
     },
     {
@@ -1883,7 +1814,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:50.288207+00:00",
+      "discovered_at": "2027-01-02T13:19:59.195959+00:00",
       "status": "needs_verification"
     },
     {
@@ -1907,7 +1838,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:43.519809+00:00",
+      "discovered_at": "2027-01-02T13:19:54.109603+00:00",
       "status": "needs_verification"
     },
     {
@@ -1931,7 +1862,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:55.362451+00:00",
+      "discovered_at": "2027-01-02T13:20:03.424912+00:00",
       "status": "needs_verification"
     },
     {
@@ -1955,7 +1886,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:26.438462+00:00",
+      "discovered_at": "2027-01-02T13:20:25.718542+00:00",
       "status": "needs_verification"
     },
     {
@@ -1979,31 +1910,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:58.327664+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Spark MicroGrants is Hiring 7 New Job Openings, Including Remote Career Opportunities Across Africa - Global South Opportunities",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE02aER4c3pRZHIwY19Vdjc5U3VtVTlIbG5tVjFDQnN0dzRtcjVkTHRGanNnSndSV0tkZ2RsU0NpazV2SXUzeHhFbDRlUk44NldNYWNaakhPN3IxellpTXFlQzhUM3NZUUF1NkE?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/07/01/spark",
-      "article_url": "https://www.globalsouthopportunities.com/2026/07/01/spark",
-      "source_url": "https://www.globalsouthopportunities.com/2026/07/01/spark",
-      "published": "2026-07-01T07:00:00+00:00",
-      "matched_keywords": [
-        "grant",
-        "grants",
-        "job",
-        "career",
-        "remote career",
-        "global",
-        "career opportunities"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:20.917137+00:00",
+      "discovered_at": "2027-01-02T13:21:34.626124+00:00",
       "status": "needs_verification"
     },
     {
@@ -2027,7 +1934,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:14.184388+00:00",
+      "discovered_at": "2027-01-02T13:20:17.204418+00:00",
       "status": "needs_verification"
     },
     {
@@ -2051,7 +1958,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:12.963715+00:00",
+      "discovered_at": "2027-01-02T13:20:12.198406+00:00",
       "status": "needs_verification"
     },
     {
@@ -2075,7 +1982,31 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:42.715493+00:00",
+      "discovered_at": "2027-01-02T13:20:37.358993+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Türkiye Scholarships (Türkiye Bursları) 2027 in Türkiye for International Students (Fully Funded Bachelor’s, Master’s & PhD) - After School Africa",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "After School Africa",
+      "publisher_url": "https://www.afterschoolafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WVjV2d3lsSGswdHJnRUdBRzQ1M0d3bDIxakhmdV8wQ3pQb3VmQXRmdGRQZnU4YzNUTnRXUk56M05XajUzTTVrb0RxOFRJYWlpYUdRdzRRdGNTU0dYOGl1ODFPVXVxMTlJZk0xV1F3?oc=5",
+      "resolved_url": "https://www.afterschoolafrica.com/100427/basari-burs-program",
+      "article_url": "https://www.afterschoolafrica.com/100427/basari-burs-program",
+      "source_url": "https://www.afterschoolafrica.com/100427/basari-burs-program",
+      "published": "2025-10-27T15:09:47+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:23.408851+00:00",
       "status": "needs_verification"
     },
     {
@@ -2099,7 +2030,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:11.705695+00:00",
+      "discovered_at": "2027-01-02T13:21:45.390684+00:00",
       "status": "needs_verification"
     },
     {
@@ -2123,7 +2054,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:03.208234+00:00",
+      "discovered_at": "2027-01-02T13:21:39.045562+00:00",
       "status": "needs_verification"
     },
     {
@@ -2147,31 +2078,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:10.118626+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Hong Kong’s prestigious PhD scholarship supports the brightest international students - Times Higher Education",
-      "source": "Google News - International Scholarships",
-      "publisher_name": "Times Higher Education",
-      "publisher_url": "https://www.timeshighereducation.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVXlfVzJzMUxjcnMzVmc0dTNhTlEyS21JZVNEYjZlZDhpZXljcy1yR0trdlg0dENRN1d2d3ZhNkt4SWIzWTRWWjJrZzBsUkE4ZVpUZW9LTFdtN3J1U2lFUVJUdV9KR1NsTG40OHJQdHNTSjFXcDJqSC1xVnhkYm9fdE01SGNZNlNuNW9tTk5ObW1DQ0ZoWW8xX3NkNUlub0xTWlJfamJZQ0hNYTNnZmRPdnN2eVhnWGNRUmZCWmFNakdEUE9Ca1AzYktwdU5ULS04VW1Xek9tMWRNUFZHY1htUk1FSHU2QTNjVjBGc1VtT0dMMGhwaWhwd25EOFJDZw?oc=5",
-      "resolved_url": "https://www.timeshighereducation.com/student-hub/hong-kong-polytechnic-university-graduate-school/hong-kongs-prestigious-phd-scholarship-supports-brightest-international",
-      "article_url": "https://www.timeshighereducation.com/student-hub/hong-kong-polytechnic-university-graduate-school/hong-kongs-prestigious-phd-scholarship-supports-brightest-international",
-      "source_url": "https://www.timeshighereducation.com/student-hub/hong-kong-polytechnic-university-graduate-school/hong-kongs-prestigious-phd-scholarship-supports-brightest-international",
-      "published": "2025-05-13T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "students",
-        "higher education",
-        "international students",
-        "international student",
-        "international",
-        "phd scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:03.701006+00:00",
+      "discovered_at": "2027-01-02T13:20:14.534911+00:00",
       "status": "needs_verification"
     },
     {
@@ -2195,7 +2102,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:14.309084+00:00",
+      "discovered_at": "2027-01-02T13:21:47.689613+00:00",
       "status": "needs_verification"
     },
     {
@@ -2219,7 +2126,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:03.779760+00:00",
+      "discovered_at": "2027-01-02T13:21:39.650284+00:00",
       "status": "needs_verification"
     },
     {
@@ -2243,7 +2150,31 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:09.428428+00:00",
+      "discovered_at": "2027-01-02T13:21:43.747438+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Global Elim Foundation awards scholarships to international students in Korea - The Korea Times",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "The Korea Times",
+      "publisher_url": "https://www.koreatimes.co.kr/",
+      "news_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWi1oTUJwUGx2ZkJyM2JhSWlyQm5SazhsWExicTE0YjlmaEI1bWlwNm45bENDdFI3RFdzQWxraHp2cGMyR3lycjhIQmpNTHY1NEViQWRuN1VIT1dvLUlEcnZFa18xZHJfbVhfMGUyNDZnU0FmWl93c3hHZ19yVzBXYllKaDlrOEJyUHI5WEY1OG1GUXhIajJ0cG9WYVd2OXhNejlkdGxiamxiN1hnUjBidkRJOEVfMEVKT3ZKcDhqOUFpQUpocEU5RjI2UUh0cGtLRHlTVExB0gHbAUFVX3lxTE1CenJQVXB4WXd2VzZ4bXd4ZHFxdEVRQUJkck85ZmFNcW54VVJmRjBYN3Qzcm9BNnFwZF9DYmZpVGh5dEJxMmdLMl9YcVN6dERlQ3UyNjk0Slg4a3h6TWNPMjBCZnlYX1cydTc5ZU5KSU1QUWRCenRnOTl5R1paUjZGcGI3djZhNEhWYVloaGFPWkJWQ0V5ZVVPMmVnWEJFdHo2QXh5NW5pSmRGNTdNaGM3N3ZETDViMUpLWHF5eF90Y0pHdTZxYVVsYkRXNEs0bXk5dmVJNDVXV0VCbw?oc=5",
+      "resolved_url": "https://www.koreatimes.co.kr/lifestyle/people-events/20250228/global-elim-foundation-awards-scholarships-to-international-students-in-korea",
+      "article_url": "https://www.koreatimes.co.kr/lifestyle/people-events/20250228/global-elim-foundation-awards-scholarships-to-international-students-in-korea",
+      "source_url": "https://www.koreatimes.co.kr/lifestyle/people-events/20250228/global-elim-foundation-awards-scholarships-to-international-students-in-korea",
+      "published": "2025-02-28T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:35.399145+00:00",
       "status": "needs_verification"
     },
     {
@@ -2267,7 +2198,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:22.231452+00:00",
+      "discovered_at": "2027-01-02T13:20:22.129633+00:00",
       "status": "needs_verification"
     },
     {
@@ -2291,31 +2222,31 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:12.005427+00:00",
+      "discovered_at": "2027-01-02T13:21:45.181300+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Edu Brain Overseas placed 1,200 students in international internships - Helping students in employment - ANI News",
-      "source": "Google News - Global Internships",
-      "publisher_name": "ANI News",
-      "publisher_url": "https://www.aninews.in/",
-      "news_url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZGNvZ3RpTklrYTFnamxSTUpqOXpwSVh2QVV1dTlIcU94Tk5NU3haX3ZjS2NZeVhGTEhVWW1mVHdjM21JdmF4dWZYRURmNWxWenlja0NnbzJpS3VnWUU2WHZjVFNyOFg1TzE0a2I3dlB6Q3IzNEplX2sxeDR2NnFKM3BfNFB6N2dIcERINF9lam00aEhkUDJxVC1NcmQ5MUkyUVROWnhyWHkxWFRTSHVxejFRRGtCMldKUDUtX2NLMTFpdVpBMy02MkpHVnRfRWgwbl94WVdwN0FfcG85QndCRzA0dkN5dw?oc=5",
-      "resolved_url": "https://www.aninews.in/news/business/edu-brain-overseas-placed-1200-students-in-international-internships-helping-students-in-employment20241017173140",
-      "article_url": "https://www.aninews.in/news/business/edu-brain-overseas-placed-1200-students-in-international-internships-helping-students-in-employment20241017173140",
-      "source_url": "https://www.aninews.in/news/business/edu-brain-overseas-placed-1200-students-in-international-internships-helping-students-in-employment20241017173140",
-      "published": "2024-10-17T07:00:00+00:00",
+      "title": "30 Fully Funded University Government Scholarships in China for International Students 2025 | How to Apply - After School Africa",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "After School Africa",
+      "publisher_url": "https://www.afterschoolafrica.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSU00MXUxSEJsMzlEOG5TZGZ1MUM2YnJHcHczbFh1VGsxal9TWHpXa2ZMYktNWnN1MFdEWUxBZGU3Tnl5alFEZ2VMeTdwWjM5d0FIX0VRcDUzRUwxWjVwRlJXa1BRQnVVRzZad3lucHJCQXgwUjg0VG5YVGliM3ZNVElraUdOaFZqMENkb2dGVWhSa2otWVBkb1dFellmb2lTc3pxVA?oc=5",
+      "resolved_url": "https://www.afterschoolafrica.com/92714/fully-funded-scholarships-in-china-for-international-students",
+      "article_url": "https://www.afterschoolafrica.com/92714/fully-funded-scholarships-in-china-for-international-students",
+      "source_url": "https://www.afterschoolafrica.com/92714/fully-funded-scholarships-in-china-for-international-students",
+      "published": "2024-12-30T08:00:00+00:00",
       "matched_keywords": [
-        "internship",
-        "internships",
-        "international internship",
-        "international internships",
-        "employment",
+        "scholarship",
+        "scholarships",
+        "fully funded",
         "students",
+        "international students",
+        "international student",
         "international"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:03.066046+00:00",
+      "discovered_at": "2027-01-02T13:20:24.098262+00:00",
       "status": "needs_verification"
     },
     {
@@ -2339,7 +2270,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:16.913888+00:00",
+      "discovered_at": "2027-01-02T13:22:34.414425+00:00",
       "status": "needs_verification"
     },
     {
@@ -2363,7 +2294,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:13.986981+00:00",
+      "discovered_at": "2027-01-02T13:21:47.062786+00:00",
       "status": "needs_verification"
     },
     {
@@ -2387,7 +2318,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:03.496831+00:00",
+      "discovered_at": "2027-01-02T13:21:39.453051+00:00",
       "status": "needs_verification"
     },
     {
@@ -2411,31 +2342,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:40.638585+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Purdue U. Global begins offering free online courses - EdScoop",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "EdScoop",
-      "publisher_url": "https://edscoop.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TX0pLeDJETS1QalByWXpYbWdkdUg1Xy1sbXVkb0ZJejFubmZFZVpxejM1QlM5SVpFVTBNQWt4anZCd05WSndISXFkbGlHY1gwc0YyMC1POEtBalR5N183aXIwY3NpQ3ppQ3ozbS1UcEdNblE?oc=5",
-      "resolved_url": "https://edscoop.com/purdue-university-global-free-online-courses",
-      "article_url": "https://edscoop.com/purdue-university-global-free-online-courses",
-      "source_url": "https://edscoop.com/purdue-university-global-free-online-courses",
-      "published": "2021-06-11T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:01.544528+00:00",
+      "discovered_at": "2027-01-02T13:20:35.612477+00:00",
       "status": "needs_verification"
     },
     {
@@ -2459,31 +2366,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:04.332948+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "CBSE & FB India Offer Free Online Courses for Students & Educators. - The Better India",
-      "source": "Google News - Online Training",
-      "publisher_name": "The Better India",
-      "publisher_url": "https://thebetterindia.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcTBIcFNyQWxDcmM0blp1LWF2RTV6Qjg2Ni1qTXZhd2dmdVYxS2VwQzRvSDJJMkxraTdMRFNFSE9tQTRhMUlKd1lfMF91NW9DeUhSYU5lcm1PRURSRTJFaHYzUWFpaFZaUlJqWGpPRWdhd214Y1c0VlJDb0VIM1FtYUZKWVJtLVRWUm9EVTRucjNDTXY0WWtVdEVPVng1c0lzbm1yN05uYldaeDctWEt2WWw1NWhSZTh5ZzFjY0Y2VHc4Tm1GbnBqTFEtSkZfWHN0d2M3enp0bG5lMnlRQkNIVVFVUkh6SW54czlTajVYdklPOGFS0gH4AUFVX3lxTE9fUW1wOWlDc3hnclJCWXpseWxoRnNIenpKY2hKckZyNmNVMm51bk9EWWo1eW12dHVKZ0FwdDlkQ1FEODZPeEpqRS0td2JfZlBtZFo2QlVBOHk0Vl9RTktMdlVnSVI2cWNfSFJINGN1RTk2Z01TTFcwTkROTjhsb0JpVkRvSFAxRmkzckp2d0Q5ajdVMUN3d0xzbWx6YVByN1p6bjlWTzB4ZzVCbGJxc3NoREdqLWRJSEdZcC1rellSWGg2X3NWN3cwaDhsZWRBNDdaVExBbm9SaU5fUVVReS1oUm1LR056R1pWdXhVd2Y3Q19DbkVyYjlH?oc=5",
-      "resolved_url": "https://thebetterindia.com/231996/cbse-fb-india-free-online-course-details-registration-eligibility-digital-skills-syllabus-augmented-reality-july-bulletin-vid01",
-      "article_url": "https://thebetterindia.com/231996/cbse-fb-india-free-online-course-details-registration-eligibility-digital-skills-syllabus-augmented-reality-july-bulletin-vid01",
-      "source_url": "https://thebetterindia.com/231996/cbse-fb-india-free-online-course-details-registration-eligibility-digital-skills-syllabus-augmented-reality-july-bulletin-vid01",
-      "published": "2020-07-06T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses",
-        "students"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:34.397310+00:00",
+      "discovered_at": "2027-01-02T13:21:40.299096+00:00",
       "status": "needs_verification"
     },
     {
@@ -2507,7 +2390,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:33.234354+00:00",
+      "discovered_at": "2027-01-02T13:22:01.027162+00:00",
       "status": "needs_verification"
     },
     {
@@ -2531,7 +2414,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:00.637346+00:00",
+      "discovered_at": "2027-01-02T13:21:36.917675+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Dalhousie Master's Research Scholarship 2027: $20,000 Funding for Canadian and International Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xcGhDSi1EVk1nbWpsekdVeV9aU0NEU3Z4Q1I0cmZtdWpleEJIYjI5UlpuNFBQek1xc242MXl2LXNkN25OUmNmN3JsWnlKSzRuSHpkXzNsSm0zLVQ5SWJiME5mel8wNXNQUVZkendyTWR2Zw?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/30/dalhousie-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/30/dalhousie-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/30/dalhousie-2",
+      "published": "2026-12-30T20:15:27+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:19:47.794405+00:00",
       "status": "needs_verification"
     },
     {
@@ -2554,7 +2460,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:35.832295+00:00",
+      "discovered_at": "2027-01-02T13:19:52.018512+00:00",
       "status": "needs_verification"
     },
     {
@@ -2577,30 +2483,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:34.946362+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "World Bank Fully Funded Master's Scholarships 2027: Applications, Eligibility and Benefits for African Students - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LRS1oMnF2VHNlXzNIc3FETlBVSTNSZUl6aEQtWGpYUi1TZnNyekk5bFhDMVlLY19mRHBDNVlSazUzYV9lNW9Xd2E5UTZDRU5FbzhKWlVOeWVwNTYzNEZ1WnVKSF9XbnNrUHdhaU5UMFl2QXhY?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/22/world-bank-13",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/22/world-bank-13",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/22/world-bank-13",
-      "published": "2026-12-22T08:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "fully funded",
-        "students",
-        "global",
-        "master's scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:33.833024+00:00",
+      "discovered_at": "2027-01-02T13:19:48.436817+00:00",
       "status": "needs_verification"
     },
     {
@@ -2612,7 +2495,7 @@
       "resolved_url": "https://timesofindia.indiatimes.com/education/study-abroad/want-to-study-abroad-without-an-education-loan-these-fully-funded-scholarships-have-deadlines-approaching-in-january-2027/articleshow/136909753.cms",
       "article_url": "https://timesofindia.indiatimes.com/education/study-abroad/want-to-study-abroad-without-an-education-loan-these-fully-funded-scholarships-have-deadlines-approaching-in-january-2027/articleshow/136909753.cms",
       "source_url": "https://timesofindia.indiatimes.com/education/study-abroad/want-to-study-abroad-without-an-education-loan-these-fully-funded-scholarships-have-deadlines-approaching-in-january-2027/articleshow/136909753.cms",
-      "published": "2026-12-21T05:36:00+00:00",
+      "published": "2026-12-21T08:00:00+00:00",
       "matched_keywords": [
         "scholarship",
         "scholarships",
@@ -2623,30 +2506,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:30.377441+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "IGSR Research Training and Internship 2027: Free Online Research Programme for Students and Early-Career Researchers Worldwide - Global South Opportunities",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXUEpZSlJIZGR4YzRqMlFSWTZYeDQ3Y3hXdlNidVlISUhSOTVyU3FueUtpT1lUTmE1UFpKbnFZQU9rLVdlYzNpQjk1djRjWmdTeVVXQW5XQ1VHUWkyNWdfZ1B2OGlqOUho?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/15/igsr",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/15/igsr",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/15/igsr",
-      "published": "2026-12-15T08:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "career",
-        "training",
-        "students",
-        "worldwide",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:56.878765+00:00",
+      "discovered_at": "2027-01-02T13:19:46.151983+00:00",
       "status": "needs_verification"
     },
     {
@@ -2669,7 +2529,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:26.726605+00:00",
+      "discovered_at": "2027-01-02T13:20:25.965561+00:00",
       "status": "needs_verification"
     },
     {
@@ -2692,7 +2552,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:03.823888+00:00",
+      "discovered_at": "2027-01-02T13:20:43.568193+00:00",
       "status": "needs_verification"
     },
     {
@@ -2715,7 +2575,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:40.293185+00:00",
+      "discovered_at": "2027-01-02T13:19:52.630498+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Pakistan offers 500 fully funded scholarships to Bangladeshi students - The Business Standard",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "The Business Standard",
+      "publisher_url": "https://www.tbsnews.net/",
+      "news_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPU1BkTV80UE96N0F5RURjd1EyUmZPazk4aHpXbVlpN3RaNzBUVXBKbnJFR2VuOEtoRTBybXdTdGtzRjZYclBLRHVXZ0dQNjlOVnNrblEyd0RyLWVYZHJ0ZlJsZW9lWHN6RkxzeGpqdkdIN3puTS1aaG04QUxFRnFzbUVUN0J2WWtyVmhCMGNVSXNjMXF5aU05cVVJanBHMnVmWXpZYklRaUlNOXVsNW12UlItUUtxVWxibDNZ?oc=5",
+      "resolved_url": "https://www.tbsnews.net/bangladesh/education/pakistan-offers-500-fully-funded-scholarships-bangladeshi-students-1619166",
+      "article_url": "https://www.tbsnews.net/bangladesh/education/pakistan-offers-500-fully-funded-scholarships-bangladeshi-students-1619166",
+      "source_url": "https://www.tbsnews.net/bangladesh/education/pakistan-offers-500-fully-funded-scholarships-bangladeshi-students-1619166",
+      "published": "2026-11-30T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "funded scholarship",
+        "funded scholarships",
+        "students"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:05.278083+00:00",
       "status": "needs_verification"
     },
     {
@@ -2738,7 +2621,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:06.856274+00:00",
+      "discovered_at": "2027-01-02T13:22:26.769071+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "What international students should know about the UK job market - Times Higher Education",
+      "source": "Google News - International Student Opportunities",
+      "publisher_name": "Times Higher Education",
+      "publisher_url": "https://www.timeshighereducation.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2pqd2VOVlV5bDBOZ0NGWkg0U2todFFRSkZMMi1mbWQ2NnQ2aEVnV0tNX20tS0JSWWxhaklfZVFLRjBJWHNqUWNsMnhXUG5YMEZUdF9OemJMLXFldVhicFd3Uk5QaE1jN2EzSlR2eml4ZFVpcmcyRGFNOFdDLXRmeE9EVDZOQVZCZF9pdGE5dF9RalBibS0yT1ZrZFROME1kcmM3c1Fuc1N2Um1QQUJlQw?oc=5",
+      "resolved_url": "https://www.timeshighereducation.com/student/advice/what-international-students-should-know-about-uk-job-market",
+      "article_url": "https://www.timeshighereducation.com/student/advice/what-international-students-should-know-about-uk-job-market",
+      "source_url": "https://www.timeshighereducation.com/student/advice/what-international-students-should-know-about-uk-job-market",
+      "published": "2026-11-20T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "students",
+        "higher education",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:22:26.169301+00:00",
       "status": "needs_verification"
     },
     {
@@ -2761,7 +2667,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:51.492652+00:00",
+      "discovered_at": "2027-01-02T13:20:45.502172+00:00",
       "status": "needs_verification"
     },
     {
@@ -2784,7 +2690,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:04.794901+00:00",
+      "discovered_at": "2027-01-02T13:22:25.761451+00:00",
       "status": "needs_verification"
     },
     {
@@ -2807,30 +2713,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:54.627388+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Earn a Free UN Diploma in International Environmental Law and Governance Through 5 Online Courses: Self-paced, No Deadline - Global South Opportunities",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JdW4zeTdTU2lKc0JrbE9QaWlhWFRXRThoenBQZ0EyX08wOTR3SEVyS2piXy1Kb2JONXlBcHY5MGc2QW1UTFhmUThBOW9LM0t4LVRUbGF1cUhhYXJBTm45U2EyUUhBSXhPMTI4?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/11/law-22",
-      "article_url": "https://www.globalsouthopportunities.com/2026/11/11/law-22",
-      "source_url": "https://www.globalsouthopportunities.com/2026/11/11/law-22",
-      "published": "2026-11-11T08:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:58.866639+00:00",
+      "discovered_at": "2027-01-02T13:20:02.703365+00:00",
       "status": "needs_verification"
     },
     {
@@ -2853,7 +2736,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:43.790805+00:00",
+      "discovered_at": "2027-01-02T13:19:54.738569+00:00",
       "status": "needs_verification"
     },
     {
@@ -2876,7 +2759,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:44.936263+00:00",
+      "discovered_at": "2027-01-02T13:20:39.130892+00:00",
       "status": "needs_verification"
     },
     {
@@ -2899,7 +2782,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:44.353637+00:00",
+      "discovered_at": "2027-01-02T13:19:56.539446+00:00",
       "status": "needs_verification"
     },
     {
@@ -2922,30 +2805,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:38.806555+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Inaugural CARE Global Learning Community sends FSU students to South Africa for summer internships - Florida State University News",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Florida State University News",
-      "publisher_url": "https://news.fsu.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOWpqdEVtRndnM2N6Z1Z6cld4MmFYaDRseDgxV0lPaFdPUHdLNXdHUVlXU28wWkliX3Q2UFpWaF9VanZRbTFLVVFXWjZhVFFMS0RaU3JzNjNySlFULTd6QlNCbFNkM3hIeHRpTy1GU1JLendMTzJxM1hRRFdTX3kwUmRiWHpvT3hIWXJzUVJPS1NVVlRzbzhJOTZPdEwzZjVMdTZXY3k4MVg3WTQ3dFlsbWNNZ2ZxS3VlbndmRFBEWjQyeHRBYS0yaWxwNVV4TDhhbkhETGN0Nm1zVk1UZ1U0?oc=5",
-      "resolved_url": "https://news.fsu.edu/news/fsuglobal/2026/10/14/inaugural-care-global-learning-community-sends-fsu-students-to-south-africa-for-summer-internships",
-      "article_url": "https://news.fsu.edu/news/fsuglobal/2026/10/14/inaugural-care-global-learning-community-sends-fsu-students-to-south-africa-for-summer-internships",
-      "source_url": "https://news.fsu.edu/news/fsuglobal/2026/10/14/inaugural-care-global-learning-community-sends-fsu-students-to-south-africa-for-summer-internships",
-      "published": "2026-10-14T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "summer internship",
-        "summer internships",
-        "students",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:45.217478+00:00",
+      "discovered_at": "2027-01-02T13:19:50.930327+00:00",
       "status": "needs_verification"
     },
     {
@@ -2968,7 +2828,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:34.839866+00:00",
+      "discovered_at": "2027-01-02T13:20:31.266880+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Fully Funded PhD at Durham University 2027: 11 Studentships Open to International Students (Apply Before 15 January!) - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GczY3VllpN2JRYkFraHFzTktxeGdsWk5MX1Z3V0VwZEMwME9PM042Wm5Za1ZXMmQzYURtX3BZWVpseHNUSHJEM1NTQms2QkdNQUsxNVo5MEF6VXlhUVI5dzN0V2FITzlhSW4w?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/10/09/durham",
+      "article_url": "https://www.globalsouthopportunities.com/2026/10/09/durham",
+      "source_url": "https://www.globalsouthopportunities.com/2026/10/09/durham",
+      "published": "2026-10-09T07:00:00+00:00",
+      "matched_keywords": [
+        "fully funded",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:04.463450+00:00",
       "status": "needs_verification"
     },
     {
@@ -2991,7 +2874,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:03.425516+00:00",
+      "discovered_at": "2027-01-02T13:22:25.141244+00:00",
       "status": "needs_verification"
     },
     {
@@ -3014,7 +2897,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:40.903101+00:00",
+      "discovered_at": "2027-01-02T13:19:52.826735+00:00",
       "status": "needs_verification"
     },
     {
@@ -3037,7 +2920,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:28.520172+00:00",
+      "discovered_at": "2027-01-02T13:20:27.218314+00:00",
       "status": "needs_verification"
     },
     {
@@ -3060,7 +2943,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:54.586692+00:00",
+      "discovered_at": "2027-01-02T13:21:32.289565+00:00",
       "status": "needs_verification"
     },
     {
@@ -3083,7 +2966,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:54.056438+00:00",
+      "discovered_at": "2027-01-02T13:20:01.637709+00:00",
       "status": "needs_verification"
     },
     {
@@ -3106,7 +2989,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:52.297249+00:00",
+      "discovered_at": "2027-01-02T13:20:00.417056+00:00",
       "status": "needs_verification"
     },
     {
@@ -3129,7 +3012,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:49.184554+00:00",
+      "discovered_at": "2027-01-02T13:19:59.589413+00:00",
       "status": "needs_verification"
     },
     {
@@ -3152,7 +3035,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:18.956839+00:00",
+      "discovered_at": "2027-01-02T13:20:20.389907+00:00",
       "status": "needs_verification"
     },
     {
@@ -3175,7 +3058,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:35.273505+00:00",
+      "discovered_at": "2027-01-02T13:19:46.577262+00:00",
       "status": "needs_verification"
     },
     {
@@ -3198,30 +3081,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:25.924219+00:00",
+      "discovered_at": "2027-01-02T13:20:25.269066+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "8 Ivy League Colleges That Offer Free Online Courses - Money Talks News",
-      "source": "Google News - Online Training",
-      "publisher_name": "Money Talks News",
-      "publisher_url": "https://www.moneytalksnews.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeGdaWTN3OVJvQ1h4N2I5SkFvdDFEeG5kMjJMR0VDTU4wekhZVGRKS0pHYVFNY0tIeUVONEs5S1Q5QjUzY1BJOGtlbFk4UVlYQThkc0dBZlRFTnJSMTBmM1pFc0FmNkNEc1lRM2JvMDlPT2lEVzNRNDgwTFMyeHpfTTZrUl9lWWFxcE9jeXU2ZWNzSjh5UFVOag?oc=5",
-      "resolved_url": "https://www.moneytalksnews.com/slideshows/ivy-league-colleges-that-offer-free-online-courses",
-      "article_url": "https://www.moneytalksnews.com/slideshows/ivy-league-colleges-that-offer-free-online-courses",
-      "source_url": "https://www.moneytalksnews.com/slideshows/ivy-league-colleges-that-offer-free-online-courses",
-      "published": "2026-08-24T07:00:00+00:00",
+      "title": "Japan, South Korea, China & Hong Kong Offers New Opportunities for International Students. Apply Now! - Y-Axis Overseas Careers",
+      "source": "Google News - Study Abroad",
+      "publisher_name": "Y-Axis Overseas Careers",
+      "publisher_url": "https://www.y-axis.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQbEZ3ajgxSTNDMUZXOGpsQU93UTljZGgxTHNUZVF0NWx0MlVINjFaZ0l0ZTdOU1ZNNWFuNm9rNWVxRk1URUdJVnRBTkVybDU4Zk5BcWI2cjFlaWVSNmdsYV9GcDRDeFZGU3VRbWhpdGdfQmxiNTFzR1FNLXZxMmstNFRFSEM0TzRzWDFoVDNaY1g2Q09USzA4bzl6VVhKQ0RjdXphZGFrS0p3enZEcEhEMWhBN3hZaExFRzdyM1RlT01BRTVQWk9jbFNfZ3hicDUydWtSNzV2LXprbDllMk82ZTJ0WF9EZWlVRkdSbW5SNVVRNVYxTVN2cXFuOVQ?oc=5",
+      "resolved_url": "https://www.y-axis.com/news/1-million-international-student-opportunities-across-asia-300k-south-korea-400k-japan-100k-singapore-100k-malaysia-100k-hong-kong-apply-now",
+      "article_url": "https://www.y-axis.com/news/1-million-international-student-opportunities-across-asia-300k-south-korea-400k-japan-100k-singapore-100k-malaysia-100k-hong-kong-apply-now",
+      "source_url": "https://www.y-axis.com/news/1-million-international-student-opportunities-across-asia-300k-south-korea-400k-japan-100k-singapore-100k-malaysia-100k-hong-kong-apply-now",
+      "published": "2026-09-03T06:37:36+00:00",
       "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses"
+        "career",
+        "careers",
+        "students",
+        "international students",
+        "international student",
+        "international"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:25.757891+00:00",
+      "discovered_at": "2027-01-02T13:22:21.602180+00:00",
       "status": "needs_verification"
     },
     {
@@ -3244,7 +3127,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:51.762642+00:00",
+      "discovered_at": "2027-01-02T13:20:44.888292+00:00",
       "status": "needs_verification"
     },
     {
@@ -3267,7 +3150,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:38.523947+00:00",
+      "discovered_at": "2027-01-02T13:20:34.344667+00:00",
       "status": "needs_verification"
     },
     {
@@ -3290,7 +3173,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:43.225911+00:00",
+      "discovered_at": "2027-01-02T13:19:54.305216+00:00",
       "status": "needs_verification"
     },
     {
@@ -3313,12 +3196,12 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:57.634480+00:00",
+      "discovered_at": "2027-01-02T13:20:05.048870+00:00",
       "status": "needs_verification"
     },
     {
       "title": "Georgetown University Offers Merit Scholarships for Master of Global Human Development Students in 2026 - Global South Opportunities",
-      "source": "Google News - International Scholarships",
+      "source": "Google News - Global Fellowships and Grants",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
       "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkNURrRWFCeV9TcHlDSXJMeDBudl9YU2dnR0hUQmxTNkdDMkUzTFJXVzRPNC16dGdoVTByUVBDMzBfYzdsclItRzVhcEJLUGFiMGZkZ0xHaW5naFk0V3NQMkIzV3pLcVIwRXJTTlZFd2VvMS1G?oc=5",
@@ -3336,7 +3219,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:09.841172+00:00",
+      "discovered_at": "2027-01-02T13:20:27.662664+00:00",
       "status": "needs_verification"
     },
     {
@@ -3359,12 +3242,35 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:29.701268+00:00",
+      "discovered_at": "2027-01-02T13:20:27.857687+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "UP Open University offers 25 free online courses - Inquirer.net",
+      "source": "Google News - Online Training",
+      "publisher_name": "Inquirer.net",
+      "publisher_url": "https://newsinfo.inquirer.net/",
+      "news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11QjlhOHR1SGRpQVYzRW1xejF3b1M0MW9PRUg1NVYxdVF3TUdITmtOcjFfZGhpa3BVak9PR2xEVmYtblp0Z2ptSC11d1FYeFptU0hBYnlQRkkxZklablk1ZmJqZ1doVjNyTzFSSlpaVDFSd2s5TTNmcEh1cF_SAYIBQVVfeXFMT3A4Z2JWT0hxc1NkMWRoYVJzaENaa256N0JMc3NlN1pUcVE0WWM4Zm5OcmdmRVAyQkQ2YmU1RmwzNkdkSGhGSkJOVVp6UWNNSkRjOU4tTkFMRm90Z3BUM3VyZ0EydnV5WXpYTkU1VC1jZDNzQ3g2QmJIS2VwMTFERkFHQQ?oc=5",
+      "resolved_url": "https://newsinfo.inquirer.net/2255438/upou-offers-25-free-online-courses",
+      "article_url": "https://newsinfo.inquirer.net/2255438/upou-offers-25-free-online-courses",
+      "source_url": "https://newsinfo.inquirer.net/2255438/upou-offers-25-free-online-courses",
+      "published": "2026-06-30T07:00:00+00:00",
+      "matched_keywords": [
+        "course",
+        "courses",
+        "online course",
+        "online courses",
+        "free online course",
+        "free online courses"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:22:00.019608+00:00",
       "status": "needs_verification"
     },
     {
       "title": "World Vision Home-Based Jobs 2026: Explore Remote NGO Career Opportunities Worldwide - Global South Opportunities",
-      "source": "Google News - Remote Jobs",
+      "source": "Google News - Global Jobs",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
       "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xZ3o2eFZTRXlTd0g5TUs0TExDeGNobVNlTVkwOGRLOWlINWVPMkxGdVRLYk1jYm8yX3VJRUVicl82Q3hzNUNQZUJYRXpxeVg5Q1QyVURsWTl5ak9DTERUMHhVM204N2ROSzhFRlNR?oc=5",
@@ -3382,7 +3288,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:20.619019+00:00",
+      "discovered_at": "2027-01-02T13:21:28.053180+00:00",
       "status": "needs_verification"
     },
     {
@@ -3405,7 +3311,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:19.452224+00:00",
+      "discovered_at": "2027-01-02T13:21:04.526112+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Barriers grow for international students seeking U.S. jobs: The 'American dream ... is collapsing' - CNBC",
+      "source": "Google News - International Student Opportunities",
+      "publisher_name": "CNBC",
+      "publisher_url": "https://www.cnbc.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0FzZ29pb2psUWtNVzktZ1pfRE9VLXZKMDNPSHVLSHQ0MWdkRUF6ODFCVzREUlRmNmNEYV85U2RmUzJHSFJEV1d6YmpkNXBJSjhWeHNpYkw2OVdtU0cwdTlqOXZwNmltNUh5Qk1JbzVIaDZUSl81VF9TOWVLajlLdlNOUjc5WWZpemliV242RW1mVUZ2akYtRnZPeWhPZGczVS05dEJlT0ctN2d1UlphRzNvcjg4SHhSeEFjaNIBwgFBVV95cUxPcEF2TXNZbE14Y2Z6Skk5b3Z0M2hwSjl2TmJCMUtONGJwc2FabWVHeFdYdmN5czZ4Y242WmtVNU5jWWF0aXBNZ2FQTWpJeUJsc2U1MV8zaDJxOGUxUk0yN2Y3NEdidlFLTk4yaHN4VloxeFlzNTJGWnNaZ3BfNFBsQl80REw5Z1NWQVotOEZUQ3ZvQkVZUFB4SVdNOFFnNER1UUNRSVJvZDZSNnZJNi03azZwZ0tfYnF2bkFBZ044dVJrdw?oc=5",
+      "resolved_url": "https://www.cnbc.com/make-it/2026/05/24/for-international-students-seeking-us-jobs-the-american-dream-is-collapsing.html",
+      "article_url": "https://www.cnbc.com/make-it/2026/05/24/for-international-students-seeking-us-jobs-the-american-dream-is-collapsing.html",
+      "source_url": "https://www.cnbc.com/make-it/2026/05/24/for-international-students-seeking-us-jobs-the-american-dream-is-collapsing.html",
+      "published": "2026-05-24T07:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:22:27.798928+00:00",
       "status": "needs_verification"
     },
     {
@@ -3428,7 +3357,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:00.952918+00:00",
+      "discovered_at": "2027-01-02T13:20:07.102233+00:00",
       "status": "needs_verification"
     },
     {
@@ -3451,7 +3380,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:14.872747+00:00",
+      "discovered_at": "2027-01-02T13:21:47.485880+00:00",
       "status": "needs_verification"
     },
     {
@@ -3474,7 +3403,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:07.712090+00:00",
+      "discovered_at": "2027-01-02T13:21:43.062986+00:00",
       "status": "needs_verification"
     },
     {
@@ -3497,7 +3426,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:14.589042+00:00",
+      "discovered_at": "2027-01-02T13:21:47.267271+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Study in New Zealand: Lincoln University International Scholarships 2026 – Fully Funded Opportunities for Global Students - Global South Opportunities",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43Wi1fM25iMWlwOWRQQnZBQkd3bm45eFdLcGNZMWZhVC1qREFXWXZvUmNxbVRNMGJXd2NralZyejIzV0tCU2hXTG1LSU0ySERBall2UWNvN3V0UzJiNUxPQ1AwOWRVRVhzeE4zUHpGemx1dXdNS0VmZA?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/03/09/international-18",
+      "article_url": "https://www.globalsouthopportunities.com/2026/03/09/international-18",
+      "source_url": "https://www.globalsouthopportunities.com/2026/03/09/international-18",
+      "published": "2026-03-09T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:31.673059+00:00",
       "status": "needs_verification"
     },
     {
@@ -3520,7 +3472,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:35.679187+00:00",
+      "discovered_at": "2027-01-02T13:20:32.096687+00:00",
       "status": "needs_verification"
     },
     {
@@ -3543,7 +3495,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:27.016892+00:00",
+      "discovered_at": "2027-01-02T13:20:26.186096+00:00",
       "status": "needs_verification"
     },
     {
@@ -3566,7 +3518,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:31.605146+00:00",
+      "discovered_at": "2027-01-02T13:20:29.597620+00:00",
       "status": "needs_verification"
     },
     {
@@ -3589,7 +3541,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:50.637224+00:00",
+      "discovered_at": "2027-01-02T13:20:45.091086+00:00",
       "status": "needs_verification"
     },
     {
@@ -3612,7 +3564,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:21.626156+00:00",
+      "discovered_at": "2027-01-02T13:20:20.842080+00:00",
       "status": "needs_verification"
     },
     {
@@ -3635,7 +3587,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:19.530809+00:00",
+      "discovered_at": "2027-01-02T13:20:19.396963+00:00",
       "status": "needs_verification"
     },
     {
@@ -3658,7 +3610,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:20.020468+00:00",
+      "discovered_at": "2027-01-02T13:20:19.994930+00:00",
       "status": "needs_verification"
     },
     {
@@ -3681,7 +3633,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:08.173977+00:00",
+      "discovered_at": "2027-01-02T13:22:28.233009+00:00",
       "status": "needs_verification"
     },
     {
@@ -3704,7 +3656,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:18.894604+00:00",
+      "discovered_at": "2027-01-02T13:22:36.097634+00:00",
       "status": "needs_verification"
     },
     {
@@ -3727,7 +3679,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:18.324616+00:00",
+      "discovered_at": "2027-01-02T13:22:35.440548+00:00",
       "status": "needs_verification"
     },
     {
@@ -3750,7 +3702,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:30.118216+00:00",
+      "discovered_at": "2027-01-02T13:21:58.074665+00:00",
       "status": "needs_verification"
     },
     {
@@ -3773,7 +3725,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:12.585145+00:00",
+      "discovered_at": "2027-01-02T13:21:45.835265+00:00",
       "status": "needs_verification"
     },
     {
@@ -3796,7 +3748,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:05.153922+00:00",
+      "discovered_at": "2027-01-02T13:21:41.153867+00:00",
       "status": "needs_verification"
     },
     {
@@ -3819,7 +3771,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:27.791222+00:00",
+      "discovered_at": "2027-01-02T13:21:58.274569+00:00",
       "status": "needs_verification"
     },
     {
@@ -3842,7 +3794,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:02.852991+00:00",
+      "discovered_at": "2027-01-02T13:20:09.042314+00:00",
       "status": "needs_verification"
     },
     {
@@ -3865,7 +3817,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:10.018831+00:00",
+      "discovered_at": "2027-01-02T13:21:43.945609+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "402 international students receive the SI Scholarships - Svenska institutet",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "Svenska institutet",
+      "publisher_url": "https://si.se/",
+      "news_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9kanFKQS13VDlFUnFYUzluSXhadXhrMGZZeThRN1NXR2QtSzlSeUVwTVhVX3JacDltdVdmN0N5ZmxibTM4SE5UZ1otRlItQWQ1OVh6dg?oc=5",
+      "resolved_url": "https://si.se/en/si-scholarship-2025-2026",
+      "article_url": "https://si.se/en/si-scholarship-2025-2026",
+      "source_url": "https://si.se/en/si-scholarship-2025-2026",
+      "published": "2025-04-24T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:28.259549+00:00",
       "status": "needs_verification"
     },
     {
@@ -3888,7 +3863,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:10.394147+00:00",
+      "discovered_at": "2027-01-02T13:20:14.296940+00:00",
       "status": "needs_verification"
     },
     {
@@ -3911,7 +3886,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:30.727648+00:00",
+      "discovered_at": "2027-01-02T13:21:58.728899+00:00",
       "status": "needs_verification"
     },
     {
@@ -3934,7 +3909,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:10.216183+00:00",
+      "discovered_at": "2027-01-02T13:22:29.398466+00:00",
       "status": "needs_verification"
     },
     {
@@ -3957,7 +3932,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:43.306177+00:00",
+      "discovered_at": "2027-01-02T13:20:37.768496+00:00",
       "status": "needs_verification"
     },
     {
@@ -3980,7 +3955,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:18.114050+00:00",
+      "discovered_at": "2027-01-02T13:21:50.790969+00:00",
       "status": "needs_verification"
     },
     {
@@ -4003,7 +3978,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:21.684576+00:00",
+      "discovered_at": "2027-01-02T13:22:37.804005+00:00",
       "status": "needs_verification"
     },
     {
@@ -4026,30 +4001,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:24.887792+00:00",
+      "discovered_at": "2027-01-02T13:20:24.302409+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Top 7 Free Medical Online Courses with Certificates in 2024 - After School Africa",
-      "source": "Google News - Free Online Courses",
+      "title": "15 Most Prestigious Scholarships for International Students - After School Africa",
+      "source": "Google News - International Scholarships",
       "publisher_name": "After School Africa",
       "publisher_url": "https://www.afterschoolafrica.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejBNeXdIZ2JRaHV1OVlYZXlDbVpPSnNTOGdXdTVjc0pkN2loOFNUbjZ5Q09TT1FzS0E5SkpvNlJvSnc1dUVBdzdPR1ZNR0pzU1M2WjM1eXNIa0tYTTdtaDlROU9IZml6clY1M0lHR0tXZzV3M2I0M19nSWVnSF9PTEN3YzNHcDlubGVmQlF2X1hQYUpNcm01NldsUERHa1E1V2c?oc=5",
-      "resolved_url": "https://www.afterschoolafrica.com/81795/top-7-free-medical-online-courses-with-certificates-in-2024",
-      "article_url": "https://www.afterschoolafrica.com/81795/top-7-free-medical-online-courses-with-certificates-in-2024",
-      "source_url": "https://www.afterschoolafrica.com/81795/top-7-free-medical-online-courses-with-certificates-in-2024",
-      "published": "2024-03-20T07:00:00+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNy1KcHUtUkRPZTgwZFdoT3R0RE11U1V5RnZvWVY1eHhjYXNCRngtUHY4ZlV2anhiSGF6ZHRWWWxGQURJMnN2QVlONW95Y2FKUG92SHlkbkdCM1NtLWdZR2hDek56ajRVX2dFQWp3N0dPVWhkQTdYZ2I1cUZzc0VhTQ?oc=5",
+      "resolved_url": "https://www.afterschoolafrica.com/8508/top-full-international-scholarships",
+      "article_url": "https://www.afterschoolafrica.com/8508/top-full-international-scholarships",
+      "source_url": "https://www.afterschoolafrica.com/8508/top-full-international-scholarships",
+      "published": "2024-06-11T07:00:00+00:00",
       "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "certificate",
-        "certificates"
+        "scholarship",
+        "scholarships",
+        "students",
+        "international students",
+        "international student",
+        "international"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:15.163121+00:00",
+      "discovered_at": "2027-01-02T13:20:21.706352+00:00",
       "status": "needs_verification"
     },
     {
@@ -4072,7 +4047,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:56.046918+00:00",
+      "discovered_at": "2027-01-02T13:21:33.079388+00:00",
       "status": "needs_verification"
     },
     {
@@ -4095,7 +4070,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:15.028607+00:00",
+      "discovered_at": "2027-01-02T13:20:17.418195+00:00",
       "status": "needs_verification"
     },
     {
@@ -4118,7 +4093,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:17.520976+00:00",
+      "discovered_at": "2027-01-02T13:21:51.816523+00:00",
       "status": "needs_verification"
     },
     {
@@ -4141,7 +4116,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:21.738552+00:00",
+      "discovered_at": "2027-01-02T13:21:53.245038+00:00",
       "status": "needs_verification"
     },
     {
@@ -4164,30 +4139,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:23.981139+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Free online courses focus on sustainable urban planning - UNEP - UN Environment Programme",
-      "source": "Google News - Online Training",
-      "publisher_name": "UNEP - UN Environment Programme",
-      "publisher_url": "https://www.unep.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGxYaUw0WUtncEJUTWQwTEpNcmRxODltU1JPLXdBSm0wX3hiazNPdUl1bkpmVERIczIydWhsTHpNYjdYXzhiV2lzZWhwczRfSHE3WUJGMktsaHM4WWg4UHg5ZWZoUHJ3cUI1Q01SMjZxbEdXcVhYXzNVU0R1ZHlpckVQVHU0TkR6YmlPaXF0RmNzSDVmaHNfek43SkZtUlRyU2VlS25hZUY3MGlTTUhYeWVhdw?oc=5",
-      "resolved_url": "https://www.unep.org/en/news-and-stories/technical-highlight/free-online-courses-focus-sustainable-urban-planning",
-      "article_url": "https://www.unep.org/en/news-and-stories/technical-highlight/free-online-courses-focus-sustainable-urban-planning",
-      "source_url": "https://www.unep.org/en/news-and-stories/technical-highlight/free-online-courses-focus-sustainable-urban-planning",
-      "published": "2023-09-25T07:00:00+00:00",
-      "matched_keywords": [
-        "course",
-        "courses",
-        "online course",
-        "online courses",
-        "free online course",
-        "free online courses"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:22.862398+00:00",
+      "discovered_at": "2027-01-02T13:20:23.632051+00:00",
       "status": "needs_verification"
     },
     {
@@ -4210,7 +4162,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:18.056772+00:00",
+      "discovered_at": "2027-01-02T13:22:35.229158+00:00",
       "status": "needs_verification"
     },
     {
@@ -4233,7 +4185,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:48.318155+00:00",
+      "discovered_at": "2027-01-02T13:20:44.054305+00:00",
       "status": "needs_verification"
     },
     {
@@ -4256,7 +4208,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:01.888630+00:00",
+      "discovered_at": "2027-01-02T13:20:53.179730+00:00",
       "status": "needs_verification"
     },
     {
@@ -4279,30 +4231,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:35.855641+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Berry’s Global Leadership Studies Lead to Virtual, International Internships - Belmont University",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Belmont University",
-      "publisher_url": "https://news.belmont.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaVh1SE1tZlc1WE04QldRU1dLbkN1aFNqTzFBOWhhdWtHZWcwUUktNkRBb3hYbHpLVGo4NUIzc2ZzNXNzai1mWURCdmtGY1FEdjl6VlZGdXZEU3Y0djRzTzgxX2t5MkJGVkxpaVN3M1ZmM3M3NnlQT2RNUllpTGNNelg5cF9jWm1ReWxlelFuTjBocUZDX1R2X1BBU0VBSzFaRnc?oc=5",
-      "resolved_url": "https://news.belmont.edu/berrys-global-leadership-studies-lead-to-virtual-international-internships",
-      "article_url": "https://news.belmont.edu/berrys-global-leadership-studies-lead-to-virtual-international-internships",
-      "source_url": "https://news.belmont.edu/berrys-global-leadership-studies-lead-to-virtual-international-internships",
-      "published": "2020-08-31T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "international internship",
-        "international internships",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:57.373641+00:00",
+      "discovered_at": "2027-01-02T13:22:02.654197+00:00",
       "status": "needs_verification"
     },
     {
@@ -4325,7 +4254,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:12.851714+00:00",
+      "discovered_at": "2027-01-02T13:21:46.037256+00:00",
       "status": "needs_verification"
     },
     {
@@ -4348,7 +4277,30 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:02.636593+00:00",
+      "discovered_at": "2027-01-02T13:21:38.841778+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Scholarship to prepare international students for global development leadership - UW–Madison News",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "UW–Madison News",
+      "publisher_url": "https://news.wisc.edu/",
+      "news_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObWdYU0NXcjM0RTlXaHdrUndxc09jOFhYRmxSNElRdDgyWXVPVEk2ZVkzdW9Gc1JCTDh0M0JYb2QtUXJMaWN4OGdiUkhxV2xMZmhQaHlSeHdWS1dweWdZNWtsLWlhZ3BTSGowN3BTT3dvbkc5cTFtWlFISDZrOHk1NXREYUdQc1JjN0Q4TGhIaHAxeG9WQm5VMGtDcnlfbXJQSWxJYg?oc=5",
+      "resolved_url": "https://news.wisc.edu/scholarship-to-prepare-international-students-for-global-development-leadership",
+      "article_url": "https://news.wisc.edu/scholarship-to-prepare-international-students-for-global-development-leadership",
+      "source_url": "https://news.wisc.edu/scholarship-to-prepare-international-students-for-global-development-leadership",
+      "published": "2017-01-19T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:14.741840+00:00",
       "status": "needs_verification"
     },
     {
@@ -4371,29 +4323,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:02.930556+00:00",
+      "discovered_at": "2027-01-02T13:21:38.636643+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Fully Funded MBZUAI Global Research Internship 2027 in UAE | Undergraduate and Master's Students from All Nationalities Eligible - Global South Opportunities",
+      "title": "Apply for the OIST Research Internship 2027 in Japan: International Research Opportunity for Undergraduate and Master's Students - Global South Opportunities",
       "source": "Google News - Global Internships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DUGRqZGFoUjUyQmt6QmEyNmVGbXFxTlZzSFhyZW5UWWNKejJMZTFObFJ5RndUdDJRWXRZZ2d6UkdlS2hRVG1rVHRoUGM5aG10NTdMSk9lRi1ETHVMa3ltMEZDdmNTZkFlTjl3?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
-      "published": "2026-12-31T23:21:33+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1fYmo2MzRjVlJSMzhhd1BlX0xMWW9URmowYUxZY1FCYW5NZVg0UGdOTl9GeUVCSEtGTEJJdGRwVWVZaWhMOEFud0ZVczh4SVVsMENGUTVTYVNveWEyTnd0X295M3FwejZRdm93?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/11/oist-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/11/oist-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/11/oist-2",
+      "published": "2026-12-31T23:54:59+00:00",
       "matched_keywords": [
-        "fully funded",
         "internship",
         "students",
+        "international",
         "global",
         "undergraduate"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:46.025994+00:00",
+      "discovered_at": "2027-01-02T13:20:41.625113+00:00",
       "status": "needs_verification"
     },
     {
@@ -4415,7 +4367,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:32.162777+00:00",
+      "discovered_at": "2027-01-02T13:19:46.775881+00:00",
       "status": "needs_verification"
     },
     {
@@ -4437,7 +4389,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:33.553354+00:00",
+      "discovered_at": "2027-01-02T13:19:47.384362+00:00",
       "status": "needs_verification"
     },
     {
@@ -4459,51 +4411,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:34.121679+00:00",
+      "discovered_at": "2027-01-02T13:19:48.218725+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "For Undergraduate and Graduate Students: 10 Leading Turkish Universities Open Their Doors to International Scholarships for 2027 - نيو ترك بوست",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "نيو ترك بوست",
-      "publisher_url": "https://newturkpost.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdi1YRldjTW0zenkxRVNfaG0xZVRkODFZZFpIQ2JuR3hRQW0yOGZrUkFJd19LQ2JEZGJLZXZzNGRyMDBsREFBMVRGMzZoT0FNdlZfazAzbl9qWGZkUUhIQmxZam5KbUxXc2ZLZWd4OU5GREFOdm9XVU5yY3ZMeEpReklrTnNTMHJIVjhrWE0tUkxVODBfV3dfbWQxdzdhUkROTmNpNUluMnoyU0VYS1NERWFGdjJveHphVlFQeEtLdFpzT1JE?oc=5",
-      "resolved_url": "https://newturkpost.com/en/news/222869-for-undergraduate-and-graduate-students-10-leading-turkish-universities-open-the-222865",
-      "article_url": "https://newturkpost.com/en/news/222869-for-undergraduate-and-graduate-students-10-leading-turkish-universities-open-the-222865",
-      "source_url": "https://newturkpost.com/en/news/222869-for-undergraduate-and-graduate-students-10-leading-turkish-universities-open-the-222865",
-      "published": "2026-12-30T16:26:25+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
-        "international",
-        "undergraduate"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:31.861401+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Hyundai Motor Group Scholarships 2027–2028 at SOAS University of London: Fully Funded Master's and PhD Opportunities for African Students - Global South Opportunities",
+      "title": "University of Oslo Scholarships 2027 | Norway Fully Funded International Summer School - Global South Opportunities",
       "source": "Google News - Global Scholarships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9USUhWVXpZV2RpZGdfVUpIMTZKdENrYXkyWFBaeFdtdnVaODlrRzg1NW82bzdobmRvUkRHb0Y0WTZ6eWVfMnBfaFIyQmkzVnZJNF9NUTBaWU82OGhiT0tHUEQwa29fVFR2Q3FLLQ?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/30/soas-10",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/30/soas-10",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/30/soas-10",
-      "published": "2026-12-30T07:09:11+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKeUcxZEVuSjdYZ2tSc2VSQ0Vjc1FmUzdZYUxleEJ4bXV3dzZtZloxUnk4SWY3eXVfVkpfRUwta0NLSXYxSGQzOUlGTVlfcFNNaGtYRmVJR2lxVE9VOC1OQlowb0VtZHlqZWVV?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/16/oslo-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/16/oslo-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/16/oslo-2",
+      "published": "2026-12-16T10:01:57+00:00",
       "matched_keywords": [
         "scholarship",
         "scholarships",
         "fully funded",
-        "students",
+        "international",
         "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:33.003999+00:00",
+      "discovered_at": "2027-01-02T13:19:48.646475+00:00",
       "status": "needs_verification"
     },
     {
@@ -4525,7 +4455,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:30.816528+00:00",
+      "discovered_at": "2027-01-02T13:21:19.912967+00:00",
       "status": "needs_verification"
     },
     {
@@ -4547,7 +4477,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:33.655740+00:00",
+      "discovered_at": "2027-01-02T13:21:14.917132+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Fully Funded MBZUAI Global Research Internship 2027 in UAE | Undergraduate and Master's Students from All Nationalities Eligible - Global South Opportunities",
+      "source": "Google News - Global Internships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DUGRqZGFoUjUyQmt6QmEyNmVGbXFxTlZzSFhyZW5UWWNKejJMZTFObFJ5RndUdDJRWXRZZ2d6UkdlS2hRVG1rVHRoUGM5aG10NTdMSk9lRi1ETHVMa3ltMEZDdmNTZkFlTjl3?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/10/mbzuai",
+      "published": "2026-12-10T08:00:00+00:00",
+      "matched_keywords": [
+        "fully funded",
+        "internship",
+        "students",
+        "global",
+        "undergraduate"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:42.041966+00:00",
       "status": "needs_verification"
     },
     {
@@ -4569,7 +4521,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:37.189715+00:00",
+      "discovered_at": "2027-01-02T13:22:03.604015+00:00",
       "status": "needs_verification"
     },
     {
@@ -4591,7 +4543,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:40.579268+00:00",
+      "discovered_at": "2027-01-02T13:19:51.592662+00:00",
       "status": "needs_verification"
     },
     {
@@ -4613,7 +4565,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:36.704876+00:00",
+      "discovered_at": "2027-01-02T13:19:49.884328+00:00",
       "status": "needs_verification"
     },
     {
@@ -4635,7 +4587,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:53.171304+00:00",
+      "discovered_at": "2027-01-02T13:20:01.240277+00:00",
       "status": "needs_verification"
     },
     {
@@ -4657,7 +4609,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:48.611674+00:00",
+      "discovered_at": "2027-01-02T13:19:58.176440+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Simons Foundation and Flatiron Institute Careers 2026: Exciting Research and Employment Opportunities Worldwide - Global South Opportunities",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00bEdwcTh6Y3NGOGdwY21WV2l6b05BaTJiai0tZlgtcTZ4YllWQkhrZ2hTMXY1azVaSVBaWTd6Rk1Rdm9kaWE4MDlFT2hyaERSbVlMMEI0Y1hkZnpOMEIzNk9qN1pEOVR4V3RZ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/14/simons",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/14/simons",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/14/simons",
+      "published": "2026-11-14T08:00:00+00:00",
+      "matched_keywords": [
+        "career",
+        "careers",
+        "employment",
+        "worldwide",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:21:16.048503+00:00",
       "status": "needs_verification"
     },
     {
@@ -4679,7 +4653,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:10.267391+00:00",
+      "discovered_at": "2027-01-02T13:20:57.230591+00:00",
       "status": "needs_verification"
     },
     {
@@ -4701,7 +4675,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:57.462097+00:00",
+      "discovered_at": "2027-01-02T13:21:35.674089+00:00",
       "status": "needs_verification"
     },
     {
@@ -4723,7 +4697,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:38.583459+00:00",
+      "discovered_at": "2027-01-02T13:22:04.678901+00:00",
       "status": "needs_verification"
     },
     {
@@ -4745,7 +4719,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:46.352858+00:00",
+      "discovered_at": "2027-01-02T13:19:55.834380+00:00",
       "status": "needs_verification"
     },
     {
@@ -4767,7 +4741,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:27.328440+00:00",
+      "discovered_at": "2027-01-02T13:20:26.383800+00:00",
       "status": "needs_verification"
     },
     {
@@ -4789,7 +4763,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:46.880890+00:00",
+      "discovered_at": "2027-01-02T13:20:40.409005+00:00",
       "status": "needs_verification"
     },
     {
@@ -4811,7 +4785,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:11.983444+00:00",
+      "discovered_at": "2027-01-02T13:20:58.247562+00:00",
       "status": "needs_verification"
     },
     {
@@ -4833,29 +4807,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:42.060207+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Save the Children Jobs and Internships Around the World October 2026 - Global South Opportunities",
-      "source": "Google News - Global Jobs",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DU0pIZHpsbzUzRGIxQUtHT0ZUdldhWTFZNDFFUEFBS2pENG1ZbFhubE8wbXpXUjZyRzVxM3diUUh6SFhGUTE1UnVRS18takx6S0VHdXRjb0k3Nlc3M0I2aEpNZWctaHdUTG9N?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/10/06/save-8",
-      "article_url": "https://www.globalsouthopportunities.com/2026/10/06/save-8",
-      "source_url": "https://www.globalsouthopportunities.com/2026/10/06/save-8",
-      "published": "2026-10-06T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "job",
-        "jobs",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:35.021733+00:00",
+      "discovered_at": "2027-01-02T13:19:53.457599+00:00",
       "status": "needs_verification"
     },
     {
@@ -4877,7 +4829,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:10.859543+00:00",
+      "discovered_at": "2027-01-02T13:21:44.581286+00:00",
       "status": "needs_verification"
     },
     {
@@ -4899,7 +4851,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:55.354114+00:00",
+      "discovered_at": "2027-01-02T13:20:47.385987+00:00",
       "status": "needs_verification"
     },
     {
@@ -4921,7 +4873,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:09.680214+00:00",
+      "discovered_at": "2027-01-02T13:20:56.792558+00:00",
       "status": "needs_verification"
     },
     {
@@ -4943,7 +4895,51 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:30.984961+00:00",
+      "discovered_at": "2027-01-02T13:19:45.933984+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Commonwealth Master’s Scholarships 2027/28: Fully Funded UK Scholarships for Students from Eligible Commonwealth Countries - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGaC1fN2lEdjdXLUxuS21pZFY2eUNQdnBURWdtRHNkbkxkUGtQanNGQkgzanZwbkZ6UFlfTWJVVFFVUkVRQkN6RTNsOWJpbWZNWWhyV25vX2RfMDZsUkttWi12RjBGZXNoaDltdmN1NnN3N0NhSHk4?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/09/09/commonwealth-23",
+      "article_url": "https://www.globalsouthopportunities.com/2026/09/09/commonwealth-23",
+      "source_url": "https://www.globalsouthopportunities.com/2026/09/09/commonwealth-23",
+      "published": "2026-09-09T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:04.239948+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "2027 Global Korea Scholarship applications open soon for undergraduate students worldwide - Korea JoongAng Daily",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "Korea JoongAng Daily",
+      "publisher_url": "https://www.koreajoongangdaily.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOckNMUUtjVnBPVFE4TW1WckhIWjNIeE92aVN2QUlKLXdYVFNzMW56OUluMk5iNjR6Tk5FX1E1THZFOU52dkVqcmMyR1N4Rk1OSW1EV21QVzQyVWdVWXZHTDNMN01FWkpvT2QwdGlYdjdPYmFVemFpN3lhQWw4NUZRT0hvYXhCcW5iNFFBR0c4VVVlcFpfLUtrQ0k4LW8yNmtDTjhUNzVUZE1UNGFORzBjTUp4Um42LXBWVzl4SldzNDh2SWlDTFVaVENBWV9uQUFLdUotdkln?oc=5",
+      "resolved_url": "https://www.koreajoongangdaily.com/korea/2027-global-korea-scholarship-applications-open-soon-for-undergraduate-students-worldwide/12868189",
+      "article_url": "https://www.koreajoongangdaily.com/korea/2027-global-korea-scholarship-applications-open-soon-for-undergraduate-students-worldwide/12868189",
+      "source_url": "https://www.koreajoongangdaily.com/korea/2027-global-korea-scholarship-applications-open-soon-for-undergraduate-students-worldwide/12868189",
+      "published": "2026-09-09T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "students",
+        "worldwide",
+        "global",
+        "undergraduate"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:07.308093+00:00",
       "status": "needs_verification"
     },
     {
@@ -4965,7 +4961,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:59.153770+00:00",
+      "discovered_at": "2027-01-02T13:21:36.091206+00:00",
       "status": "needs_verification"
     },
     {
@@ -4987,7 +4983,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:32.718163+00:00",
+      "discovered_at": "2027-01-02T13:19:47.191110+00:00",
       "status": "needs_verification"
     },
     {
@@ -5009,7 +5005,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:47.727588+00:00",
+      "discovered_at": "2027-01-02T13:19:57.342014+00:00",
       "status": "needs_verification"
     },
     {
@@ -5031,7 +5027,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:25.636137+00:00",
+      "discovered_at": "2027-01-02T13:20:25.047886+00:00",
       "status": "needs_verification"
     },
     {
@@ -5053,7 +5049,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:39.258824+00:00",
+      "discovered_at": "2027-01-02T13:20:34.769982+00:00",
       "status": "needs_verification"
     },
     {
@@ -5075,29 +5071,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:57.743007+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "CFPs: Women’s Scholarship for International Students 2026 - fundsforNGOs",
-      "source": "Google News - International Scholarships",
-      "publisher_name": "fundsforNGOs",
-      "publisher_url": "https://www2.fundsforngos.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeWhQUi16WXJGNEF2X3hwS3ZfSTZJYmNuT1E5d1lkMF9CMEFoUjJyallxSkJieTZDZlNmX3FFU1lWR2gtMmZ4Wks1X1JONFNWRS1FQ0Vob1EyX3RkZ0JQMUhyT3FIZnFyTVB0UHl0bk0zVm9WNjNLczQyUE5zdkc4bFpBcUxLaVZlaXFuMndBNXlsMG9abFBxYUdKME15dTFJ0gGmAUFVX3lxTE5oMjdFSnNfdnZCX3oyWXRrcnM4MWhCTFNRdk1VeGtMWm5ha2pjLVhtaHNfeURLblg2bElUV21xWHlWSjdmUERCcDlWanBLVXhYWEE1UnI2c0xQMjE2WHRyNm94ZE1RSXBlNFVnVkwxUVh3Mll6ajhrUEMxcTZZQUlkSnM4UjFRRGRVWnlEOTNkQWYyRml5Z2pkN3RBWEVjUzNRSGFHSEE?oc=5",
-      "resolved_url": "https://www2.fundsforngos.org/women-gender/cfps-womens-scholarship-for-international-students-2026",
-      "article_url": "https://www2.fundsforngos.org/women-gender/cfps-womens-scholarship-for-international-students-2026",
-      "source_url": "https://www2.fundsforngos.org/women-gender/cfps-womens-scholarship-for-international-students-2026",
-      "published": "2026-08-28T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "students",
-        "international students",
-        "international student",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:07.039496+00:00",
+      "discovered_at": "2027-01-02T13:21:35.467984+00:00",
       "status": "needs_verification"
     },
     {
@@ -5119,51 +5093,51 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:47.435773+00:00",
+      "discovered_at": "2027-01-02T13:20:41.012564+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "5 Free World Bank Online Courses to Build In-Demand Skills in 2026 - Global South Opportunities",
-      "source": "Google News - Free Online Courses",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vaWI1OV9zQmdwTTNZR0U4LXBhc3FxUG83SUdWSnFrcUxVXzEwbmFWVkE3TWE1ZUhuV2VEclJFQjdWdmVhM0g2V09qZVlxLTIzdE9ac18wdmVjU2huMG5lSDZWSl8xUmk5VjBWSTNCcw?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/08/14/courses-5",
-      "article_url": "https://www.globalsouthopportunities.com/2026/08/14/courses-5",
-      "source_url": "https://www.globalsouthopportunities.com/2026/08/14/courses-5",
-      "published": "2026-08-14T07:00:00+00:00",
+      "title": "Free IT Certifications and Courses to Elevate Your Career - Coursera",
+      "source": "Google News - Online Training",
+      "publisher_name": "Coursera",
+      "publisher_url": "https://www.coursera.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Rd2ZoYWFaR0ZwTUgyaWV6bXVFcldDV0lFTVhIcWVsbS0wQ0Z4QzMxUElicVNqcHBNSHZhd1lETXdwUzlubFljRkQtbVdKQkNiNVdmelMyRDdNcVhSM1N0THZUOFBzSG8?oc=5",
+      "resolved_url": "https://www.coursera.org/articles/free-it-certifications",
+      "article_url": "https://www.coursera.org/articles/free-it-certifications",
+      "source_url": "https://www.coursera.org/articles/free-it-certifications",
+      "published": "2026-08-19T07:00:00+00:00",
       "matched_keywords": [
+        "career",
         "course",
         "courses",
-        "online course",
-        "online courses",
+        "certification",
+        "certifications"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:21:48.664806+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "ARES International Training Scholarships 2027-2028 Open for Applicants from 32 Countries - Global South Opportunities",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RQkxwbmQ2SGhuSmoxSDFDUmd2QTVTV0hYUHFObkFYdUtidUwxZVhTQ1R5TmF2QUxqRFNDXzhLLWFPdEVINWpFVkNEeTdLNUNSV29uU29BYjhka1YwOHIzSUtQa1dNamRWanM5VjFGRjQ?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/08/08/scholar-15",
+      "article_url": "https://www.globalsouthopportunities.com/2026/08/08/scholar-15",
+      "source_url": "https://www.globalsouthopportunities.com/2026/08/08/scholar-15",
+      "published": "2026-08-08T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "training",
+        "international",
         "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:59.465801+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Mitacs Globalink Research Internship 2027 Opens Applications for International Undergraduate Students to Conduct Research in Canada - Global South Opportunities",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9td3VibnRjZzJlbm41WXFqU3RNSzIzdjFtdGxnaWVnck5aVUxXT0xXZ1JMQUJSVXZJbktpaXctRmFnNHdNV1dsNnp6clpMck9aTUMwbVJxVHVCY2JQb0tnYTNGeEJwMk9ReTEyZXFhTFR2MmMtQVE?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/08/07/internship-115",
-      "article_url": "https://www.globalsouthopportunities.com/2026/08/07/internship-115",
-      "source_url": "https://www.globalsouthopportunities.com/2026/08/07/internship-115",
-      "published": "2026-08-07T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "students",
-        "international",
-        "global",
-        "undergraduate"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:59.119180+00:00",
+      "discovered_at": "2027-01-02T13:20:33.520243+00:00",
       "status": "needs_verification"
     },
     {
@@ -5185,7 +5159,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:42.065309+00:00",
+      "discovered_at": "2027-01-02T13:20:36.691970+00:00",
       "status": "needs_verification"
     },
     {
@@ -5207,7 +5181,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:10.564536+00:00",
+      "discovered_at": "2027-01-02T13:21:44.357726+00:00",
       "status": "needs_verification"
     },
     {
@@ -5229,7 +5203,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:35.248148+00:00",
+      "discovered_at": "2027-01-02T13:22:02.229162+00:00",
       "status": "needs_verification"
     },
     {
@@ -5251,7 +5225,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:34.543445+00:00",
+      "discovered_at": "2027-01-02T13:20:31.064851+00:00",
       "status": "needs_verification"
     },
     {
@@ -5273,7 +5247,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:59.750957+00:00",
+      "discovered_at": "2027-01-02T13:21:32.670902+00:00",
       "status": "needs_verification"
     },
     {
@@ -5295,7 +5269,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:24.597006+00:00",
+      "discovered_at": "2027-01-02T13:21:09.693700+00:00",
       "status": "needs_verification"
     },
     {
@@ -5317,7 +5291,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:45.411108+00:00",
+      "discovered_at": "2027-01-02T13:21:21.323386+00:00",
       "status": "needs_verification"
     },
     {
@@ -5339,7 +5313,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:45.479155+00:00",
+      "discovered_at": "2027-01-02T13:20:39.350634+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "5 Trending Fully Funded 2026/27 Scholarships at the University of Glasgow Open to Applicants Worldwide to Study in the UK - Global South Opportunities",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOT01neG5ncGZoYm5xUkV6RklwOWUycHZBcVlDbHVOeVBWVmt6YkExY0lQcUkyLUp1NzBtdnNidHAxa3BsMVljYk45V1Rlb0J1OEItWWg0a3Y1WndXeDc0aTZvc2hDSWxSUXZMa2ZWWGJRR2xKY2piUXRTYkFTXzljUU5R?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/03/25/university-of-glasgow-2",
+      "article_url": "https://www.globalsouthopportunities.com/2026/03/25/university-of-glasgow-2",
+      "source_url": "https://www.globalsouthopportunities.com/2026/03/25/university-of-glasgow-2",
+      "published": "2026-03-25T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "worldwide",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:12.572920+00:00",
       "status": "needs_verification"
     },
     {
@@ -5361,7 +5357,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:07.449178+00:00",
+      "discovered_at": "2027-01-02T13:21:41.820985+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Fully Funded Italian Government Scholarships 2026–2027 for Foreign Students and Italians Residing Abroad (IRE) - Global South Opportunities",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9abXYySzdmM24zVzlwMW56bkJaWXk2blhZYTgwTGIwalppeDlGaWp3bE9NUDRWNGZybXo3R1RHdWN6b1BvX2l3THBJSHV5eFhIS05nV2kwZmU4UDZac19pa3NlVTVJQUNCdmNUUTFTY21SV3QwcVZN?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/03/18/scholarships-27",
+      "article_url": "https://www.globalsouthopportunities.com/2026/03/18/scholarships-27",
+      "source_url": "https://www.globalsouthopportunities.com/2026/03/18/scholarships-27",
+      "published": "2026-03-18T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "fully funded",
+        "students",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:36.249394+00:00",
       "status": "needs_verification"
     },
     {
@@ -5383,7 +5401,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:07.911334+00:00",
+      "discovered_at": "2027-01-02T13:22:28.034030+00:00",
       "status": "needs_verification"
     },
     {
@@ -5405,7 +5423,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:09.051443+00:00",
+      "discovered_at": "2027-01-02T13:22:28.857193+00:00",
       "status": "needs_verification"
     },
     {
@@ -5427,7 +5445,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:12.290621+00:00",
+      "discovered_at": "2027-01-02T13:22:31.245716+00:00",
       "status": "needs_verification"
     },
     {
@@ -5449,7 +5467,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:08.002397+00:00",
+      "discovered_at": "2027-01-02T13:21:42.449897+00:00",
       "status": "needs_verification"
     },
     {
@@ -5471,7 +5489,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:17.221933+00:00",
+      "discovered_at": "2027-01-02T13:21:49.544325+00:00",
       "status": "needs_verification"
     },
     {
@@ -5493,7 +5511,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:21.360474+00:00",
+      "discovered_at": "2027-01-02T13:20:21.508088+00:00",
       "status": "needs_verification"
     },
     {
@@ -5515,7 +5533,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:16.698272+00:00",
+      "discovered_at": "2027-01-02T13:20:18.490683+00:00",
       "status": "needs_verification"
     },
     {
@@ -5537,7 +5555,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:13.131198+00:00",
+      "discovered_at": "2027-01-02T13:21:46.251044+00:00",
       "status": "needs_verification"
     },
     {
@@ -5559,7 +5577,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:18.627727+00:00",
+      "discovered_at": "2027-01-02T13:22:35.685155+00:00",
       "status": "needs_verification"
     },
     {
@@ -5581,29 +5599,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:13.911490+00:00",
+      "discovered_at": "2027-01-02T13:20:16.988898+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "UNAIR Fisheries and Marine Sciences students broaden global collaboration through International Internship Program - Universitas Airlangga",
+      "title": "The World Bank Treasury Summer Internship Program 2026 for young Students worldwide (Paid Internship) - Opportunities For Africans",
       "source": "Google News - Global Internships",
-      "publisher_name": "Universitas Airlangga",
-      "publisher_url": "https://unair.ac.id/",
-      "news_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTTU1Y2U3NGdZak14MGU5WEdiWkl1M2tQTXpqbmpPRXJYc0V3QmwycUZXTWxONXpWazctZkVRN1BKN2ZhWmx3NHpzS0dKbDUtTWthaXRuVWpfb3p6S09vS0NSTC1PbklGR21ZUVJwNTZXOURNU2dPLVQ2V2pINUVBSDlpQlhFU1FHbmdQS3NFR1J0QW1mcmZUSHkxMm1YZk4zaHI1TzdIYjJheFNmNVV2OWRrbU03MUVSaXk4dmNwbzY0LVFJZ2Y0amx5TkpjV05tN09qdg?oc=5",
-      "resolved_url": "https://unair.ac.id/en/unair-fisheries-and-marine-sciences-students-broaden-global-collaboration-through-international-internship-program",
-      "article_url": "https://unair.ac.id/en/unair-fisheries-and-marine-sciences-students-broaden-global-collaboration-through-international-internship-program",
-      "source_url": "https://unair.ac.id/en/unair-fisheries-and-marine-sciences-students-broaden-global-collaboration-through-international-internship-program",
-      "published": "2025-09-22T07:00:00+00:00",
+      "publisher_name": "Opportunities For Africans",
+      "publisher_url": "https://www.opportunitiesforafricans.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONkRwaC1HN244aDBZX3RyNWFWZF9aaVNwRld4SGxRbUxFY1lYS25NRWhwcy03OWVHYzE1ZUFEUXZrR0wyb2lRWnlrUFlURklTSDRxMC0wem1hZXFSd3M1aFVxZlhxWDdjQVNvTDczanBEZGd2d0NyUHZOLS1oeXVvSVgyZ3FBMW5UdVU0RE5hbnZrRTNfSmx6a1Y4b00?oc=5",
+      "resolved_url": "https://www.opportunitiesforafricans.com/the-world-bank-treasury-summer-internship-program-2026",
+      "article_url": "https://www.opportunitiesforafricans.com/the-world-bank-treasury-summer-internship-program-2026",
+      "source_url": "https://www.opportunitiesforafricans.com/the-world-bank-treasury-summer-internship-program-2026",
+      "published": "2025-08-22T07:00:00+00:00",
       "matched_keywords": [
         "internship",
-        "international internship",
+        "paid internship",
+        "summer internship",
         "students",
-        "international",
-        "global"
+        "worldwide"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:04.935646+00:00",
+      "discovered_at": "2027-01-02T13:20:52.712183+00:00",
       "status": "needs_verification"
     },
     {
@@ -5625,7 +5643,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:19.174973+00:00",
+      "discovered_at": "2027-01-02T13:22:35.892262+00:00",
       "status": "needs_verification"
     },
     {
@@ -5647,29 +5665,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:04.386592+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "United Bible Societies (UBS) is Hiring: 7 Global Remote Jobs Available Now! - Global South Opportunities",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0c1NpZklWbVVmaU5QX0FsbHh4QWZyYzd3eVM1U0x6OG9NREJpc0ZEWVBZTXVZOFVZYWFZYTI3YjNGclR1a1B1Y3dZeVdjX1FJT0RKWWE5MEpVZ19ZYXM4TTNhMVQwMVpEdnc?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2025/06/06/ubs-2",
-      "article_url": "https://www.globalsouthopportunities.com/2025/06/06/ubs-2",
-      "source_url": "https://www.globalsouthopportunities.com/2025/06/06/ubs-2",
-      "published": "2025-06-06T07:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "remote job",
-        "remote jobs",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:28.277451+00:00",
+      "discovered_at": "2027-01-02T13:20:53.585116+00:00",
       "status": "needs_verification"
     },
     {
@@ -5691,7 +5687,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:15.091616+00:00",
+      "discovered_at": "2027-01-02T13:22:33.247695+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "How international students are key to solving the global talent shortage - The PIE News",
+      "source": "Google News - Global Internships",
+      "publisher_name": "The PIE News",
+      "publisher_url": "https://thepienews.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRFlaZzVURHNHY25abUt2Qi1DOFJVUGVIU0hVaTQ1VVVzWUN5OXR1aUxNTkUwWFQxRmp3aFBiNU1IVTlfT1dudkNocC1Mc3lkUFJWOTZpT19GY0ZuQi1iV1FubGp6dHFGcDJtN2lZRDJvbXYwZ2RkMDhONEhSUHMzc1MxbjJXbnZoUnZsMW8zNWZjTTJNSmQzSWVsOTk?oc=5",
+      "resolved_url": "https://thepienews.com/how-international-students-are-key-to-solving-the-global-talent-shortage",
+      "article_url": "https://thepienews.com/how-international-students-are-key-to-solving-the-global-talent-shortage",
+      "source_url": "https://thepienews.com/how-international-students-are-key-to-solving-the-global-talent-shortage",
+      "published": "2025-05-13T07:00:00+00:00",
+      "matched_keywords": [
+        "students",
+        "international students",
+        "international student",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:51.625976+00:00",
       "status": "needs_verification"
     },
     {
@@ -5713,7 +5731,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:37.286741+00:00",
+      "discovered_at": "2027-01-02T13:20:33.324391+00:00",
       "status": "needs_verification"
     },
     {
@@ -5735,29 +5753,51 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:10.812804+00:00",
+      "discovered_at": "2027-01-02T13:22:30.213640+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "‘It’s about time universities review international internships’ - DUB UU",
-      "source": "Google News - Global Internships",
-      "publisher_name": "DUB UU",
-      "publisher_url": "https://dub.uu.nl/",
-      "news_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYzZhQ0JFQXg3LVJJeU5DWFVuN1hlQTRvUWI4ZFZSYW5jTzZ1ZUdrUFphM3lwbWxSWlV6UUJySWZqQ0QyTXBXX3VEaHJua1hoZVpvTm4wNHlBMV80bVVzVU5zVEt1YmlBaHpDSlFCSkQ5bndES2NmODJXZUFIMTJVU3RqWWRXY3FaTXpuMFRnNDU?oc=5",
-      "resolved_url": "https://dub.uu.nl/en/depth/its-about-time-universities-review-international-internships",
-      "article_url": "https://dub.uu.nl/en/depth/its-about-time-universities-review-international-internships",
-      "source_url": "https://dub.uu.nl/en/depth/its-about-time-universities-review-international-internships",
-      "published": "2024-09-05T07:00:00+00:00",
+      "title": "How International College Students Can Get On-Campus Jobs | Best Global Universities | U.S. News - U.S. News & World Report",
+      "source": "Google News - International Student Opportunities",
+      "publisher_name": "U.S. News & World Report",
+      "publisher_url": "https://www.usnews.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdUdRd0lxTjdQMlJZbEVVOVBzczJSQ0FLTWlPWFZKODZvdWlLVGpIME1MVkJuSXktaHJfc3BnRVpnc3VvV1J4dUI1bUVpNlpPYWdmSTlibHA5emJxNjlqZ04xQlFHM0V6cEI2aWxkOEdER2w4OGxzUzZvSTRiS1B6N3hEc214XzZablhoeHBTaEdfYkwxTE5sMFBOeVlKeGt1cDNxam5hODEzbWl4YW1sdHp0bTlXNW4yeFUyY1FqdXl6Zw?oc=5",
+      "resolved_url": "https://www.usnews.com/education/best-global-universities/articles/how-international-college-students-can-get-on-campus-jobs",
+      "article_url": "https://www.usnews.com/education/best-global-universities/articles/how-international-college-students-can-get-on-campus-jobs",
+      "source_url": "https://www.usnews.com/education/best-global-universities/articles/how-international-college-students-can-get-on-campus-jobs",
+      "published": "2024-09-25T07:00:00+00:00",
       "matched_keywords": [
-        "internship",
-        "internships",
-        "international internship",
-        "international internships",
-        "international"
+        "job",
+        "jobs",
+        "students",
+        "international",
+        "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:00.544855+00:00",
+      "discovered_at": "2027-01-02T13:22:31.034538+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Yale Young Global Scholars 2025 for outstanding High School Students worldwide (Scholarships/Financial Aid Available) - Opportunities For Africans",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "Opportunities For Africans",
+      "publisher_url": "https://www.opportunitiesforafricans.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wX05CbU51SGZ4aW1ySTUyaEp3aFJGV0FGazJsRWFuRU04REpsZEREWXhyTmxIMW80YkdNcmpLQkFub0xKcTI4YkJlQnNQeU5TTVFLZGt6ZTJqRE9FWWloTDdjVlZoZEU2Ny1SVFFDaktTUTRyaXpZSlFLTU9vUQ?oc=5",
+      "resolved_url": "https://www.opportunitiesforafricans.com/yale-young-global-scholars-2025",
+      "article_url": "https://www.opportunitiesforafricans.com/yale-young-global-scholars-2025",
+      "source_url": "https://www.opportunitiesforafricans.com/yale-young-global-scholars-2025",
+      "published": "2024-09-13T07:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "worldwide",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:14.102253+00:00",
       "status": "needs_verification"
     },
     {
@@ -5779,51 +5819,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:31.036396+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Are professional opportunities within international students’ grasp? - Wonkhe",
-      "source": "Google News - International Student Opportunities",
-      "publisher_name": "Wonkhe",
-      "publisher_url": "https://wonkhe.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlZpY3AtUXNXRVYxaTBVZmlkTEk5R1FrYmRWUl9SRXM2Qlg5QS13SHdMM2ZOR1BDbjBPUEd2dUVQRlI4Q18ya0hyV29KeVRXX3NBVjlEdDk0YzlvVWVtUkpUYWlnT1BLM0NMRWZJUmNoemVMN2VGell1QzN6VFhreW9oM2FVR25WdjlBWnRONFYwNHB0MHc?oc=5",
-      "resolved_url": "https://wonkhe.com/blogs/are-professional-opportunities-within-international-students-grasp",
-      "article_url": "https://wonkhe.com/blogs/are-professional-opportunities-within-international-students-grasp",
-      "source_url": "https://wonkhe.com/blogs/are-professional-opportunities-within-international-students-grasp",
-      "published": "2024-02-02T08:00:00+00:00",
-      "matched_keywords": [
-        "students",
-        "international students",
-        "international student",
-        "international",
-        "professional opportunities"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:15.959928+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "3 Questions: Noah Nathan and Ariel White on Global Diversity Lab summer internships - MIT News",
-      "source": "Google News - Global Internships",
-      "publisher_name": "MIT News",
-      "publisher_url": "https://news.mit.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRDNyTlpycWxucjlvTWNHVk51Y0JLbVVsT2IzVTZtOEVnemM5eEZFeWkyYndZTnF6a2hSUjNycWswZ18yMHZpUVhOWTktdW9UOXdLU0U5TFp5Ni1ONHg4WXMtbXBmYzE5a3hJRElZWkVRVkVIemRLOTdQaGhfUjlqWVEtZUFUYmdBS0UyZHpPcFRuNUdVNUVtNHVqQjRVbFIwS1l0RVlUVExRSm5YUno4aFlnanlhc0dI?oc=5",
-      "resolved_url": "https://news.mit.edu/2023/3-questions-noah-nathan-and-ariel-white-global-diversity-lab-summer-internship-program-0815",
-      "article_url": "https://news.mit.edu/2023/3-questions-noah-nathan-and-ariel-white-global-diversity-lab-summer-internship-program-0815",
-      "source_url": "https://news.mit.edu/2023/3-questions-noah-nathan-and-ariel-white-global-diversity-lab-summer-internship-program-0815",
-      "published": "2023-08-15T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "summer internship",
-        "summer internships",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:58.213012+00:00",
+      "discovered_at": "2027-01-02T13:20:29.119230+00:00",
       "status": "needs_verification"
     },
     {
@@ -5845,7 +5841,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:33.665353+00:00",
+      "discovered_at": "2027-01-02T13:20:30.657658+00:00",
       "status": "needs_verification"
     },
     {
@@ -5867,7 +5863,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:30.470784+00:00",
+      "discovered_at": "2027-01-02T13:20:28.060953+00:00",
       "status": "needs_verification"
     },
     {
@@ -5889,7 +5885,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:40.948150+00:00",
+      "discovered_at": "2027-01-02T13:20:35.832258+00:00",
       "status": "needs_verification"
     },
     {
@@ -5911,7 +5907,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:25.746779+00:00",
+      "discovered_at": "2027-01-02T13:21:10.349092+00:00",
       "status": "needs_verification"
     },
     {
@@ -5933,7 +5929,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:37.013117+00:00",
+      "discovered_at": "2027-01-02T13:20:32.505849+00:00",
       "status": "needs_verification"
     },
     {
@@ -5955,7 +5951,29 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:34.970022+00:00",
+      "discovered_at": "2027-01-02T13:22:01.793050+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Future Jobs: 6 Green Careers Shaping the Next Decade - Global Citizen",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "Global Citizen",
+      "publisher_url": "https://www.globalcitizen.org/",
+      "news_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZGVzT2sxejRGLWNtMExoTFpWS3NMcHpKQllYVjEyOHVoTkRVSTJJUEFpSllMWUVmX3Z2NTU5M01vLVN1WnFGODZGQ0xacTRsSnBRbXdhcDNQYnM2RVNrQXg2ekxKWW1JS3BPczFaTmVRa1hycWZ4QXB6VmFVS1NoZVlNLUdZUXVMT09HeGRYSmRKSU14?oc=5",
+      "resolved_url": "https://www.globalcitizen.org/en/content/future-jobs-green-careers-for-young-people-gen-z",
+      "article_url": "https://www.globalcitizen.org/en/content/future-jobs-green-careers-for-young-people-gen-z",
+      "source_url": "https://www.globalcitizen.org/en/content/future-jobs-green-careers-for-young-people-gen-z",
+      "published": "2021-02-23T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "jobs",
+        "career",
+        "careers",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:21:25.743308+00:00",
       "status": "needs_verification"
     },
     {
@@ -5977,51 +5995,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:02.098884+00:00",
+      "discovered_at": "2027-01-02T13:21:37.970092+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Master’s Students in Peace Studies Assigned to Global Internships // News - Kroc Institute for International Peace Studies",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Kroc Institute for International Peace Studies",
-      "publisher_url": "https://kroc.nd.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTmFMTVVhb3p6blZhMHNic1hJSHFXekdrU1A5SGdfLTMtbk5ldGF4OTdzOG04a2RMM1lJRkxJQ21IelBIQlA1cmlmcloxT2ZqbmJBWU5wLTVqZHozZ1FCQkRReXpEM2psM3ZyZ2JqaXc0NnBzTm1QeGZ1WWc4Y29lNXRDMGt4NmhuZVZWbHlfY0VMWmkwTGFvQ1BiRkVBVE14RzItRQ?oc=5",
-      "resolved_url": "https://kroc.nd.edu/news-events/news/masters-students-in-peace-studies-assigned-to-global-internships",
-      "article_url": "https://kroc.nd.edu/news-events/news/masters-students-in-peace-studies-assigned-to-global-internships",
-      "source_url": "https://kroc.nd.edu/news-events/news/masters-students-in-peace-studies-assigned-to-global-internships",
-      "published": "2016-07-26T07:00:00+00:00",
+      "title": "KU Leuven Scholarship for Africa 2027–2028: Fully Funded Tuition Opportunity for African Students - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LMFdxdW5XZ3dDQUhLV2ljT2tUUnRldS1PNGtOTXBpSmxBaWtaMlUwODNYbVdheHc2ZGtIaHFaWFF2WmZJWnBZUTFyZ0dOaFJ5eTNYZ2dSbEJLYzdhMW93QTJMeTdyVmx1dHlQZ1lzRU13dw?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2027/01/01/ku-leuven-2",
+      "article_url": "https://www.globalsouthopportunities.com/2027/01/01/ku-leuven-2",
+      "source_url": "https://www.globalsouthopportunities.com/2027/01/01/ku-leuven-2",
+      "published": "2027-01-01T22:44:01+00:00",
       "matched_keywords": [
-        "internship",
-        "internships",
+        "scholarship",
+        "fully funded",
         "students",
-        "international",
         "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:00.833986+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Master’s Students in Peace Studies Assigned to Global Internships // News - Kroc Institute for International Peace Studies",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Kroc Institute for International Peace Studies",
-      "publisher_url": "https://kroc.nd.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPelZhYVJHVDFmYU1RQWZUQURkWURvMTJwQl9zZzJCUWtySnc5ZUdVWDZnYldJSV9YZmZsWnFVWWc0Uzl4bjZlckFvenVjT1k4N3VibDhrTHlFSzFVSXFpU1hWUmVGNjM2M2dIVWlsV3VQTkpLOFF3VEZZUFFEQTB0WThCWDJfTV9BTEtoMGg1SnhkYl8zUHJFQW15eTlmNTJuMnhYSjBZcw?oc=5",
-      "resolved_url": "https://kroc.nd.edu/news-events/news/masters-students-in-peace-studies-assigned-to-global-internships-2",
-      "article_url": "https://kroc.nd.edu/news-events/news/masters-students-in-peace-studies-assigned-to-global-internships-2",
-      "source_url": "https://kroc.nd.edu/news-events/news/masters-students-in-peace-studies-assigned-to-global-internships-2",
-      "published": "2014-03-25T07:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "internships",
-        "students",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:02.534126+00:00",
+      "discovered_at": "2027-01-02T13:19:45.123016+00:00",
       "status": "needs_verification"
     },
     {
@@ -6033,7 +6028,7 @@
       "resolved_url": "https://www.globalsouthopportunities.com/2027/01/01/world-24",
       "article_url": "https://www.globalsouthopportunities.com/2027/01/01/world-24",
       "source_url": "https://www.globalsouthopportunities.com/2027/01/01/world-24",
-      "published": "2027-01-01T14:31:38+00:00",
+      "published": "2027-01-01T14:35:51+00:00",
       "matched_keywords": [
         "internship",
         "paid internship",
@@ -6042,28 +6037,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:44.102132+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Your Gateway to the Future: A Fully Funded Scholarship Package in Türkiye Opens New Horizons for Arab Students in 2027 - نيو ترك بوست",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "نيو ترك بوست",
-      "publisher_url": "https://newturkpost.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTXUyTEhMX2xXLWtXMTZTbFBrMFFLTmM2eHNERXJmWWxZN0JodkwwQWRiOWpVX3pvNmhIQUJyUGhKNi12TzFiRHBLdlg3WmdqMmNoSFotX085ZXN0MXB5cFg1LVZBekZPVHBMWVZ2Zm9xWWFMQUstMWhRQkZEVE5PeDl6WklLTWhfemctZUlhNU5wUlVGV0FIemRTNUs3RnU0QXl6alFuMHBRQkNoNENmUkJQSjEwcXNjSkR0ckxyOFlmMWk5?oc=5",
-      "resolved_url": "https://newturkpost.com/en/news/222835-your-gateway-to-the-future-a-fully-funded-scholarship-package-in-turkiye-opens-n-222834",
-      "article_url": "https://newturkpost.com/en/news/222835-your-gateway-to-the-future-a-fully-funded-scholarship-package-in-turkiye-opens-n-222834",
-      "source_url": "https://newturkpost.com/en/news/222835-your-gateway-to-the-future-a-fully-funded-scholarship-package-in-turkiye-opens-n-222834",
-      "published": "2026-12-30T16:26:37+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "fully funded",
-        "funded scholarship",
-        "students"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:29.761081+00:00",
+      "discovered_at": "2027-01-02T13:20:40.609900+00:00",
       "status": "needs_verification"
     },
     {
@@ -6084,28 +6058,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:29.497621+00:00",
+      "discovered_at": "2027-01-02T13:19:45.540328+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "University of Glasgow African Excellence Award 2027/28: 75% Tuition Fee Scholarships for African Students - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
+      "title": "WHO Global Internship Opportunities: 3 International Internship Positions in Switzerland, Mauritius and India - Global South Opportunities",
+      "source": "Google News - Global Internships",
       "publisher_name": "Global South Opportunities",
       "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaOVEzRU81bDNodlRGSlZHeTVGQ1ZCS0diNVJfSURGYnU2MXVtT0RRSHdENElJdXp3Y1E4enFBNVBSdkMyZlQtdUpTYnBwVGRQUFpJaHVqNmtGMGN1dzJ4X205dnhsQWNIeFNzODYydnZzZlNa?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/29/university-98",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/29/university-98",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/29/university-98",
-      "published": "2026-12-29T13:01:35+00:00",
+      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzd2poTEZsdW5IYmowcWdheF9KV3lWMzVoQk0zS2NXaFRra0ZNYlZLR1pNVzh0bzBheDVkaC0zNUxRemtROHRfdnpQY1VZX3Y1WmgwRXdRNjJQMmVVbGoxRnMyTzBlZGlwaExF?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/06/who-47",
+      "article_url": "https://www.globalsouthopportunities.com/2026/12/06/who-47",
+      "source_url": "https://www.globalsouthopportunities.com/2026/12/06/who-47",
+      "published": "2026-12-22T08:00:00+00:00",
       "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
+        "internship",
+        "international internship",
+        "international",
         "global"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:34.667892+00:00",
+      "discovered_at": "2027-01-02T13:20:41.833602+00:00",
       "status": "needs_verification"
     },
     {
@@ -6126,7 +6100,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:02.593763+00:00",
+      "discovered_at": "2027-01-02T13:22:24.713487+00:00",
       "status": "needs_verification"
     },
     {
@@ -6147,49 +6121,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:16.366338+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "Apply for GiveWell Jobs 2027: International Remote Opportunities Across Research, Operations and Communications - Global South Opportunities",
-      "source": "Google News - Remote Jobs",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSX0hMa0ZJaW1EUDNXVDF1WjhEVTFienN3d2JtRmxNS2dEejRMbzJRQ19Hc1VObzlPT2VncF9JYk00MWl4cm9EcXVPSV9tdDAyWHFrbXZvdUJKMTdzM2VMc1N2Y0ZYUC1iSWQwRTN2bWI?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/08/givewell-7",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/08/givewell-7",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/08/givewell-7",
-      "published": "2026-12-08T08:00:00+00:00",
-      "matched_keywords": [
-        "job",
-        "jobs",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:07.970289+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "WHO Global Internship Opportunities: 3 International Internship Positions in Switzerland, Mauritius and India - Global South Opportunities",
-      "source": "Google News - Global Internships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzd2poTEZsdW5IYmowcWdheF9KV3lWMzVoQk0zS2NXaFRra0ZNYlZLR1pNVzh0bzBheDVkaC0zNUxRemtROHRfdnpQY1VZX3Y1WmgwRXdRNjJQMmVVbGoxRnMyTzBlZGlwaExF?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/12/06/who-47",
-      "article_url": "https://www.globalsouthopportunities.com/2026/12/06/who-47",
-      "source_url": "https://www.globalsouthopportunities.com/2026/12/06/who-47",
-      "published": "2026-12-06T08:00:00+00:00",
-      "matched_keywords": [
-        "internship",
-        "international internship",
-        "international",
-        "global"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:02.794623+00:00",
+      "discovered_at": "2027-01-02T13:21:48.456379+00:00",
       "status": "needs_verification"
     },
     {
@@ -6210,7 +6142,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:39.984257+00:00",
+      "discovered_at": "2027-01-02T13:19:52.422728+00:00",
       "status": "needs_verification"
     },
     {
@@ -6231,7 +6163,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:43.773626+00:00",
+      "discovered_at": "2027-01-02T13:22:08.834528+00:00",
       "status": "needs_verification"
     },
     {
@@ -6252,7 +6184,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:06.024014+00:00",
+      "discovered_at": "2027-01-02T13:22:26.572021+00:00",
       "status": "needs_verification"
     },
     {
@@ -6273,7 +6205,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:20.871954+00:00",
+      "discovered_at": "2027-01-02T13:21:51.616837+00:00",
       "status": "needs_verification"
     },
     {
@@ -6294,7 +6226,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:55.055902+00:00",
+      "discovered_at": "2027-01-02T13:22:16.688337+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Prosper Global Safeguarding and Human Resources Investigator – Africa Region Job 2026: International Humanitarian Career Opportunity - Global South Opportunities",
+      "source": "Google News - Global Jobs",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MZG1haXFYYnBNVW5kQ3hPdm53MjMydnk5YTVHelZ5X3BZb0lPcUtkRlZaakxrVWFDcnlOcFU0QWdkYnlaX0hLZmtQREdwUWtDVFZNdjZTT1ZZMHZERWZ3b0JoMHhfR3hlVlBCWTB3U3NBa2I5Tnc?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/21/prosper-global",
+      "published": "2026-11-21T08:00:00+00:00",
+      "matched_keywords": [
+        "job",
+        "career",
+        "international",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:21:17.405710+00:00",
       "status": "needs_verification"
     },
     {
@@ -6315,7 +6268,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:52.664595+00:00",
+      "discovered_at": "2027-01-02T13:20:45.706227+00:00",
       "status": "needs_verification"
     },
     {
@@ -6336,7 +6289,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:35.584650+00:00",
+      "discovered_at": "2027-01-02T13:22:02.436580+00:00",
       "status": "needs_verification"
     },
     {
@@ -6357,7 +6310,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:45.565422+00:00",
+      "discovered_at": "2027-01-02T13:22:10.234056+00:00",
       "status": "needs_verification"
     },
     {
@@ -6378,7 +6331,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:03.714829+00:00",
+      "discovered_at": "2027-01-02T13:22:25.340480+00:00",
       "status": "needs_verification"
     },
     {
@@ -6399,7 +6352,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:03.147262+00:00",
+      "discovered_at": "2027-01-02T13:22:24.923070+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "AskSia AI Literacy Scholarship 2026: Win $1,500 in Educational Funding – Open to Students Worldwide - Global South Opportunities",
+      "source": "Google News - International Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1vbG1ZYnhWUWFYQ3ZsbXFoVV9wVk43LVM5RG1iU3NNRTNnUjZtQURFWENpVUZpajVjeC1GWXhYUmNJQmpTbUY0OUhkaDFUaldqaGNyWlN1djBfbWw0OVNQaDRNVGVoWWtxU0p5dVY4ZmZhVC1kdFgw?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/16/scholarship-108",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/16/scholarship-108",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/16/scholarship-108",
+      "published": "2026-11-16T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "students",
+        "worldwide",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:09.984381+00:00",
       "status": "needs_verification"
     },
     {
@@ -6420,7 +6394,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:53.542119+00:00",
+      "discovered_at": "2027-01-02T13:20:46.980426+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Egypt-Japan University of Science and Technology (E-JUST) TICAD9 Postgraduate Scholarship Program 2027 for African graduates. (Fully Funded) - Opportunities For Africans",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Opportunities For Africans",
+      "publisher_url": "https://www.opportunitiesforafricans.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNWVZvXzFtdTBTclRVR2lla1VtcjBsX2l3ZDcxakRFU3doWkN2UmZUbWhaR3JEUGJYTkxOOWtQR3l6YU9qYndqOHliemt3MkJmWnZVTFQtZGNid1dSdFY1VHRpa0t3cEhENWd1VTdueHN3cXdoYmQ0T3VoUVhCNEN4OFRoTXBxeXVJZFdFaUQtYnpfaExpUmpWRFlfaTZoMFhWZ1NVdGdrb1ZjSnlZUzlUaTlxLXA1YzJ2eS13dlhCdUhzSENkVERUby1zSmVQc2IzcUxCZElXM2I1QQ?oc=5",
+      "resolved_url": "https://www.opportunitiesforafricans.com/egypt-japan-university-of-science-and-technology-e-just-ticad9-postgraduate-scholarship-program-2027",
+      "article_url": "https://www.opportunitiesforafricans.com/egypt-japan-university-of-science-and-technology-e-just-ticad9-postgraduate-scholarship-program-2027",
+      "source_url": "https://www.opportunitiesforafricans.com/egypt-japan-university-of-science-and-technology-e-just-ticad9-postgraduate-scholarship-program-2027",
+      "published": "2026-11-12T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "fully funded",
+        "graduate scholarship",
+        "postgraduate scholarship"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:02.490931+00:00",
       "status": "needs_verification"
     },
     {
@@ -6441,7 +6436,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:08.842160+00:00",
+      "discovered_at": "2027-01-02T13:21:43.523537+00:00",
       "status": "needs_verification"
     },
     {
@@ -6462,7 +6457,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:05.747812+00:00",
+      "discovered_at": "2027-01-02T13:22:26.373866+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "16 Master's Scholarships for Nigerian Students in 2027: Universities, Funding and Deadlines - Techeconomy",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Techeconomy",
+      "publisher_url": "https://techeconomy.ng/",
+      "news_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EVnlYdHNqNkhZdDEta3EtaHFIZjlGdDEza3lZa1dGNXVKQXBRYkNacEVfcjNBdjE0dzRSR1NUQ3FtT3pVMFRSVWtNZ2pnMTF4ZndURE5LRUlqQi0zUEhnbjRfV0pJUG9PWk9zd3FLQ3I5SUxx?oc=5",
+      "resolved_url": "https://techeconomy.ng/masters-scholarships-nigerian-students-2027",
+      "article_url": "https://techeconomy.ng/masters-scholarships-nigerian-students-2027",
+      "source_url": "https://techeconomy.ng/masters-scholarships-nigerian-students-2027",
+      "published": "2026-11-09T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "master's scholarship"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:03.218792+00:00",
       "status": "needs_verification"
     },
     {
@@ -6483,7 +6499,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:53.229191+00:00",
+      "discovered_at": "2027-01-02T13:22:15.223061+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "4 Global Health Action (GHA) Internships 2027 – Fully Remote Worldwide - Global South Opportunities",
+      "source": "Google News - Global Internships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yZmpsWXJNMnBTSnRxU1N3MEJ3ZmtPb2l5YXp2ODVWdUFXdkVxamM0RmdBbXUwQUNYZFJIN2xlWW1NdF9xVEk5aEZCNnBQbVlfSEVhdThqSzBEVGFyRFBqN1hNNHp2dXRpdDhwaEZPWTU?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/11/07/global-190",
+      "article_url": "https://www.globalsouthopportunities.com/2026/11/07/global-190",
+      "source_url": "https://www.globalsouthopportunities.com/2026/11/07/global-190",
+      "published": "2026-11-07T08:00:00+00:00",
+      "matched_keywords": [
+        "internship",
+        "internships",
+        "worldwide",
+        "global"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:43.333621+00:00",
       "status": "needs_verification"
     },
     {
@@ -6504,7 +6541,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:19.627717+00:00",
+      "discovered_at": "2027-01-02T13:21:52.425328+00:00",
       "status": "needs_verification"
     },
     {
@@ -6525,7 +6562,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:44.648707+00:00",
+      "discovered_at": "2027-01-02T13:20:38.923072+00:00",
       "status": "needs_verification"
     },
     {
@@ -6546,7 +6583,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:49.457506+00:00",
+      "discovered_at": "2027-01-02T13:20:42.682112+00:00",
+      "status": "needs_verification"
+    },
+    {
+      "title": "Russia rolls out scholarships to talented students worldwide - Geo News",
+      "source": "Google News - Global Fellowships and Grants",
+      "publisher_name": "Geo News",
+      "publisher_url": "https://www.geo.tv/",
+      "news_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSFdWbS1KdnFlZGYtdVZNZURGcF9rcm50bGNOMlRrS2VOMHBFcll3SUE2aXBKM2FCUW9WbXNGOU42c0NMNGNfQzhqWWwyWWFKWWVnZVduclVFSjZ2dDlEZE9vRkU0MnRsRkNxSUd4M2J5QnFtY1BmUUtTZHl3UVZrMUZnZThRai1OVWx3a2pHU2dkNWtwaWxjWQ?oc=5",
+      "resolved_url": "https://www.geo.tv/latest/689659-russia-rolls-out-scholarships-to-talented-students-worldwide",
+      "article_url": "https://www.geo.tv/latest/689659-russia-rolls-out-scholarships-to-talented-students-worldwide",
+      "source_url": "https://www.geo.tv/latest/689659-russia-rolls-out-scholarships-to-talented-students-worldwide",
+      "published": "2026-11-04T08:00:00+00:00",
+      "matched_keywords": [
+        "scholarship",
+        "scholarships",
+        "students",
+        "worldwide"
+      ],
+      "url_resolution": "resolved",
+      "url_resolution_error": "",
+      "discovered_at": "2027-01-02T13:20:32.307039+00:00",
       "status": "needs_verification"
     },
     {
@@ -6567,7 +6625,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:41.471846+00:00",
+      "discovered_at": "2027-01-02T13:19:53.035415+00:00",
       "status": "needs_verification"
     },
     {
@@ -6588,7 +6646,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:50.342612+00:00",
+      "discovered_at": "2027-01-02T13:22:13.172953+00:00",
       "status": "needs_verification"
     },
     {
@@ -6609,7 +6667,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:51.207163+00:00",
+      "discovered_at": "2027-01-02T13:20:44.451323+00:00",
       "status": "needs_verification"
     },
     {
@@ -6630,7 +6688,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:45.729093+00:00",
+      "discovered_at": "2027-01-02T13:19:56.075694+00:00",
       "status": "needs_verification"
     },
     {
@@ -6651,7 +6709,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:46.960557+00:00",
+      "discovered_at": "2027-01-02T13:22:11.062852+00:00",
       "status": "needs_verification"
     },
     {
@@ -6672,28 +6730,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:09.125050+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "55 Hot Master’s and PhD Scholarships to Check Out Now – October 2026 - Global South Opportunities",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Global South Opportunities",
-      "publisher_url": "https://www.globalsouthopportunities.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9DdjZsS040ekE0VVhRSlZDUkhlQUN1a3JwTHp2UWpFVFJoZjMxZUpZQzdYUWw3LXVTZWdka09QSWVWeC1zcEpnWnBPYmh4eDlBU19QUEhnMmtJR1c3MVE4b0M5WllncGJCT2d2dw?oc=5",
-      "resolved_url": "https://www.globalsouthopportunities.com/2026/10/08/october",
-      "article_url": "https://www.globalsouthopportunities.com/2026/10/08/october",
-      "source_url": "https://www.globalsouthopportunities.com/2026/10/08/october",
-      "published": "2026-10-08T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "global",
-        "phd scholarship"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:50.576027+00:00",
+      "discovered_at": "2027-01-02T13:20:56.384837+00:00",
       "status": "needs_verification"
     },
     {
@@ -6714,7 +6751,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:42.059428+00:00",
+      "discovered_at": "2027-01-02T13:22:07.585077+00:00",
       "status": "needs_verification"
     },
     {
@@ -6735,7 +6772,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:46:26.177804+00:00",
+      "discovered_at": "2027-01-02T13:20:25.519637+00:00",
       "status": "needs_verification"
     },
     {
@@ -6756,7 +6793,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:58.596547+00:00",
+      "discovered_at": "2027-01-02T13:21:35.867103+00:00",
       "status": "needs_verification"
     },
     {
@@ -6777,28 +6814,28 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:42.647247+00:00",
+      "discovered_at": "2027-01-02T13:22:07.998003+00:00",
       "status": "needs_verification"
     },
     {
-      "title": "Emerson Study Abroad Fair highlights global opportunities for students - The Berkeley Beacon",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "The Berkeley Beacon",
-      "publisher_url": "https://berkeleybeacon.com/",
-      "news_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMkFUYTl0RGo4Nk8wVzE2THJTS0hMRDdhQlRvSGlFcG9NZ2hNa19kZ2xCcUxzd2lxalNfTDBQM29oWG9HdTNIUlZDZERXNkg5Sl9tdkg1YWZMaFVjc3dUT19VeUM0a0NRbTFlLUIwMkxFS1lmWHl4Q3VjSVppQVNZbGt0dkgxaElTcDRJT0V6Y2JDUWJxWTVNRG9pelFjR0U?oc=5",
-      "resolved_url": "https://berkeleybeacon.com/emerson-study-abroad-fair-highlights-global-opportunities-for-students",
-      "article_url": "https://berkeleybeacon.com/emerson-study-abroad-fair-highlights-global-opportunities-for-students",
-      "source_url": "https://berkeleybeacon.com/emerson-study-abroad-fair-highlights-global-opportunities-for-students",
-      "published": "2026-09-24T07:00:00+00:00",
+      "title": "Northeastern University London Fully Funded PhD Scholarship 2026: Study Computer Science in the UK with Full Funding - Global South Opportunities",
+      "source": "Google News - Global Scholarships",
+      "publisher_name": "Global South Opportunities",
+      "publisher_url": "https://www.globalsouthopportunities.com/",
+      "news_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jLUdNUTFqbUtCVjl5M195RlNYUE9zNGVWQmxqcTJyTndyT3VMV3RXNGdoM2dxclR0U1ZpdVROVllmNkFvQ1NNMFlwazhNLWVZdlBQRnphdThTekNVWnJLNjlTNFFYanBjbVpuVnRB?oc=5",
+      "resolved_url": "https://www.globalsouthopportunities.com/2026/09/22/london-3",
+      "article_url": "https://www.globalsouthopportunities.com/2026/09/22/london-3",
+      "source_url": "https://www.globalsouthopportunities.com/2026/09/22/london-3",
+      "published": "2026-09-22T07:00:00+00:00",
       "matched_keywords": [
-        "students",
-        "study abroad",
+        "scholarship",
+        "fully funded",
         "global",
-        "global opportunities"
+        "phd scholarship"
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:46.675005+00:00",
+      "discovered_at": "2027-01-02T13:20:05.559874+00:00",
       "status": "needs_verification"
     },
     {
@@ -6819,7 +6856,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:47:28.847088+00:00",
+      "discovered_at": "2027-01-02T13:21:12.936516+00:00",
       "status": "needs_verification"
     },
     {
@@ -6840,7 +6877,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:51.707977+00:00",
+      "discovered_at": "2027-01-02T13:20:00.217176+00:00",
       "status": "needs_verification"
     },
     {
@@ -6861,7 +6898,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:48.337176+00:00",
+      "discovered_at": "2027-01-02T13:22:11.901565+00:00",
       "status": "needs_verification"
     },
     {
@@ -6882,7 +6919,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:49:06.294727+00:00",
+      "discovered_at": "2027-01-02T13:22:26.979940+00:00",
       "status": "needs_verification"
     },
     {
@@ -6903,49 +6940,7 @@
       ],
       "url_resolution": "resolved",
       "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:31.014767+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "ETH Zurich Offers Scholarships for International Master’s Students - Al-Fanar Media",
-      "source": "Google News - Global Scholarships",
-      "publisher_name": "Al-Fanar Media",
-      "publisher_url": "https://al-fanarmedia.org/",
-      "news_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUlR1WW52N2ZzY19fS0s4WkdWSzRLaDlqUlBhczNpTW50NEVEZWdtcG1UR3VGM1JVLWlYRmZQNVVKZV9rSFY5cXFEcTZITUEwR2xrQzNKN3FNOU5kbmxPWDdjck4tYWUxaWUwNTc0Qk8tNHZubFhIaWlmQ2haUTVyWmlob3ktWWhhMnZZZHlKN0ZBTjUyRHdWTGNEV25iVUg2RVE?oc=5",
-      "resolved_url": "https://al-fanarmedia.org/2026/08/eth-zurich-offers-scholarships-for-international-masters-students",
-      "article_url": "https://al-fanarmedia.org/2026/08/eth-zurich-offers-scholarships-for-international-masters-students",
-      "source_url": "https://al-fanarmedia.org/2026/08/eth-zurich-offers-scholarships-for-international-masters-students",
-      "published": "2026-08-17T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
-        "international"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:45:39.421041+00:00",
-      "status": "needs_verification"
-    },
-    {
-      "title": "2 UK students awarded Gilman scholarships to study abroad - UKNow",
-      "source": "Google News - Study Abroad",
-      "publisher_name": "UKNow",
-      "publisher_url": "https://uknow.uky.edu/",
-      "news_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWW05M1hkU2ROUHFyNHFSaElBcWdWa1NraXU4NlZ0dzI3NDJlUkVFWjg4Vkd4YXBRQ0tiN3h3anJ3aGI5US1URTZ0SFUwdDZ5ZUMwa3QzRGxBZng4UEhIa0s3TlBsQmZCN3MwZEN6bWtSWXNoNEZlM2VJeTcxZ05UQWdzdm5lRFpqZ013UjdzWGJ2NDA?oc=5",
-      "resolved_url": "https://uknow.uky.edu/student-news/2-uk-students-awarded-gilman-scholarships-study-abroad",
-      "article_url": "https://uknow.uky.edu/student-news/2-uk-students-awarded-gilman-scholarships-study-abroad",
-      "source_url": "https://uknow.uky.edu/student-news/2-uk-students-awarded-gilman-scholarships-study-abroad",
-      "published": "2026-08-17T07:00:00+00:00",
-      "matched_keywords": [
-        "scholarship",
-        "scholarships",
-        "students",
-        "study abroad"
-      ],
-      "url_resolution": "resolved",
-      "url_resolution_error": "",
-      "discovered_at": "2027-01-01T14:48:49.788367+00:00",
+      "discovered_at": "2027-01-02T13:21:58.512585+00:00",
       "status": "needs_verification"
     }
   ]
